@@ -1,6 +1,6 @@
 # Cognitive SOC (Interdict) — Master Global Funding, Fellowships, Grants & GTM Directory
 
-> **Total Deduplicated Programs:** **216** (`Wave 1`: **64** · `Wave 2`: **100** · `Vetted Exclusions`: **52**)
+> **Total Deduplicated Programs:** **218** (`Wave 1`: **64** · `Wave 2`: **102** · `Vetted Exclusions`: **52**)
 > **Structure:** Category (`Fellowships` · `Grants` · `VCs & Accelerators` · `Personal Ventures & Studios` · `Strategic GTM`) → **GTM Tier** (`Heavy GTM` vs. `Good GTM / Capital`) → **Wave** (`Wave 1` · `Wave 2` · `Vetted Exclusions`).
 
 ---
@@ -46,10 +46,11 @@
 | **South Park Commons India (`southparkcommons.com/india`, Bengaluru)** | — | **6-month Member Residency** (`$0` / `0%` equity) OR **Founder Fellowship** (`$400K` for `7%` SAFE + `$600K` guaranteed next round, or `$1M–$10M` India track) | — | **Best local Bengaluru move.** You can apply for the zero-equity **Member Residency** right now in Bengaluru while keeping your day job, then tap SPC's `$1M` Fellowship or SF partner network once your arXiv LOTL preprint is live. |
 | **The Basis Fellowship** | — | **$50,000 cash grant** / **0% (Equity-Free)** | **Continuous Rolling** (No fixed cutoffs) | **High technical alignment.** Evaluates deep systems/ML engineering directly. Having an existing manuscript and working architecture puts you ahead of pure idea-stage applicants. |
 
-#### Wave 2 (Secondary / Conditional / Next Cycle) (7)
+#### Wave 2 (Secondary / Conditional / Next Cycle) (8)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Llama Beta Fellowship (`llamabeta.com`)** | Hybrid (Palo Alto / Silicon Valley dinners + global pre-incorp) | **$200,000 for 3%** standard post-money SAFE (~$6.67M implied cap) + up to $1.8M conditional follow-on | **12-week cohort** (20 AI teams; rolling) | **Secondary (`3★`).** Clean 3% SAFE & global eligibility, but Bay Area in-person dinner/hackathon gravity & generalist AI agent focus lack F500 CISO/MSSP distribution. |
 | **HF0 (Hacker Fellowship Zero)** | **In-Person / Residential** (SF) | **$500,000 – $1,000,000** / ~5%–7% equity | 2–3/yr: Mid-Nov & Mid-June | Residential Builder House · **Yes (+ Free SF live-in house)** · MVP / High-Velocity Agent Tooling |
 | **Iterative SF Fellowship (`iterative.vc`)** | — | **$50,000** investment via uncapped note with a **20% discount** on your next round | **4-week in-person SF sprint** (10 spots for pre-raise technical teams or solo builders); closes **January 11, 2027** | **Secondary SF option:** Iterative is historically Southeast Asia's YC-style accelerator expanding its 4-week SF builder track. Because **Conviction Embed Cohort 7 (`$250K` uncapped MFN SAFE, `0%` discount)** shares the exact same **January |
 | **Mozilla Foundation Fellowship (2027–2028 LOI)** | — | **$125,000** ($100K stipend + $25K budget, 0% equity) | **Dec 17, 2026** *(11:59 PM PT / **Dec 18, 1:29 PM IST** — 8 days)* | **Submit LOI if pitching an open-source tool** — individual applicants only; pitch an open-source LOTL/audit utility rather than commercial SaaS. |
@@ -265,10 +266,11 @@
 | **Union Labs (`@UnionLabs`)** | — | **Pre-Seed**; **$500K–$2.5M** first checks[cite: 38] | — | — |
 | **YC W27** | — | — | On-time replies by Dec 11; late apps still read[cite: 31] | **Already Applied** |
 
-#### Wave 2 (Secondary / Conditional / Next Cycle) (17)
+#### Wave 2 (Secondary / Conditional / Next Cycle) (18)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Substance (`substance.fund`)** | California / US (Delaware C-Corp req.) | **$300,000** at fixed **$5M post-money SAFE cap** (`6%` dilution) + 12-mo 1:1 GTM | **Rolling** (Decisions in days) | **Secondary (`3★`).** Lists Cybersecurity, Deep Tech & Infra; fast decisions, but $5M fixed cap is steep vs. uncapped Wave-1 leads given 18K+ LOC + Orange Cyberdefense PoC. |
 | **500 Global Flagship** | **Hybrid / In-Person** (San Francisco, CA) | **6% equity** ($150k check) | 2/yr; Mid Nov & Late April | — |
 | **`livetheresidency.com` (`apply.livetheresidency.com`) — The Residency** | — | — | — | **Filled out together in chat** (you pasted the form questions and we drafted the answers) · **Yes** — this is the only one from your list that had a deck attachment field |
 | **Berkeley SkyDeck (Batch 24)** | **Hybrid** (Berkeley, CA) | **7.5% equity** ($200k check via SkyDeck Fund) | Opens in **January** ($200K for 7.5%)[cite: 31] | **Wait for January** |
