@@ -1,6 +1,6 @@
 # Cognitive SOC (Interdict) — Master Global Funding, Fellowships, Grants & GTM Directory
 
-> **Total Deduplicated Programs:** **218** (`Wave 1`: **64** · `Wave 2`: **102** · `Vetted Exclusions`: **52**)
+> **Total Deduplicated Programs:** **230** (`Wave 1`: **70** · `Wave 2`: **108** · `Vetted Exclusions`: **52**)
 > **Structure:** Category (`Fellowships` · `Grants` · `VCs & Accelerators` · `Personal Ventures & Studios` · `Strategic GTM`) → **GTM Tier** (`Heavy GTM` vs. `Good GTM / Capital`) → **Wave** (`Wave 1` · `Wave 2` · `Vetted Exclusions`).
 
 ---
@@ -109,10 +109,11 @@
 
 ### Good GTM / Capital
 
-#### Wave 1 (Active / Priority Now) (4)
+#### Wave 1 (Active / Priority Now) (5)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Nebius AI** | Global / Cloud | GPU Compute Credits (0% Equity) | Rolling | High-throughput GPU cluster credits for custom security embedding model training. |
 | **AI Grant (Nat Friedman & Daniel Gross)** | 100% Online / Remote (+ SF Summit) | **$250,000** Direct Cash (Uncapped MFN SAFE) + **$600K+** GPU/API perks | **2–3 Batches / Year**<br>Main reviews: Nov, **Mar**, Jul | Frontier AI builder backing + elite GPU compute for custom embedding training. |
 | **Emergent Ventures** | — | **$10,000 – $100,000** / **0% (Equity-Free)** | **Continuous Rolling** (Fast 1–2 page application) | **Fastest non-dilutive cash.** Tyler Cowen has a strong track record of backing ambitious Indian builders and novel technical architectures quickly via a 1–2 page application. |
 | **MeitY TIDE 2.0 / IndiaAI Mission** | India (Incubator-linked) | 0% Equity · EiR & Prototype Grants | Rolling / Cohort Cycles | Non-dilutive prototype & commercialization grants for AI & cyber systems in India. |
@@ -148,10 +149,15 @@
 
 ### Heavy GTM
 
-#### Wave 1 (Active / Priority Now) (30)
+#### Wave 1 (Active / Priority Now) (35)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **SVCI (Silicon Valley CISO Investments)** | US / Virtual CISO Syndicate | **$350K+** syndicate co-investment (0 board seats) | Rolling (post-lead check) | **Fit `5/5` \| Odds `3.5/5`.** 70+ active Fortune 500 CISOs co-investing alongside lead & converting into design partners. |
+| **CISO Ventures / Whiteboard Venture Partners** | US / Virtual | Pre-Seed / Seed CISO syndicate | Rolling | Active CISO operator syndicate for enterprise security validation & pilot intros. |
+| **Cyber Mentor Fund / Strategic Cyber Ventures** | US / Global | Pre-Seed / Seed cyber fund | Rolling | Pure-play cybersecurity early-stage fund + operator mentor network. |
+| **All In Capital** | India-to-US | Pre-Seed (`$100K–$500K`) + US Bridge ("Golden Ticket") | Rolling | Micro-VC helping Indian AI founders shift/bridge into US enterprise GTM. |
+| **Better Capital** | India-to-US | Pre-Seed (`$100K–$400K`) | Rolling | Fast inception checks for technical India-to-global B2B SaaS & AI infra teams. |
 | **100X.VC (Top-Left: High impact / Easier entry)** | Mumbai/India cohort; requires an **Indian Pvt Ltd entity** | **₹1.25 Cr (~$150K)** via India iSAFE note (typically ~15% equity) | — | **Optional India Backup Only:** Good domestic signal if you incorporate an Indian Pvt Ltd, but heavily dilutive (~15% for ~$150K) and weak for US Fortune 500 CISO GTM compared to **Surge** or **Speciale Invest**. |
 | **1517 Fund (`@1517fund`)** | — | **Pre-Seed**; **$50K–$1M** ($400K avg check)[cite: 39] | — | — |
 | **16vc (`@sridharfyi` — Sridhar Arunagiri)** | — | **$100K–$2M** ($250K–$2M typical pre-seed/seed checks; ~$20M London-based fund with India/UK/UAE/global footprint)[cite: 36, 37] | — | **Secondary Outreach** — Worth pinging when their January 2027 cycle opens[cite: 36, 37] |
@@ -183,10 +189,16 @@
 | **YL Ventures** | US / Israel (Global) | $500K–$3M Pre-Seed/Seed | Rolling | 100+ active Fortune 100 CISO advisors who test prototypes & convert to design partners (Orca, Axonius, Cycode). |
 | **YZi Labs** | Global | Venture / Incubation Check | **Dec 28–29, 2026** | High-velocity AI infrastructure & frontier systems backing. |
 
-#### Wave 2 (Secondary / Conditional / Next Cycle) (39)
+#### Wave 2 (Secondary / Conditional / Next Cycle) (45)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Ten Eleven Ventures** | US / Global | Seed to Growth Cyber VC | Rolling | Pure-play cybersecurity specialist backing SOC, detection, and enterprise defense platforms. |
+| **Glilot Capital** | Israel / US | Seed / Early-Stage Cyber VC | Rolling | Deep-tech cybersecurity & enterprise AI infra fund with strong US CISO advisory network. |
+| **SentinelOne S Ventures** | US / Global (Corporate VC) | Seed to Series B (`$100M+` fund) | Rolling | Strategic cyber CVC investing in autonomous SOC, AI security, and ecosystem integrations. |
+| **Cisco Investments** | US / Global (Corporate VC) | Strategic Seed / A+ | Rolling | Enterprise security & networking CVC; strategic distribution once PoC/product is live. |
+| **CrowdStrike Falcon Fund** | US / Global (Corporate VC) | Strategic Seed / A+ | Rolling | CrowdStrike + Accel joint fund backing next-gen telemetry, XDR, and SOC automation. |
+| **Craft Ventures** | US (SF) | Seed / Series A B2B SaaS & Infra | Rolling | High-signal enterprise B2B & infrastructure VC (good Seed follow-on post-PoC). |
 | **412 Venture Fund / CyberLaunch** | **US** · `$100K–$500K` (Pre-Seed) | — | — | Pre-seed cybersecurity funds specifically structured to write first checks into technical security teams before institutional Seed. |
 | **8VC (`@8vc`)** | — | **$500K–$5M+** (Pre-Seed & Seed; $880M Fund V) | — | **Strong Dual-Use / Defense Target** — Worth pursuing via warm intro if positioning Interdict for defense/critical infrastructure SOCs. |
 | **@pearvc (PearX)** | — | `$500K–$2M` pre-seed/seed | — | Strong enterprise B2B track record, but favors Bay Area / US university-anchored teams in-person. |
@@ -357,10 +369,11 @@
 
 ### Heavy GTM
 
-#### Wave 1 (Active / Priority Now) (4)
+#### Wave 1 (Active / Priority Now) (5)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Nebius AI** | Global / Cloud | GPU Compute Credits (0% Equity) | Rolling | High-throughput GPU cluster credits for custom security embedding model training. |
 | **Collide Capital — Catalyst (`collidecap.com/catalyst`)** | — | **$250,000** on a standard SAFE + compute & cloud credits + design-partner intros | **8-week mostly remote cohort** (Feb 16 – Apr 20, 2027; closing gathering in NYC); **5 startups per cohort**; closes **January 22, 2027** (rolling review) | **Strong new Wave-1 addition.** Welcomes pre-incorporation founding teams globally with strong domain expertise turning an AI capability into enterprise software—and runs mostly remotely, avoiding immediate US visa blockers. |
 | **Greylock Edge (`greylock.com/edge`)** | **Flexible capital** (uncapped SAFE, priced seed, or `$0` if you don't need capital yet) + **`$500K+` in cloud/AI credits**; ~3-month bespoke company-building sprint (rolling intake) | **Equity negotiable / SAFE** ($500k+) | Rolling / 2 cohorts per year | **Strong Wave-1 addition.** Greylock backs major enterprise security leaders (Palo Alto Networks, Cribl, Abnormal Security, Obsidian) and explicitly lists cybersecurity and AI infrastructure as core Edge focus areas—giving you direct Fortun |
 | **Microsoft for Startups Founders Hub** | 100% Virtual / Global | 0% Equity · Up to $150K Azure Credits | Rolling | Azure Container Apps, Sentinel & Defender XDR dev-test credits + co-sell path. |
