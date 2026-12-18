@@ -1,6 +1,6 @@
 # Cognitive SOC (Interdict) — Master Global Funding, Fellowships, Grants & GTM Directory
 
-> **Total Deduplicated Programs:** **230** (`Wave 1`: **70** · `Wave 2`: **108** · `Vetted Exclusions`: **52**)
+> **Total Deduplicated Programs:** **236** (`Wave 1`: **70** · `Wave 2`: **110** · `Vetted Exclusions`: **56**)
 > **Structure:** Category (`Fellowships` · `Grants` · `VCs & Accelerators` · `Personal Ventures & Studios` · `Strategic GTM`) → **GTM Tier** (`Heavy GTM` vs. `Good GTM / Capital`) → **Wave** (`Wave 1` · `Wave 2` · `Vetted Exclusions`).
 
 ---
@@ -59,10 +59,12 @@
 | **Research Grants (Emergent Ventures, OSV, Basis)** | — | — | — | **0. Ideation / Research** · Whitepaper, algorithms, lab tests · $10K – $100K · **0% (Equity-Free)** |
 | **Soma Fellowship** | US (SF) / Global | $100K uncapped SAFE | — | 3–4 batches/year · Fast-moving Silicon Valley angel/seed syndicate · Rapid capital injection before institutional seed |
 
-#### Vetted Exclusions (Skip) (5)
+#### Vetted Exclusions (Skip) (7)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Harvard Berkman Klein Center Fellowship (2027–2028)** | Academic / Hybrid | Academic / Policy Fellowship | 2027–2028 Open Call (`brk.mn/2728apply`) | **Skip** — Academic/policy research track, not commercial B2B cybersecurity. |
+| **Hatz AI Fellowship (`hatz.ai/fellowship`)** | — | — | — | **Skip (`1★`)** — Does not fit Interdict's enterprise Cognitive SOC / CISO GTM profile. |
 | **Citadel EQR PhD Fellowship (`@Citadel`)** | — | — | Up to **$150K**; closes **Dec 31, 2026** | **Skip (Ineligible)** — US PhD students only |
 | **CoFound Partners — Solo Fellowship (`cofound.partners`)** | — | **$500,000** for **10% equity** (`$5M` post-money valuation) | SF solo-founder fellowship; rolling intake (launched Nov 2026) | **Disqualified / Log in Vetted Exclusions:** Strictly restricts eligibility to **solo founders only**—two or more co-founders cannot apply together, which immediately excludes your 3-co-founder team. |
 | **NYCEDC Founder Fellowship** | — | — | **Dec 16** cutoff[cite: 31] | **Skip (Ineligible)** |
@@ -133,10 +135,12 @@
 | **Venture Launch (Realist Lab / Tech)** | Hybrid / 100% Virtual | **0% Equity** | **Rolling** | $0 – $10k grants / network · **No** (Must self-fund living) |
 | **WTFund (Nikhil Kamath)** | — | **Up to ₹20 Lakh (~$24K)** non-dilutive grant (`0%` equity) | — | **Conditional:** Requires an **Indian Pvt Ltd / LLP** with DPIIT Startup India registration—do **not** incorporate in India if you want a clean Delaware C-Corp without a flip. |
 
-#### Vetted Exclusions (Skip) (5)
+#### Vetted Exclusions (Skip) (7)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Harvard Berkman Klein Center Fellowship (2027–2028)** | Academic / Hybrid | Academic / Policy Fellowship | 2027–2028 Open Call (`brk.mn/2728apply`) | **Skip** — Academic/policy research track, not commercial B2B cybersecurity. |
+| **Hatz AI Fellowship (`hatz.ai/fellowship`)** | — | — | — | **Skip (`1★`)** — Does not fit Interdict's enterprise Cognitive SOC / CISO GTM profile. |
 | **1517 Fund — Medici Project (`1517fund.com/medici`, SF)** | — | **$1,000** equity-free micro-grant | — | **Exclude** — since you completed your B.Tech at VIT-AP rather than dropping out, you fall outside Medici's dropout/student mandate. |
 | **Amber Grant** | — | — | Nov 30 monthly grant[cite: 31] | **Skip (Ineligible)** |
 | **IHS AI & Workforce Grant (`@TheIHS`)** | — | — | Up to **$20K**; closes **Dec 15, 2026** | **Skip (Ineligible)** — Faculty-only economics/policy grant |
@@ -278,10 +282,12 @@
 | **Union Labs (`@UnionLabs`)** | — | **Pre-Seed**; **$500K–$2.5M** first checks[cite: 38] | — | — |
 | **YC W27** | — | — | On-time replies by Dec 11; late apps still read[cite: 31] | **Already Applied** |
 
-#### Wave 2 (Secondary / Conditional / Next Cycle) (18)
+#### Wave 2 (Secondary / Conditional / Next Cycle) (20)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Galileo Ventures (`galileo.ventures`)** | Australia / APAC & Global | Pre-Seed / Seed | Rolling | **Wave 2 (`3★` Watchlist)** — Conditional secondary pre-seed check. |
+| **R-Squared Ventures (`r2vc.com`)** | US / Global | Pre-Seed / Seed | Rolling | **Wave 2 (`3★` Conditional)** — Secondary/conditional venture target. |
 | **Substance (`substance.fund`)** | California / US (Delaware C-Corp req.) | **$300,000** at fixed **$5M post-money SAFE cap** (`6%` dilution) + 12-mo 1:1 GTM | **Rolling** (Decisions in days) | **Secondary (`3★`).** Lists Cybersecurity, Deep Tech & Infra; fast decisions, but $5M fixed cap is steep vs. uncapped Wave-1 leads given 18K+ LOC + Orange Cyberdefense PoC. |
 | **500 Global Flagship** | **Hybrid / In-Person** (San Francisco, CA) | **6% equity** ($150k check) | 2/yr; Mid Nov & Late April | — |
 | **`livetheresidency.com` (`apply.livetheresidency.com`) — The Residency** | — | — | — | **Filled out together in chat** (you pasted the form questions and we drafted the answers) · **Yes** — this is the only one from your list that had a deck attachment field |
@@ -301,10 +307,12 @@
 | **Speciale Invest** | Bengaluru | **$100,000–$500,000** | **Rolling** | Bengaluru deep-tech specialist backing novel ML/systems IP pre-revenue. |
 | **Y Combinator / a16z** | — | Pre-Seed **$500K–$1M** | — | — |
 
-#### Vetted Exclusions (Skip) (16)
+#### Vetted Exclusions (Skip) (18)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **LvlUp Ventures (`@Lvlupvc`)** | — | Micro-VC / Ecosystem | — | **Skip (`2★`)** — Lacks enterprise CISO/MSSP distribution & thesis alignment. |
+| **Right Side Capital Management (`@RightSideCapVC`)** | US | High-volume micro-checks | Rolling | **Skip** — Quantitative/algorithmic micro-VC terms misaligned with enterprise cyber round. |
 | **7-Fund Thread (`Starfire`, `Creandum`, `Plural`, `Redalpine`, `Vine Ventures`, `Proximal`, `Ascend`)** | — | Mix of European (`Creandum`, `Plural`, `Redalpine`), US/Israel (`Vine`), drug-discovery (`Proximal`), and Seattle pre-seed (`Ascend` — $250K–$750K)[cite: 46]. | — | **Skip** |
 | **Antler (India / Global)** | — | **$100K – $250K** for `8%–10%` equity | — | **Already Logged** (low priority for a formed 3-founder team). |
 | **Antler US (`@AntlerGlobal`)** | — | **$500K – $1M** initial commitment + `~$650K` credits; up to 3 months in-person residency (SF, NYC, Austin); **no visa sponsorship**[cite: 10] | — | **Two blockers:** (1) Requires existing US work authorization (**no visa sponsorship** for the 3-month US residency), and (2) built primarily for pre-team/pre-idea co-founder matching. |
