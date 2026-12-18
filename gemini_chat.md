@@ -1,7 +1,7 @@
 # Gemini Chat Export
 
-- **Source:** https://share.gemini.google/tD1HOtuNlVEr
-- **Total Turns:** 264
+- **Source:** https://gemini.google.com/share/5a9e4acf4b62dabe11038811f45a6570?skid=b0fbfd07-3b24-4466-8163-be0e7c42e70c
+- **Total Turns:** 288
 
 ---
 
@@ -1172,7 +1172,7 @@ Here is a complete, plain-English breakdown of every phase a tech venture goes t
 
 So how many are credits and how many are direct cash
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5IqJ6DyYc5jE910goDskBnUxZ19Pow8iu5PGk6xPRQNxwvwm8sXmQha8PQfizb5Hik47T_kEyDwQai2RYMhvdWECu5T19j54Ufd5ssTWc9MDU7GGIJ8gpc_HYxuAAX-cZUxOKfAz1rCG4cTmEGh4SyiKj7FevtvXLOf8V1EgFF4Yt3zN0)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T45orIre_ScHYSDlc85Bzd1A1lRTWtot1sYs5BHCdxrsKt4nQVSXzWas-7-e0nDgrkhcCmVEXHfUD9gHuufHWXKAHNM45p95x3EDJduFkwGQXCs_vudnmht9WgCEOEZM4evVO4P_3_7v_oUHpMR716yeJLIgvY5SI7V0ziyoHizPjA77eaL)
 
 ### Gemini
 
@@ -1470,7 +1470,7 @@ No—while both award non-dilutive, equity-free cash (€5,000–€50,000 for N
 
 How aboout these ?
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4gnFgx9LIq1bStD3G_XVf_5dQ1PUq98MobdsiTcg08PD_zF1BUgb9vUfJi88x5mWCG3Qon5kCvrVgsqK4UyiOR0-fYNQ7sX7KNgzmaqmQUhLvQ4Mh5KyLOh3rZ7O7EbeIbkNM4_2AZPNNCAyJ6o55P5cNvWuxPRxqT1MGL3g5qXyk4pt8)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6T0Mi6O4AzuyNoFHzfeeADhBZbYcJLMMbIGR9Yg4aYJQEbmdoInnvTdOIJqL2YWp2PMWq-ErBMzudoIKGVWmOKwX0Z3wEN4GIDLKxrxZkpowEwxKcQV9zhDLFJnw5O60kFc8YN2AQNRLeegwHRg0A5MT95zl4K6dB_lTGSilOCz6Xpi2TV)
 
 ### Gemini
 
@@ -2145,7 +2145,7 @@ Make sure your **3-minute Loom video** is recorded and linked before you submit 
 
 How about this
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7lRGF-10lkQObEBY71OKXBwh0Z9Kkj2iQ3ZBBpD_6S2nQ_gOPRE3jXrwednxM7JmOtNADX8DOBNOw34nzUVTgMqVE-z6303If-PFatjtZFePOqNKie8dJBRsOlVjsp6YILkpZuxkGJa2BTO_f7hiLSfEV3tix6VgNr5bSHUvLspsxs25-S)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7DeH4aGpYkSs9M10j2mH2T7GpvJwELZ9226YKUc53NpJnO3jrNaXv3gztC3UKp8bxsMpdhhrWMOB_nrq-NWDxi752pXnKKVyBEKFF42gnSpb7c-nZfMElaY70jvHEDR5x9gNGwzIgT6-OU_DH6F7lge4n3XABNu3Z7l4Omwrk-hCjv4w9x)
 
 ### Gemini
 
@@ -2395,7 +2395,7 @@ SVV, UK and Ireland 👇
 
 How about this ?
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5d96tABpx2ZhZ8ifyBAdWsbGLmObuHoJjX97LCUOQgCQ1FHPU-oGq9IGGD0DAVxK7AYgGq2Kb8Zh3zP4oh-BUi9yWcmYYxlDSYPv7HC9M0ez_kwownEKTl168G17GAuY9j1j1bjmVGpDx5KhcrfGhel9AOQZEJYSTlsFOBPan8_sGLcwo)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7pbmfh6mdcuN1pYfYpj8uktIatrNNC-jMa2tokH6yACXtL07Y-RO0R6Eo8CHId2JUeVmUni7FP2Q6R0uWqqsVCgSQt19rmXcfgS3sfPmwoS5Pw0fP-sMeWbtpWUU9j1GARajwYpMP1ftOHXVtSSq8iHPAbLWv0mC7eP5hvjr3c5UXxJQrs)
 
 ### Gemini
 
@@ -2911,7 +2911,7 @@ Vestbee?
 
 ?
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6OEo18YBjKNjKhiUtvUKrR8SSYfL03i_RXZUI-bx_pPA2qVt8exZS7qfnjp2Guw65LT62i1TTQYbwAtUj7X6AjSRMonHQvLuOAdNFcECu72HmuyBPKtjg8f-8WBQaI_I-t4LwuKjqtbAG9_0W87Og4uD5PvOqxtZGclGI1s1CJxOnOH6-d)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4puNvvqbq5AVOaupRJx6qOPBdXLL2RLYW5gZ7LKhp6j1UibbP75QTlLB85J4gU1MaM1XekdirqwCBg080sJ5ZRxbyJw3Js_claqbFyNCQBQy_N6zDjpAABvJgowJXGe3ytOUun09Kh3nIYBA-Caf1S3AWPaF62lPA7rfUhLvWkRsScTXjJ)
 
 ### Gemini
 
@@ -2975,9 +2975,9 @@ Here are the exact rules for the **Newlab Founder Fellowship (2027 Cohort, Dec 1
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4UFowxYZ6uTQHuT-EmJZje7o0XRZdLu5FISuYj5hfIEw1AaClOY2L2ATsiuzwkN-VHs8TZAppvzLR3nIw8icNUJKWOb4a-Rs0gd7LpR7cL5v7pmq4bfe_zTmD2aO6Bt_7XHW73lOZdaPM9Mf_7dX2JV7Le3n0eP1AJ8W2OfUYbyAGhxggE)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6YM-aM-gH2Nc6PEt1ehgoZQPnfrf1ivdRlx49Vn7MQPKCA-rQffz5RrlEFZb3LIgzgbEkUQr6MNbkd7Nwta54bMwEzNXZmW5u_C0kn_ixmpC6dG3yaxSNDBwGsdrwIpDT9nS-fOJeJep54pf1Pv9-q7omtJfKlsS20hiv9gf0OcgWw4voH)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T74IBK8k3j3cHt3KVdDLQgIIImCQGY4wUC3Du2BPEx0V2sFteXMHdDEabcyh6ugHI8RpyJYBzVWTtbiHDjhvC0V0xBvZ177SxT9dvWfw2Jldz9vX2MyTimM40pf_Eq2IWfchssRk0S9R5B9ciRY8cYb3HaaHpdxsv_ACB2KlgRNMenCJbQ)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5Ti90aj9W7zn-szRHQk3t7r2jcSu-RNLBCG6KkDF4eurIXnRz5HV195XrJ52UUE5K4rw-86OXjmt5uNT46h2yiYJ_p-JChaY3_0O3pym8bVG9khYjFwvYAJvSHYmk_D3XA-f434uXXw9A3T13XvMQlKoZkwCuYOcLEsNBydxoXcuI5H4s)
 
 ### Gemini
 
@@ -3018,7 +3018,7 @@ If you want **Ascend**, **Vine Ventures**, and **Beta Boom** added into Section 
 
 ??
 
-[Attachment: •••••••••.17.10 AM.png](https://lh3.googleusercontent.com/gg/AATV_T4wy7f-GhDbY8e6AuJ4xRLRTTMlKkqLgt3UMWa-Oo0wnaNg_rwVlyMAzVMGchS_xiAHuEfiy9B3NjnNoHSncUhF-I8X1jCnt1B0quNrG5-JilEn1kMLXK-Q_1kE5hwTpjB8T6OaOjBYV48SkBHro4ld3LLJ4lWc9Qh3xlmrIHiLeNf5k3Y)
+[Attachment: •••••••••.17.10 AM.png](https://lh3.googleusercontent.com/gg/AATV_T6wFBdTAXSP3Rj5iM3H1f8OUcGVNYrHnMvBDZsVkZoTqmvVMQX2yt2uaBKNlxgOy-rMULLQg46lU9mO8gmJQvYcs7VRZXuaRRWJOfrKYrQ_a0n7cTMUOcOzPv_xQL_IN8j_-txbqMbOuuHdR319DR2EsuS5owlHCr2WecR1iBmHdQcVrgUN)
 
 ### Gemini
 
@@ -3064,7 +3064,7 @@ Allaince ?
 
 ?
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T40_9lGAUMpvkhXxzIF665mssw87H5Sa-NOoQxlLFt5_UujGsCZufn7hcpiHwhM7QZgJQlPW8c1dc5Wl48OaX0vnpwHZbcxcBVAmyhur4l6VLLiScnxja4qIFIS10jFoH0xO4Us0XIA06C7FdWfeMbn_trFGlNPO8cy9nLj2qNlFW3CFBY)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6YIpIKi0sX9f9gkFKz6axSg3e1R7lViy1LtvTTl7H5NVr9SdofPY4mXOUGQNtrkXDsVLlfOrJCa26u_3ahCWJASTGUPRJQAJpsKnpjLcRYPRD49nA09RAIKHEivhPMicJnOaWDq1SjRj6sWLycCV0HoblbT8bMW3xjGfky_QjIXNiVO4gN)
 
 ### Gemini
 
@@ -3218,7 +3218,7 @@ I have updated your consolidated directory by adding **Surge by Peak XV**, **Asc
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6QfiMx-gIvX9IgPiHwzuxeNYn-SejsgIOTTt2OFGbu8IN_MDJvFIMs6hj84sKTEcq7Ix8jfm4mY4TB7yHalWMsLERBqe-oKRQZX5KCcYeu3AJBqlyRzRepCL3BLFmCTvzzYL8WpMJKR75C6vwO4RrxBQllPnBGUpDdxUvY6zSZs6u2_pxH)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5jqCyLqJJZh2DL8aI57ak3KFi_wOKXVRbvZfxJh0rrnJ8a8eFKZg9SMMtQF4K7AcTXByzDBVoEcia_aqCI0_o4Yx_SdBi4xdbslDY9LwU454qa9j6iZzarbnmEtVyLGwJvEVZQfOAgCbXh9lNMKg71aCbhcXx5hzTdUiFYmJDPThzrnhM)
 
 ### Gemini
 
@@ -3238,9 +3238,9 @@ None of these belong in your startup directory—stay focused on **Afore Capital
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T792Or30dbPrOJr6eVK4nv5ESGW6wXEZlhTwXd2gbpIWwTbL2ofFeSBf9v6c4TK8eGZ0YehOVLlSDyhsMM3NjtE6O1OFxpLvWmGGE6Bldch1UC9Fc0XTpNztO8dDQwWwNWG68YFVBnKoJtYKVa20SOYWEbEedh8WGPY8oNvfMY2xcikNpM)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7iLplgipQAg9zHlbqUxDINF4zVtL6Kgd0n89gac4i0vP3ZWivgDHUhpASspWz5vv2sJwfjUpk8koRVb9BpWpe5P2rYSxMdAoWETzaLRhmGvpNqHn7-sE8aURHkVI40SZjC21_2VsKQeiVVRr4OuUlgzCGCa8u4phcnk_MgtZ-qvJZmOhQ)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7sDNgLcB3d2XQW7fl2YbVtHhgmeeGZlgPZIdHk7KC2_qJ6Y4usKeUgEDD_k52JbeNqJuwef6jXNRCaJGbupjA8bk6MngDX9XJCcWhjuKBXu9IvxQNnaKfLSWXEwl2iIz9hZlh_M983gURq2svEEKkF6C5-QL_orE0OvoZ8-7vikS6t9fVi)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5NMJIAIlD_QnkzvIo-uVuzKhTDkV57cPf5L2YcwEu6DHyyMvZPccohkFeYQflRK2oxHdlN8VMGKLfG5hZkWkHFDtKWLhKOX5kpq2vK27S6WT-qb1hEetU4zBltq-LiI715HJQMIxPWS7ahIg0GCzsL4I800b9j60QWf0jjrJJgjmwiXEc)
 
 ### Gemini
 
@@ -3260,9 +3260,9 @@ Neither **Accel Atoms** nor **16vc** was in your directory PDF yet. Should I add
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5YuCtCvTPsSY77nJi_DTFmKm9M70_jjHAylFsP-NkhdKoinG6XoXJPCjpENPNVDsgl-l-pbdEDWjPg5y3rMPZx1Ub3v0u8HgJxBmb6hHCN0EiHnOJP9vSsOzVN_7HVLZ1nGmoqbRShDX7CQ98gsUSm_uvMvKKOx5iudrKxnlMB3taTY-JW)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7e7GILsUKc-S5Ey9FhoD1bJKAPxjpEQiLZ4AMIbXc3pUaSuRTYbjouoEGrxwAOj9EQ9P1TN_WzIQiWr3thY7ijsdf-bu77GqyeIG9EXoa72NK5Ehsi3wTewIRhPQGECEYZed73FvQzAzCpyvf-XXu4aCAJlh6OGBm1i5iCUj6YEhbiMAjJ)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7E7lHeq7HxxLqjMYoeGxDJsiY2-rLqGOmScV1jihfBcuWOpG_pLUVPWCTxnRvaCfzp_fbppokmZ21FyJfCcM50vTSKsupIbMIiUCN6AgMOr5bkX5b4p3QXX0lcfNcP4OgJMhRAhYfo-HaXkNRfw0V36DEpx58SAdLTRlXv7ZM0VlxMmAGb)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5y7zFc5eoDZa-GpeHFLNl1Al0cVWlPXFkW0dfTksvsvGdCdrQekk8Xo1S3ng0Jn9GJr_dpQp-zNTvAedkDzX1QzgwVhtw6bTFAMgMm3R0XOBAHOP_SQAUCsOwwF2dDL26zmfH0WfNsGyDZoxJfMfCxLZJvXYE_xFyOnf9iG6Fweg304ZGy)
 
 ### Gemini
 
@@ -3428,7 +3428,7 @@ That framing proves you understand enterprise distribution leverage while keepin
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7qn4j8S8vlbE6Pq4lX_WkISgtmvsuwu_FU8uPzkSVZaMgnFmxnnMHRDFQCaVYlrgbi0vGptqbFhid4NsmO-rYm0RoSPGq6hFwMYcgLw0rkXCGwl5YnClGiJfO4YprKjidhhcCj79uJUdIjx0b6rScPaYd8u5suj4YHN3weZ6kp5hPZ6TI-)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5kald0OG6Yn_t8qB_25rT2G1-0lKl4BMWu2-9gH0e50vRGAVSLvqdHEIJm2PcOHgU9QMkH-hmVq0QTnxt0hYlqWqr2rwDxs1DviG7YGyyHAoEii60JpziNfcDmr7AK3Kw14SbFCZsibtVTgrmiwckqfNaIVHuF7Ld1lMh49TV_whWVpyk)
 
 ### Gemini
 
@@ -3538,7 +3538,7 @@ Just checking if you want me to generate the updated PDF with those **11 new eli
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7jYA4CY2u1rdZRIluIePZDgbUtBGxNDRXUygw51Z45vMlVZurh6wmrLTRjp0RdUc3Dktnfx5mNhLcGmIU1FyH_XiHAY-TrGg00C0hE1nJ1MPJ6NC1wYNBGL5vDcL2v64TTcT2XH1-P1vRqxXHqO6TZPnv-MlZM_6fVzq4_zsB1N5MF2fwl)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5ANWiPXyAFcRWrGUvztgi_nWxg9UeQxsT58o8epBDTdO1toCck2QqGNIOAo4bI2aY9iI4UKH7ajE8mddYj9fVnHmYfREqvR_spcbzoBe771I3VyGZTuaC_C-g40KArzJWhkKqpsNmrjotOYBnK7cJn-zsGxDCVo2p8m8vEiJlhmzChpx0)
 
 ### Gemini
 
@@ -3565,7 +3565,7 @@ Just checking if you want me to generate the updated PDF with those **11 new eli
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7XDiL1atLrTdeY4u4lVh5_ImkhrOFcI4ZZmImn5BTzBG1hGSciNMkP5K342ryXWNdFu2IvYuXhmza0u4IRfybNTGyNHWwKk_eTR4Rj4qPUxPPX2Y8MpSuf6VAT6Ay6cnj1FvKGpGyI5Lvv4FbQtMPqSCN5Hi47PR4T-xmFYOvD-Xpc-dyr)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4MzZC_bz903FPz-o9pvskYUf_LccniPHWdmZ62fGcud6XUxtGHQVhGdwk2m6uUpxvzjQj1OT9hzZ0EEGQn_bneGodoAaMBhnncz1SqXD0kuyhSWxn7ZWgKuGkcxdrjydbJjYSfrtKsU0kLVU8bwOMORuThcvk5bINDKqeL0c-eWHoAAf4r)
 
 ### Gemini
 
@@ -3589,7 +3589,7 @@ Just checking if you want me to generate the updated PDF with those **11 new eli
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4_o3T58BIyt7KoRs6EjYO0AKB2Xc7hkkkOcAkGNVD2np4ftwdJ_hx-b9eUgDFmmPq4bHj2kk4hNiftRaISXo2lzaOnmwSSNnO_DTbvwBlxTLCYY0dlX1s-246_5-N-nRqfV2_7E2VdDrTrU3KPziafspf8KfDmwjQQiegreJN-vNQaO20)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6ENCOklfES55eOsKHTzGQi82RdKD20JsSXx45-Ks55jyVdhpVEjuSXFdkRRILNvBlqe6rx4WIVFwelOuOoyj-6Er0bfe6zFh96oITdj5vWkDKwR1tazXYXY7IEE7ZdgDXHQMJEjMiDneSDYDpSTB8vAzsiRbMqdkwVD7G3EUPw6cktJgA)
 
 ### Gemini
 
@@ -3607,7 +3607,7 @@ For full details on the game-engine eligibility rules, you can watch the [$50K f
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6HGFCjP3Zvu5J2rIPX9Hv4RHRg-xXWQz7_DZjExAPgGM-Ef-ctBbE7vcJzxPQBZhq6CxPtaGz3qrbikDEFk03yUUh1jay5wu18n5SiHTdZPBGcg0GKXAU7SJaIVrS2dwiFfXnN8XOSccRVCQboiSjHcZ-ZV9NYtZvoZVtb_r3dcCUVkqw)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T51AnnDpeIHIrcaDL5SvF5doVjT3qRSv7V1y-vLuomXm_ytrDNJ_lLIvB6yG-SzgvFRs_R1j2RhCaVf0EpPG22TOL_CUjCQ9NObujb6voy-Up3En_RsoW_4o76myb7ITGUwM7ywTugKU4MKGQS3K3YZtF3fCbohqcoi1wU_nA7E0juO4Iw)
 
 ### Gemini
 
@@ -3816,25 +3816,25 @@ Want to start drafting the **Together AI Studio** or **Greylock Edge** pitch not
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T52vwk4gyTlkgbuBgbO4hHpw2CF9JQJxEheTHKTpq4xvXam2GiioIzurdd_zrW8jxtNxAAKh6u52N3TzG_9b-RBdgzHeDSO6VoRMulO9beeLDEtRNFtHCfITjyK4iMz7ka9YJQ0KyDGlpPCXKd8fMgdc3F7u_IBHRckwyQSxKtSSZ4qs3j8)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5yVlVMWUF2iiZAoWF83AXhTvbE9vy_PckgeiafF8k9_9fdpVgSIJFwR-A104nlGZsv16sAh64-JiBeJDTj-jvBkoQT0Rk-VWNHOrYn5y5JEjVf00X5sb5L3XXGwx7X77OkRYsAlo9R9TM05XNshG2W9-Y8GSAqfzj3K34jqSkNjux1SipX)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5YNrT1jA7jzGN0tBkU_9xZf4VSoZdCiROIIWRgQ_uufli6Fv1-ebQA4bucEavLIxzgjFYzKhLUQ2QReK5BywAlx_R3shhFJ5PLxdzVhUpXnFxALZAG1kZYq2aPGtwy7DdVFSRGdrbAhEDaTz7XtdBM6Z4R6CLWtbi7FzZM__ARi4UHiyM)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6w3JgfFw5yWXVqF9JaHoX2JopTNdWT-B7-X4Udm6yu2rxKZY37TjBDXc8duLDzbA7r86hzk2npzeULNuevfrQNNnIyYZOSmodsiwh9mZVSz041ytnXqXdeF2jhO_y_ULU1BUZMn-zObQrR3lhmHeab2e659L609fsfl6Q0f9TcmgYYwOZC)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6Uvt0Q2uq5UOl02rJuWHJr8RLRVldVuMv1U7BVXANlnRuAAIk7uH7iQOoq9JHrEe0r851g9JTVsW3c3b0YEkEplCtBGo6Us1EJb9rNVqE8w5Gx9PwBFFZ70TCfUK4xV6jI_vqkQbGr9jV-etsI7GlJfSJ27hqT2WDe2b5fbiFZ255ter8)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7JfDWs6tZefvgDOa4DSw0ppkJt3qT2qXzhrDkR2vWCzfQBsn_AwY_AVZBsH12_CwbAJr-cu6nLw1X2fBX490ARj-zK80_erqHLUsvfyg268-xY1sSviEOoQiX26Gan7oS5kFqR8UIsqV06n_HXUpwZ0Kn84ZnXuHvQHH9IXgUkG5ts1Vlu)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6u3H9byi-Ref_0XlCikXvdnyCKwvtIDBzcgLJ-KunS41GDtMT0GzxvAzrCQkg8CiV9nmSYLPkLoYqgJpr3qPHlkkgD8bmfPIdIvH85zR29N7hYjIv9vGhW2gV_bBESN9QeFz50FSJ-PxtLs5-PVru9_FQhJRQGEEFa0-niUPlZ8poxE47B)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6e2mbyxkvckG-XT4MjUbaWsL0WClNrzewYohbDIk-Yh7nlKcVzXVQm0dh_M7s_k-3tSouQuPh4SrfeXXE3SlI979j1ro54CKZaRT_6UmMW1kNggMXxDsGQXBsVfA6Ex6ZYA0iKlZMgAYM-eXxzqNGc-HqpiMO9lj8BwDYHSCI0DKpDamZM)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4U33_r3bZofrup1y0fozk-nGevQ5DzT8NVvISqpkDsh_J0Jp2VYNfRKduRgNKjUmbrbxM024gF86XRBOVSL9J96ohszd7VtZhnzSKMBMAtIqzeEhIX5qcNtEkoAyiI89V6BCAxFAm31kDGYjjnAdJKsAkfHd4MkchHHn7lllDCh2UJMZvM)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7K8hjtC7lVMGfd6rmcLP5bCtJLs5s-8FbBXeMH4llE_1xaAvDzyvJWN6PCFdlA7JliyDk25ZZwfCp0XR2O0c0qKPBbFQDZxqux2eHEJgUki3GdPdFFfq37TsjKvu7yMk8xIoQyida44L2ZCGsTWTeokaAQA-UMOyLwAeTDNAtg4WqhL-M)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6C_2TtHC4B94zs1DKBvDlkebBwqSPKcgbt_-p-EuWciu-xt4ZUC5uDa5OVLHjanH2ti5JuN6MGr3u7vLBvmaK-jKZNJu5QT0a3E6jAyw1--BEO_tTBvppiUUh-Bu-zT5qkqGt2fCPmKJYm_Iq8ABqmaRrIyuJJuEwrNJ9JhIdFG3PMGuQ)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5o4wvuNb-bkrKenMzDYpsC29iidi-XY74Is0EmroMUkSAU4w_TaPQSQRQBQjf04quWcJmvc3ubshA_mXpnwC-MIRW3dqnB0Hc_JCQ9f8JQwYk5VucG2nhIP5f8HnMVl8po3LcIcUWhvrQIYgP3km21OkpFm10hUxhwAi4UZ00OJ4_JdmvM)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7WB6xXSBrdTClcQfBsTcLTLU8UI4B3PADi_5wHeVjFiTCByJdnzav01rJSKx8sMbKUraZ6Dx5UXHD_I8P742op9ZkbW7BbhB5_OFfeSBjm_oDbn77BODp5YntI_jb_EPrG2j4KuURrx8R4AFMfQxC1sUv-DPXS8zs0PCJHBH8plQLshWI)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5vf4Bo5kWRie74Mcgq5tVHMA2FzxW2yj6RLFeGzR6l97Yrna7XVuVaDCBQj6u9NVssPadr1hbRiMiSAjRE2u_z4rb0_qRSzEXz1xf8USH36hdhVCNUnPBf1xFlfSG2GJGs73WYIUILaQwTKwpmFjQVXDuDOuWk9fuhwhsj5DQjJUpC03jq)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4LmazQcDopZsB_4yOXo3O-Ix34RmK-G3IJkHdc_pYGF-SeWwHMP5KRsgRHQ44u64iQQTGhuwOIdYN17He1MVYJs3E9SLNQqRzcpaP9lxxoFWJnruW-JhZ0fn3ohzo0gs8K4Ig8KecSBs4j_2dmfZXuKKGVL5NAH5IIA8uBJloaUrhIsYo)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7IhQp6uOwnJQUp4WzQwcEHFpmh53MVIItBdFJ5ofC3zJI0-OTYjy1cQweDaIucpQKMbqhqWD92vLRVG47vnW_umevEuOLz0brrUI4GRl-SgPxbZx3PTEQXjiTAY6jKTa91DDYyUDH5bPWezUZZC_PkUPV90CwvVYhxYGVfZhUCsljmxOmu)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5Ri9SsBSS2V3TrKGpteVMPUwfWQpCOefRMKpEAZK8XaWsML6xEFzvOLVJjAnvpjOErkpmR2NlZ9Pq4gSwAzghZwh4cYOvBH_o8z1o_BjVTArW8JCQNVMZjFtTvJ1RKhzuq2K7kZOCQ44zFvDaRmS0XMd6ZZDdBtLUg5bGtQwgs5aHBNVQ)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4qmPkPyVIvojslcNvRv7I_Jc8lIz9ThjEM4SB3VcFsaxc3G4Pvmwk7WIeyzfek4nxaURk8sjRJdFSf2WOpa8h2awl9B6XOP1eNJelL5rQhJVQEIAoT7iUvEfrFt9f1qrRjerTCr5x5XOsjPD8iW3UvTBFxSJsZGyfDuzyU08DxEKnfUDVY)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4vRoNwaWCJdpzRFvDJcq_DW_b9s1IyBDH95rNHAHrdsAMSEs-su_wi-EdEz7DXC3HFJstDQOjks8qambQEMdmAWbq0UxTPF7OgORR4vBZFfn3JulnPhZpsJJzFxFdvNOQRP492DMIsn56dE5DAPZt-v07di57vp5LH7xMPvSW5J-4O5LQk)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7_aLhPwF087d11JiLt1s1b-GBTxsWR6zADIquhJF6VKTrpu_MPhZEpyFdeWwKLY5u6Ckbcj_dbK8C3HdDGFnSGqJLaQTe7soOJrEo2VAc43nGzCDIHIReAo7fj5mRSC0zSgMP7qGWHTU3te0_Xn0wtYzjLoIJOR4fGwZB5ka_dBc5Ctz8)
 
 ### Gemini
 
@@ -3874,25 +3874,25 @@ Out of the **10 screenshots** you just shared, **only 2 items** are worth consid
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5K_Sf_tOIB8XLaxmEbyVd8L4Pe0p4Zju48N2hd4fajNmd_kFYueMNtiiUExa7X_SO874XtAUxTA77-hvmhjgSSq76tvOPjVFIYtxdYelZ5CTBwK_DdDR5GBz3PZe6PF3pp-NtvuERxNqHl20MNARsd7GoEbQwBZ0VKn_N6o43i3tNvalM)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T61HzGA26-iLpBZ1n4lObBpEp3K4b32zscPlJw66xQe2GlkzRW6q71DUe21STDghzQIxb1hPhv2dZDMrec8PCNUrkLkeyWJ2xr3bHTSXfQ7EqN3rGmV3wyyg_PtJ6nyHq6EFvCpjcjRa5hj3boc4xLuEEcUlFw5gCDoqhaN5OzKpN3qhI8s)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7s59JUgRb-3yGqLVjUfTq45NQdYy41_KrMSMnRcSjAL-SdEI9z6zJMRww8oan_q34uTkGvuLScxfpzM3TAmuVCJgHIH5kXGd9c-XAY1bX2wSnaaP54mu2ZO6Yx0s4gmnnkxos5rW8k7lQyXBCfltyVmyDsofQ7Qdmjgh2vOb9BHlvzKnM)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6oLaYeEKGNEH7gbPwTQy7iZBzdZlPb9_Li-MftZh10tIl5Krbm2fCuQocxeV-4oa2ZZHYq-30dXqgHSTrCJfjL_k8oTOqxmxSDAx03buL0QP4wpk2DzwwdD1l85GpETXoTV_x6whCDoeUDrFd3rPSrjOkSbebqB-Kl1joxBJxtVC-RVvI)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7d9vDzbYhdijC6bNkImzoVN8kK4VYzJQ8ucSGUvCw40CmorEbFH78VnNJeYSe1x0F2z1_UWDuDE3jk-XRWiwV8CgCJrea55cUZPn25XiMQRn1bxrersQsw5sH5L2NPoaJV1gfO_3tw-YNM5dUySzwFmka5MoypmWMw-IgdAgS33k62lw9c)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5njfu8JzqSLNeVrv2s_jU4r6rnmbsYr-WcLfBacQEyr81psl3K12CKBnwPeF362ygYPcU2g-761KtbqFAfm7BZaWHhgAOuroNMm91709WoSKxqvFbPMayfXUTMtmZLRX5SkcanoUiEXZUmHTP3BeQNZF61OqA7h-PIFwVg9JfpvwmufSg)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5121qjZuT1-fJGhpbYI9gMp1xnU4qboJEkcF7kwtelziyXGpbV2w2iCP5ER1gIOwmOvHxSFzwa7VpMQ3GCm7X96VZla5i1yHm_x6YHvS0KHNxUqc7Bb_a8FnJA-F14njfa1yJCfQZPJ_2LxW6rXT3YKog8taUjEBPk1cLLtPd7_S0ZvkXo)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T64-_WRU--VjEcjh_vUrSJN77JTuII8i6xz-dxfwwldNZdJHGNB4WYyIENVJVpB_S9BQOSYZ2BVnKh7ZS9IBvvh3AUGX4LHcgk7YcsTM-TLGVWd7gybHBnrFpH3gvZw2DYt6HE7G3atmEzLxYYclQhWlFE3e9q4jWa3xVStCRfqZtkzIlyM)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7MofPOcgiYvf53-rCMk7QPVRUWbBC99fYxZVh4e9Ajhtmwe2Fg0U54qAi9buNR9VZmN1bZSxX0ROJVNR62PI_qDDh5oKuyTnGagzci2sjVNr5mt5sQvlDIfTkf7z_4V0s6qfok8AGnkNGpUiBB33ps6nLggCcIAFAnkEEDrirfQhzWxnwg)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6-faLBnNT-Ajgxp43EQ2-xSjyNfAmi0m0XX75cqHuVJdmLA7Bnx1qn_MhHKuZNbu49YXxOS2R1avSxeD_eYY0OsrK7Vof69aH2299ntRDPswqIE0t1RwsaH0bt1bNfyLkWh1XS7lYUo9arpBjkgI2kkNntZ7ozwu0GkYQB-PA55i8ixgc8)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6MEsPU3cXZUHfp5rYM4KoqyGoZ5EBRUZPgcvL9T3XcKF3YBw50Uptj2VU1BNqvrHAIPfU2VhQHpWs_tKInSw6xjJcR-WKogRoZ8svYWZqtOdFBT5XDuCJTrTWKHwjvPoFBJjSZ893czM9cpJij1dCzeqCxhlSgbBWK1GNJluEZQQE95b4l)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6R1t_RKmeWIk0wqJyb0TbPYcQ-9k3kqxNHH0T2lSfqo1O7Igd6MFMR4PeW7OQALvgWzc1smD-8gQcDf8IwnJA8_pOhSUDMcBGhmnYUY1capdJF5ZTfKQloB6vqM9k0lXJ7-JME8Xi89sQg9kIKSnsKQxNz-5TEhuA8EEsVN5RETadCsCvd)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4Y26p5qlJipdm4-HCeonOurSdFu7eYBgEnpkb0KAiIr-zmRk7SrzwWs-tckgAAmsprwes4psZIsYeZ_ygw5pTRMfODSBcgNiSkgwjCSKyBLRr7eR6C5nWbY7s78w3H5vSoVkXZBdxTFnZJkupiuxLgKxZzw5hsraGNF16xVMywUEngLeS4)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5PVACDRdXQpKixFuyhAIpXomE0p6-zr5tA6N7_t6Ypok-z1k2PlKH3VkQR3eBp-qxsXTbb67gMURSf_L4KlyXbeFZDzT0Syvscz559RHpL-TIEMEfPlLaxYsa6Wn7Qg37yJ2GLbi6jV5WJ5CpxDTrc8L4PzMiQrOn80SsOydDlPhNfzRML)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5M2W2HSnTrKI7Bnu_ICealKbdBovLlkoTMGqEIl_SQ_Brw8ZlesaACTTCk404h5BKvCPt2kAD3-n24jlZxxdYAicp2F0zogxZINEFiNLC50aBpJfUVuPSxf2LI0tN8X3TWiqTGnmIjeM_m9g_AVNs_EA6Wj7Vn-UfkHpfKRPHzCvzqs55I)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T76dt3mV9vSfoBSURsC2XD7yQclwx4TJTtu5Qm8TEVOJuWSlD5dgh8RlKqsj6eBfOkMXlVl30AawvWBiYJkYORyT6J0tTsPooO8DJNTaQQ3CEv1DAFnNFaMOybWZADkYkHc3r84HfV49teWpiRKL1IbC88Kw_VMNvyTZ7mivGTIcI9fhr0)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7AKhAxdjqHRQg7PGrgTXo5IBEZeAcRMm9-Gwah2ntWgvxTtBuFdvXn2Y4dYEJNxV1i43Yf1ENdQK_nZUzTDy8YFPN8z8cUuDABP8srQDhAaHTvJsfwN-diLo_CP8o75lmFFrZ3_bmOLcoAjAyL02S1-wfrlWKdwtOu66rzRykJhdFxEEdJ)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6O7aKkMNoF0ebpP0le-dFhS8Cvp_EodF8EFdv6k3iVnHnWNRiBj_hQ-6kNaWmvNwMOLZHAmTfcl2vRnW8ebkHNCcHnqwSz4g_4JI7m_fbHTBqPehOgCVc-VAs-4XbaV3ecxXtN-D4cHFCdLqkC9lCPer8xpBTdaBtY1BjC4z4KPPd9ArJa)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5J2yXA1gghU01xfwp0MPzsWvHHAi-0s4LPoRQgI0fTHKR4c-aaftWlw0waaIncKC3N5t1dkgRh1dtsgQq9xFm-yBpjTqJp93UFwHOWwDGA34Acwp1pPHqbqggST3XFlE4JQgxjrPLxHR534BR3wZOFwnzhZ2sW_CJCTf7M_1dfNGZ1Tgc1)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T77RLo6Npn6YqLVmwlVIlW7l96q1P_1UTy08RuktQkeU28Nh2UhOp8j-ZKK6UZKYcAmz-uXdq6226g_UlxHfNGOGOWiMcZA4R5nv1yx9IWqBQtfHeXaaiF6y_kaQsR2qVXymM7Ey3Ku59ak0aX7JDk8U8zM49OR6eNVOPlUsMyFdFC1kgRM)
 
 ### Gemini
 
@@ -3927,25 +3927,25 @@ None of these replace or outrank your core GTM and funding pipeline (**Afore Cap
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T76x24fM1sNX21IWgPwgvJPm704eVfoLu2q0sS7YDNJ1rc6O2SxrCLluZkmPE_xOoK7LVHKcUf0KcAwhtlr7TfZVD7VSykcKsKTnS5tGtoDG0HSvFnDEKXy0DImLaz7w-_KnT_1i51v_wUwE0uefwqxmjy3sVo-3jnHEv6CJMpMdJxCcWto)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6_sHIMlsKTQV8IRAmFlWAqzKk51t0aIPZaq93lhDvpVcMYKjtWEpaDw7QOwXdfxh66Ir9SknqF0fMbNrGXx2zf-0DaEDXLdlaUovvM5YLBUzPHPiitkPu-4umPO2Evt9ifetJ5hht-33p8XDkSQKxqs49y86VBHw2R36-0wNuWwPdjFI0)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4aIrcxoMjI-FeEHwOZIGsNZqiNaQ5BvxHAbCA96QHWW6p7ZOJl9DVsnckCRA2OTWyvdi0bKWHvL1ufhCO6iMDBRko64A8cXzgUzJewc43QeYD75rFkQNWJgWW5CaN3nDMvta5xmlG0GusD0XRqZeSoSZ24IQTqNpc2dYlidNtjetvmw6Ro)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5goKMpbBGIboGZd2b7LrGgoZ8rBw2y_Xjc542ftaHcvBK8tWa94qsg6tykX017B-F5Dsxq6hZy8iS95XOtKA9WUw1DozK2MrO4PbeXnsZLoijCq0fItvsEKNwbGT5VN6DCwRcF4zLOTjgPS53_ruzMkuiy80ncH6iT-9oovQ2IIURHp7xm)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7WyJ43568XuUHpXsKJSwqsAZ9wG8SX1lcqRRB2X-HeaHqBQoxgIz-jPl1qngyqyQU2xBi-eIP3G0UL1ZxSN2_Wnee_D8hZogt_4rwxok5L5ku5WTsC1LEFJVqhvoazu93YKLoQVWJ0kUo6bc0M2_UdVmgtNVXnqV8UR6aeV7dhprQLIgiz)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5ty--7GGexQgax9D61XU0lG4mGXEVdSHfDegvyV5vklkqcZByBUVQUxbDQkPM5rmzDc1UAgt6AgZ2mSNERnpywpFfcCJdh9sJMmwveM8-wlCEDocKpvPClZWo0_v9dskv4EbPhG7NiT86xIBgAyuoQ3ls81WWWz7R1Q2w0SjaAOQEQ6zVg)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4PXyLOSAP-P_xBUXIinopXvU_FYHWpht_7VvT4ZovyXayaoabhQryk853Z_VW_so0uD7VeSG3oyrShtZHsEirI078CSGoYnNH2D2_EQNasoVB1dITDAcoD9cr069Rpzn0emcB9psVXRomn57Bq65u91yg63K4Mi1v9EypGuMkKPV4J0AQZ)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T67ZfJgywWouva133TluKF8A9psr8PqrBccHlMi9jgRTVNHN_pzpf7F9CsCenvlN4CJ0xSSo7CWaVSkLPEtd5BPocWY84DceBO8ieKkVmDbekkTalJvUOZfULMpyEOrOcLaapLKssc2WK4Kzbq7ESQjDF0vUXZOXmpp3IeIbMchP8R72EUG)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6YoFcACYz02DKXItXzF-GV9BZopiSoYLLWZo20dYV1b2deqScgaaIWMfFi0XzSXMX7uVM6KRB8GsrahExVepJbUmQlLRvJoyODqmnr5xRvrNcGnVvI7iTdKcUZPXq1ddGyaYVqglG2lQK1hpB3Gjpfimxdk31pAD4NPc7401hwuv0dUZIZ)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7WeqHscSst3ipCE_Bsg2PDz34NcxnGDB_LnSZXwBqwafc8lUG9cASb3LRSP3OOURh4JkngyCnn5_v2nqh3xGqPBCZ-eyuL6vtJ27Xu4zP4B14fIEZCskN0poogo-7bWqoCXdA2N_GmuFO1GRY7AX1HQaTwGmb8YfC8O15FSbcJxLPbj2hd)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7CDnmUxfOlu6AxcDjC27zLrgV2_loU1-I9P_Ryi9QJuFaVKcP-sN1K47h9W4o37mZZxyzBLv-JPKcYDr9-vcuoRHnBshMJ8qxTcylARa96JcLWvNrFheI29mbIERQEv_p1C8K9GqC3arhcMUHgFU6PVGJuBCtxQ62W4vjtl2Q_eJfnOONA)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6U4VuWUGBa5QejXVwgDJWCC4z7bEJaq5CCDMOuNWqw3-BNfDkNsTLM_6dnAZlJum0GPZAb1eoVnA6dmt-W4d2BNVStmBQoFueEdesC8g1Lfjjpuwhc4cam5LAwTviPeIoPNxEdns9Ts1bVOOHyMnjNFcfOmG45PhvUuEZYEYna4reK_r9Z)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6K9V1E2JhVuehOblLMcROzOWVAtgizyMe9Bmd-0JxcSO_OipChnhqL6Eu7O2s7UiJj8fdxDrpXw-XxtT6oGaXdFSHSMyKjYlAfpCGgW278JXSZk--wYK5nC_EifaEo6NGKWtm6IzS4eDnfewVNAlSgYYNhUexQlT7FUayBAzwMcTBzNTbC)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6yr09xYBOpuZuWOxcYJ4yTTkIuSqVNtR0_PvmXEoCDEmOwnN6OjdOwXxwHsy5gJLS8SI-oAo_z8_EN_AOtPL6HKXxcqfDC8wNTVPgn0iQnaHCqLd8bLDUxddQLAx_sQpMrJQT9VjW42q1uFGTOQeWipjjjEQIUTsKiZ5Ube5GclfaZlMxg)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4SxRHggLu7W3Ufi7rMBCs4-CBhrZgn4JoRPJcS-qEYxyJPuD2Zn0wJs7e2vsvjhYUhYr_RH57xSSGfD2C75RdgX1gzN2dCmEvJx2Ubqi8WRtpP0bMh8HfZCSx8gMegWY86tdhro8vXshEfXqQrKrHJTStVYF8EYbPlxA8A8yuVPi9CNP64)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4RoG9_hFzauXYBGgUNtTPzGM08uvTFFouBom8AK7f5ae9RZaenPa1mqkcXLXDRqF7xJgkD1ymNFPGOE8F-bc_93BbbqmldU-W_N1TgLKLmpx15KvcX5SuSe7qctYeeiRV6SvN23ZpOqxN7Y1ZVlDY4oOsPVq2i4w0XfEy217FOC7jQjfYT)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7ecfr3mXNH93ISDxatfTM_1g550ds5NElEGsNpCvDSJ_OifklJywFFBtdBWhxMGBpsu1EZSJLf3Q5TscoHyj-tmMo_0_Z4JfKf5S-H9wHDnlUsf5ptgzzsD8XlGOR2UMdFr0ery49oT3l9Xl5DGBHGT8JUFdbUStkiNoQZINBAbM5PFDE)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4SfDnUXUOWkxro0nb9KDXTNthbFikoBtofCVgLCZndM3aGWt4VOVzhgriQEavLW7o_YmgVfPLiRuQBQyuEf26ZLcHnuLQuNah371ezXBTbCe1PW9XHKpD3YhqRg_F_6Jh5aJx2R0IjY8LEM6NaEgDImFVftA3Exqi2z8R1YxI4srNRChQr)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5Mi8btud1qy_tunMUCydwHmlZdIW6AH7uNWGGbmNBDf_LiIEt5JHUST9Nf4AxbcPtX3bMwob296f0y_yPIhwv-chRpQuS4GxMgeKdLdeAzE8V-W-vZ_CIr3RG6ZkP_8JYem11NWkYoDRvujnNwl8tM1sfK8YRkfPchqyC3guX4bDMkvZcO)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5p0nUYihb8DcVnnJpOuccb_Pu8nvT-mySvU_TD3E3-qqD6hzb1V8U2-uvqsedM-m8uJ29PTJRPtMq3z1I7Z-S79hGQde9vUDLSUBPsbt894Fo0InULGPNocygtTU2exNdXwuKRAO0jPz94qa7bQnaYE0G-QmEOzLCAS2Zfq7ct8vqiczLx)
 
 ### Gemini
 
@@ -3981,21 +3981,21 @@ The only actionable additions from this batch are **8VC** and **Silent Ventures*
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T74-VREesBxJKQ8e2OMenvezA0Hsu6v2nY-nDSBY56JQh7zzihxIWhh6mDvPPShfJA162mZhoBJoxlozCwA6vHjo0Feg3TG3g9IK0RtVz2HraaxqvG1favhjj-bsLgzU5NhzbjHuZvDAbSHvNVKh17tR3OBAxqfZn6Mpk7zrzCD7CApg6V0)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T76DzVfLU1YJIAEZV-nlXwwqC8kIi694agVkjHPAbIFvI2eAZT-rnhq4nZfiNry6NblRgtwZAmhsOcS19W1hrs9FRAmLOAppLBWtSNav5wP7fLzke0rAIj7ub6J5PcFySKsfQwOh4GAV6pZtjCY_Ma17IaxoLuL22VIKojXDF1y0YVQYpQ)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4J_0EfaScM8B0AixYlJyaMGcwNDXnqcgX26oSp4SbnNSBpKKdhcKkCSDQX5zbH69hd91MM5UOZQ4k0JkJj0nVRJLIsbHNYikIXhKRFEllSEG7ZqxcQlmwVDsUARKnZ7AweU6wXkAbLKxAshCfLIam4cYuzRx3FchmZkWodG4OlHBtM-OjB)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5Hqe-lsPoXExbUNUapsqHpDuVCFYM4n_E47WqafR8zUR5ir-xnNCuCs8JDkyimfqVNwmLgDsKDLYwBL8b9wiGF5L4OxGTKXusd-7NDjaumyb7nH0KTLuFXzebhpPeIOTOcDZebHvyIbVYmTEtAPrbY5f0Cab_YsO6jDwK8aMUIIdfqkEUt)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6XkI7tkU17NW3olw6ySackWGxoQbWp2NK0h12k6FOjAwfxxM__liya5KtnLoE223L6_yamt_HpuU7MzOiS_ToOPXUeqQWAxAZO5PlkQeEYPd2nNncraYVVcbdnXkO5-Cj7eP4eF7Qfx0Rspl8TLlU_KmxLte8Kkq46A2keOdOuESyaen4M)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6SCxtWnZdmADyqTGT4brE2DGqRp-GB8EJOyBmT8dS1ghDqw-HXlQkLj5PUQk_c9qDh8lZPfVt1PfgSSHFNo8Hyjl7fOhceeC8fWvQx-35SU_OVnRXdKNgSYnFcShZYAOaXp1L79x53_wfSG6bDI1D00-ElZKzx1_bWL7BrEPxXR7hCKuw)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5KtAc6CNDyx04U9zB3P3ugnzERXG-ukjQGI7l9tl58p9eEuDVDJ5zRG4qPuULj4ZhiJoNcHgGDqCpvw9St0roHxE016NclljyKAGuPVvGqfwsbBUiOgS9A0sqafTH7HIwt5Qqo9k1O8uJtd-qSQ15SRHeO_MyVFXYVbLqFn7tbN8E7X9hp)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5lgzRiNsoArrR_mAIFM9mnecGnjrbJLCSYTNjwzT2XWjaY6TrT3bMrOOE8GG9CxWb16lB3LX81UP_KRItuIVUbD06UFtxiRL-p_FHrrk4zWm9XJEWpWxdCFS-WIf1ZPEwN-ap4SEbyukJs7jNJSTlZ23W4Mh-8t2KnhuTKImN8v1_QT4Ou)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4qqBky_tS483wAnOuf6-AXemLPgRPwPqMcXgV9sD8JWRzJT89zSI5USgTx_KoW4of_1FqdQIp3xlqYgt32OGY7DAptKwLjRQpS4_H6D3HSiCo0YlUJCVkQ8Qv4urZnvRKdQg9RLiYa0FI-YAGTj8Nk1CbAIr_MfhfDwI-IpDC54AhPUmC8)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4epnBpESpmt6lE8ETchCIU58aaxRqwvWlW5BQakwWK5-3s51X2W16Y0iO2taZnsyodRn0trDOERo6j2ZxX8wDtUiZFJAypGgxoi3pn4YhDDIbKwq2R5YA6UeJSQj7YIG36wNPzE9-RExbU_huc_pWxEt32XUjqDOa4HQ8iwJ9n1TVBTmRf)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5_csvdgZ164wABEQqWO41XTHeyqEXIvTnbL8ECs7v2b1Rg5tBbMzyRBlyYhdO7bs2uv6euqxWl44ojKxJr4bAt1_S41kHB1kjNWvmApEr_i7YUHAAhMdre62Ayyq6bcP5BKfGcgNsOPrwUb8b7n97VyA7oMbA5H6M3Lym7KG0NeL0EmKFw)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5QYRUWBa5mlE_YMU7Y8x2DxqJeu9np84wOm7kwK4o7hfVZB1yLLXS8fUWi5WJ1GiLObmfAvK6fyKsF-ZDYSmipb5U6sOmlWVZBsX36seV2P461AV5DURqp0W3R2FA5p4vyrcmGoEazH1l3MJkqqiUUM9DwcDGRi9xMm1aWXQ05dRdEfCLt)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T69THOJtWEm9sAq-dXfPii4AHED4ApYUMQK9QdxNysamXOlm0nO3KfkbyO6NkmmMafqe5pPqJjr9LBJPPzdUQWftzH-0qIF838tNf2p5nAQ6F8M8qLRaAXckC-5p-QirDMTB7JLu93hoI8shWjy8lM5abOOZwGESp0iZjD0ghiUjVTaPdL1)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5pHiUFi9sUHvgtRdF_AZ1QtDbchsSjTr9j7_solE6s4AD5hPMYC2kiwIaDjBSsiTQwFk2L7WjiSZQP5oxOdXfTjRrG3UOuLH8BRLYYcj1pPUJwVnmxXwzbc7lyxY4K3b1Uguv8Xo_rMZpFvxwX4OTrMZSEwym9isHX7CCDEXC3aVhIlv41)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7kjZh3E6ka5VMII3g-NecdPdSBpSq5dm5w2EjGqthP9vW4S6Ks6nbTu-Umkli6LdVEEobdyOLxdz8fDVXpLBSmieFg4r_mJy-3Xkbh2hz6eWj-ub30GxHrEnAY3bGkekHxstRHIkEbMFxVk71DtxhuHlps0LpsZdqXHgIN9yU6kgUvSYS0)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6RpNqxhe_6KWcoHRNAlxjYDrjk0Bxa3ZE-3r3DS2Iv5l2dW4YGcuT6TdQH3njXvkznGQtO7nmQ4hKK5u1keO90oSYR5JhZcPPaFZbio_lspL_ODw43czhal2Cr31pPfi6m6H-Gl95MNs1giLfMLx5Cr2_jpCfkL-bZm1-v_Ya7RSLUQ6-7)
 
 ### Gemini
 
@@ -4034,7 +4034,7 @@ Add **CISO Network — Design Partner Program (`[cisonetwork.com/for-founders](h
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T42G6f8v_3ztw2dLTzb5YGoKlLFUgbfh7CXaDV0eKzpgrawgrukux5fAi4oD7EwWAFJUGM7ljrVtIP6zSU5akFcla6cqqi53cVxy-7PMXWUxJqNQk1AVpehIoeFAZ67ShRnf4vk8HjzJq7T4sbHr_DcbnPVb2a7yyCwu1s1cx1Js3kM1vYD)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5ZT4fhlXAZRD6xd0AMSGOnODFuqYC5okFkUQCSQ2jfbZuXazluZAtDjYTYE-FLHcwrrZP_4qhYee_7dXZr95JyCHEWu5OatBfRzwf2D7C8uNEhx2BhUjuPfUCLvOtDBm8HG8FK4tVqssVHeQBO9aNLftzmR9y58CpNHH0DA7SyUjBJ3Vza)
 
 ### Gemini
 
@@ -4189,7 +4189,7 @@ What do you mean by dual use?
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4llo3iOSG244zE2LqfWZ0hjImD2_ZsJ0B5ZS-aq2t70cyos9GnP0-xoCQmQ83Igv3c0Hjo3MiFh7Ld-tJ60fsnk8TFsU1tDYUW7Pux1Fdus1jv_4d3WNpAjcTnRqg5oNmS3-1joWyxdPxoruzAjKbsJ3_wA8UBpyBZqIsSdHZs_bw4yUG7)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5oDvsw3GGTV2_ptQaPRtzzTdeYy5_vzke4BY8xtopMIMaTZPur507u3s3FDAeRqzqXNgRLdyhKnfIORZwtnw917fYguOjwxy_ixtl82EcYW2nZaf2ycVWp-vbivC4bMXDZiMEsTXcgVovKlqj1Cw0hSvx7OQLniytdOeBkOi5h-c2QpQk)
 
 ### Gemini
 
@@ -4232,7 +4232,7 @@ That was **Macrogrants** (`macrogrants.com` — run by former OpenAI researcher 
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4jG-lH4sXaFvIKV3X25WEY0g2p23mb7vvgClHvq25_kyrUtxFydyqI9SM3dlFSvFq-9aZQ599QWr86Rh5lPGcrK-Q_6_192Cex5Ki-avaFNJAICMVefc1u-7LBsxil8TM6wUd-XVH1ZKhc67MXHNEFRxyGLoiTvIdZpDN4gQMIKrWyrok)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7mMgK8rbsjPpmrNuhwEu9a39bgmWmqQqQi5VKGT454K6mS8__nSE3lbZWBPvDty-Af26z7OmkIF25M97YdJsHiDSyNsVyu-y3l4Qk7LbG14kFO6zTYR5fCGOSuAQrkSrYA8TfXAi-gC78xZ0OgYNMF_NKM2ccdxYMeyUFR2S2ifPHUzAc)
 
 ### Gemini
 
@@ -4273,7 +4273,7 @@ Would you like me to generate the updated master directory PDF now?
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7Lx0v0h-ZI7WLnrdcF-8kmL420aaz9vTpfxTAg-aLxxiqH5dxuxGbdXzZ3d4UxriHL7efDDeMy7hBUbRW2uqMvyK5IrCIW2Oh0dNPSkwXwsSIN8FDORpQgy2HxhOP2VBRbPDHHvWs5OPGYzHmt2BM5IpaybtGkwaxjhxq5kLXkfExBpi0)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5f57mnXdhMs6b1lc-kgZZWSY7UNN6VLjgDOjG3H3yar1z44OFQtGpLOIz8yqsH9aGEh4ExGXVnM15IuGpRhJ2Bm69gnpJOtPUoxaC2REKAnPe9r0wruTDDeO5XGBvemS_420oxzipHtQMDMHtof0BNYfn4dacCFXuZdiy1ggNSHxo8ZPha)
 
 ### Gemini
 
@@ -4604,7 +4604,7 @@ Created the new Google Drive folder, moved all 7 existing accelerator directory 
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5J5C3sUjIDN-V_agV7ev8eww2LWx7wkL_KDSEgrrA-S3bmhsKvHM4hTC-IiP74a3grkwvE4cVN1VOES73B5BuWFbPHfBdhdOxW81U06v6DQrgUyr6Vkkj6ZUC0gKEBhPutZG3MFMeMlirLLdLUyHP91RzPvnE87W73U4WTWK5ax1E1Qls)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4n-GyUFizMNdOSwOPbx0SbFN3rnoA0l_NBc9Z2HO9rMI7gmhIhrj9T5Yp3CIk6PLE1ZwNv7HI4og0gGyBtxMiTEqnS496TRD2PL-bshZovMIhvIomhOeZhISlEW_VXpdjlU8YJVXoeH5Wm-ovX8eU2MJNN0fJYjAepunVbq6EvdcDqqzvV)
 
 ### Gemini
 
@@ -4629,7 +4629,7 @@ Want me to append **Point Nine Capital** into your consolidated Google Doc (`Int
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T59gZHCsF1o9plZIefY9BmkOeSm68I86Kf8rS5Z09XQ37M4k5ARdZAlinbJXXBar6JW35eiK4HJ2hp-AsuvjA0n3SqAZzOMioXH8qD2NmRC7bA_NXOA7NFNJVsgNRA-bGiwU7EbIIEZGNs-HMm4OLKf3tdqtjT7flNlSGM9CwkfDYOFa1Q)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T785ooE0pj51uFdoU-PWmswBslL3wg67I_rSI3D9OF-yb3XHNCgSKbKgwCrIB46UAnV2rxeTZ8VbU6d3WGyYxFwBacBBCPhwF7d2lGJRDgeIczb7xPbVnjG7Co3h1d-AZscCyEKvv3jpuPUqbrw9I1Fo8new0UenRWyrZRf0lnFf3ZMckFv)
 
 ### Gemini
 
@@ -4654,7 +4654,7 @@ Would you like me to add both **Point Nine Capital** and **Haystack** into your 
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7RBSp6zXSU99C9GH2w7Xgs0BBDZAMLuvYY81PLM4_PoQ8khzEz_ufPXeqNhxj9L9fz_WPhO9McF4KNdiQDIcJO85SHc3DoJddGC1U1wT0OBUh671WN-BW6LWQ9N48kA6CoIJKf9Eeyw8Y0UudcVXdYfoLZAVL6vidk7JZli4iZ11QNPv0)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4h0L_0tKSbWbZBsnBwJjnspaCByaRNRVQj53ftDed5BamDiIpfMKfurqDvX789NVOZum1IoDxaYgyALH0Oy76NTNA3VWPW1iBhYhoHHsyoAVhtz8bQwO791QqE13qS132JuX06Oix-BXLE6tn8SSCZYE5ok_NYHiYS1mcXDtxR2lGF_KOF)
 
 ### Gemini
 
@@ -4680,7 +4680,7 @@ Would you like me to append **Point Nine Capital**, **Haystack**, and **Characte
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5KTyHQNoVmM6Ycu-s2us6j5hmz2_3-iP8ZSKF3zrq-GhcpW0_i8Zot3gWUvCrk4OqdVvfUyFvvV9-bB5mk88ZZ-LWXiviLFBJIllWfd-AxP14uWnUlcLkpVZCuwLv9wJ0Dg4WnG3KxdAfdIdnebBCwsy6X0bsqc34UiD6Sv25xNmeb_0E)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6o5FtdS6UC2Jh2fjfozz5VCiTzI4SqQxeau9n43Vv8b-0g3oxpZG79wduhIG8k_C8WkIpBoCUuykqy2NTA1zWEq_Dq3jaRaV4_XBSt8e2drOhSB5Y1ZfeM3SQUlp9UdTmyeuChjdYdeAaIfXPb4R8fNtGR2L4m9hgFWqit16Cb2kdPYCsi)
 
 ### Gemini
 
@@ -4704,7 +4704,7 @@ Would you like me to append **Point Nine Capital**, **Haystack**, and **Characte
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5nMmKTvME-n_8cQCYT8VoQR68zatW2X4hrRvWU6ZH8OKj8P8-sai8q0yc__s3P-mT2q1A9qGiAKPRVVIm8Ejtyq3iexjrNhcGTIfx43xBTzNR9gf25kMqz8zXfyqmMGKYucxHPRaOyAuLjE_rLxOxkrrRXxmH19MxV5yDxK3FLW62x-cY4)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4FhW_XzJd3s5Z1e1kqZa5bCjTEnfW-a3c7D4-r5HxJr-i5vJhL3oOid5UalGbJj6hNiIGiogeUb7FAMH34viZLptFv-6TDRL_NfJjEffukiBfJI8Lk3A5BLyoulKopOaNrTA-hX-6_2hRYBPeaY4fHYMxZtKVVnxxvVRgOz_5TWc0uqCQp)
 
 ### Gemini
 
@@ -4722,7 +4722,7 @@ Would you like me to update your consolidated Google Doc (`Interdict Master VC &
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5becH3oWuB3ojqVlj4F06AA-otmy7veXuVPm4ztcM9dg68w3vOmf1m9q355IRhDYjpf90_dN5Ret4wPIwMGTSIbqMOEZUvXk8gui65RQJ5itUOFlY5Gey7U0H5IJxwSvBZHhWLPRWiq3PXIn8yS6M7EJLNlHcsDjyoVv72n23rPJUwnnk)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4yldK1-qChv5sNib8U3P_iHVGhCR0tw8foTyoy5ODYTCn-KOK2CRXcxIph6NrPSwoLVPXh-aMWaTtdz14EQOCO385cT_1jZlUkDqCQyJ5esmzhK8PmuArsXSq7BhurMGTDUl_z8MBc9y4dxf2iwLLI5464cmF9EOvG-Myd2jyg_gKLY-g)
 
 ### Gemini
 
@@ -4747,7 +4747,7 @@ Would you like me to batch-update your consolidated Google Doc (`Interdict Maste
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7u6SWTEbMykHVSJKuCTUf5q-BuNw-Dg8l-OEynR2bVg7XxcZvk65bd0C-m6Jwu5iM3_WFkxblmDAAnEXt34eO22nSIgvOugH5I6CFcNkN68AfdV35NSLqNz31JngsktKNGXUfOfJtgkryPQ9IjhOEUfjLDboCMn3FXCKYNkLfZ1VAbjUub)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4muvKXDFFRa1Kbppz8IICWdvx0r-3ipZvXCBNksMtVQJLqr9yczE4HZBbg5yj2Ue4v6CTG9NkzimrsOdTsTRObCyWMT2l0KO0_vC498AlOvHIPTmwEDfVQCA3hc-VxXKlgyaluU8t-fcSxdG0R3m8reLPyo9J72GYDpjp3I85LJRAF1oTm)
 
 ### Gemini
 
@@ -4773,7 +4773,7 @@ Would you like me to update your consolidated Google Doc (`Interdict Master VC &
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T427OTlf8Zw73IxhryDIfJHdTIIlkm7dcoBrKUemaErZb7d8OJg2Scl5KwLUgYKAgGsXrluFVhFKta5xoeNcOA2wBSQbmx3PXZnb7lO5Ed7dBTB5gSUizcYr2GnsEpMYTUBF2sepqYhMRO5kvM-wJePfNkTnI_EnM5X65JRjxZmLxN4aOZp)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7vYf3MNfjafVjHTJYctpvV32ol1EqNbGY14fAZEp694SCztVEIMlUbjBmXCG2gAI6ojgIhF7GWATuhe07drtH6wdQlRZ67MzW15Zf4BRVoVRHeMooo81oX-Wj5x1amGWjkQWl2Z2NiAsutF1OZ1Xuzql0bS-5EG86deacKJT4nBB3CNXQZ)
 
 ### Gemini
 
@@ -4800,7 +4800,7 @@ Would you like me to batch-update your consolidated Google Doc (`Interdict Maste
 
 ?
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4f2XfrjR5vd6u6Tuvohvq0_ce8bqaRLpHQ_dbRSvP_lmEj8rTpsWH6Swo9S46AeJrWtGyabXgk2pGSbqtM3Imhk9jyW4kQ6ePtK5O47jvgpwavwXLwaGSbxpQwWW8GZfN9p6WYzLM6JFvTcOa0pG-GN2LDb9qRKKRgzZYkTzM8id5tMHUx)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7DZ_wZviT_-3FrrQsdXomNjn-6c9EPOKwJ5886kO6m3gAG3cBuDwdRlzbYA-v4UO-M3t6BVUxxIKdSlXr-d1lkahoY0XoS7XGrYvD-QzQdb38oS-H-C-evDwJuJ83OGrzvfSTLdRoJgOKBmSUkOK0gIDEiMu4HAu7ZNjiRIOFTh4OQBCI)
 
 ### Gemini
 
@@ -4827,7 +4827,7 @@ Would you like me to batch-update your consolidated Google Doc (`Interdict Maste
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7EtMDCB6eWY5QWFtLNVhNF5klVTAaMu1pehPHA_oFaDrvn4dbpbbLW82bX8rh7IFV-ZdbJMKMgdttCcgAehmAXymjeJx9NddeYjvFFMZztAmCJWDd3_jxGT11-w4ALWGteStewOQXGN8oaogVIx6-FP2G3RU171J2NnOfszSKzt0jhRJo)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7_bKP6XW3JffCow9dJTUOHusI8RCt8h1nPnXmbfo_kPZlcO7RSI4g7rrTqI7q11IiuecTm_lKNNudb86RWs--FZ9WzjqOZAau1p8exjVpLot3YnYMpH8YwZe-OPWrLTBfS8tv6eiWwNk39IuTiVgLCC7K73KvMVEXq7SIB9kks-4xAcTS9)
 
 ### Gemini
 
@@ -4854,7 +4854,7 @@ Would you like me to batch-update your consolidated Google Doc (`Interdict Maste
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7QnJqsj6Vdn7dtB89IsYc1B2a5NSLKOR_ccTHdZvEVdMf8TpDt6FhmmG1n1gooSCJPdvLVaJxX-9X93N_lvhmSZkx17Aul2h1Pa4ITdP5_8pfI8o5j8PDmrNW0PkI5fn-FjoGYuf1xqfBGud45Rj6g-IkO8lpNef0gdGqBkbNsl5ugl0dk)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7jLIJzMPPOleNisqEKu94jG5jm-lZG0xR7oSFeyuW5Mz8uMxryUbNWtx37w3lyTg4ABwxpPRKJA-ml2IiXzYXsCjA0bH45hqNS1L9jqFEadPF3Xu1FTa3HbuXCsqh5-lanslSXpAh68tLqj1uhOOhLObaNZyjIeZErBor7z3BKlV2JKfRi)
 
 ### Gemini
 
@@ -4900,7 +4900,7 @@ However, here is the candid reality of how much leverage a **$10K 16VC micro-gra
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7jdM2BtD29RQWNVxs98x-Lx9aPfq5FYBptgyG3gQAmcN6VdMTTAB7KOMrqdCpwKQM3oPWp3e0Hcyprmd5gZYA4aVGF7WkfrORF2TDr0cEzfsnLv5PYVlVKUyD2DBjGZyb7gnBIFIxfg1mIKdQq9yv3NxypmZ83Qxjm3pxUN3w3f6RpouzU)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T460RkeiyYnx6t4OUvEOEiip_RkhXZ063n5lW0Ttn4HRdOH85SeNL4OX49x5-nd1tidKE-wgwq2tCpOe6tkrS8hS3acZUnm3O0BJL7LcGyKzOFCk0h5MEk3I05ggvkYj3kUooJdCcjj5Lq5C5x1jDz-3x3xdmmDd-G81NFUxgSnHSfehilC)
 
 ### Gemini
 
@@ -4924,7 +4924,7 @@ Whenever you're ready, say the word and I'll batch-update your consolidated Goog
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6iLDILJb7tFQ-wMUTG6bf_Eiw8EXcU-g3tLnBM3Iq6h6TovznZUPg_pHIZVODzKZBgBvWCvZdD3UGwch0W86dao9IBPBPWit5JkIHPN_WvoJmIVpF5NXZAFE72j0h2HSZqiN9c8ycmibMnZFgLyvPyuYez8mwMWN_8Ygi09xgYem1QYIWl)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5KRpeJ1edZJJPWuJjwLqxLRWKITqKPbh8dh09ruEyslOFCf6V4u8wT5JC4_tknXjNYHcTfcJPSzaxOL7uMWkSi1wiCGoOTW4tzJfpi94lNBHy6ekduiG84kkefjf8Ozmv6-WeZqdCcSfV4nkcZZ2XPDZFJyxEQemnFJMzVAj88DdxlKbyX)
 
 ### Gemini
 
@@ -4950,7 +4950,7 @@ Would you like me to batch-update your consolidated Google Doc (`Interdict Maste
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5Y2ATfp3cy--M5qaO3vlE89YmTlS2eHHLd4j4M0alvPxF6Zd82HQMY2m43njJQ_aI1JxkusHcahYYRqJ_4-ifaW5mPCE6i5ZNUl3ghwhXOhHmN8V8RIe2fCP7FUW9j_Izvl9-VOrJLDq_wSaDLAKHiTlNeekXDJTnrkf1jL7tnXhMQ1Qs)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7R6dO67UfnHwabyf7kiFgwgXX-lKAp1_e7Dler5i57Spo96X9zp_JOnQyaJjXz-Jwb59TCphRSecvR1dyzzFDqMt86hGLu56DZJxj-dtaE1s_sLhV0CRuC8MDy0fpmZL3eJyPOg3ZjyQEyEHJbsdEdsI6aTjBnsBGsatGQgyK3hWcHqv4j)
 
 ### Gemini
 
@@ -4974,7 +4974,7 @@ Ignore W-2 recruiting fellowships like Palantir's and keep your focus on actual 
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4ODqLOKqIyZa7UYAlqHXMypZ447kc1qso34LkumLo1Vz-gvtxB2hm6B5rF9gui55KpCqiKVhOUxcEj7mrIgZtyB4tlAl6DxKTF4hZ3jURkQQU9MTztXKcoX263NJjC47_evznjL1gTU8M7pIVQ8eIdsQtYksfsDNyHvglAyjVQ_WtKfB32)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6ycbuQP7lEHlLR-naZYRigUtcY1HL9FQuJypmSFzFijnMes870Wz9J_o4Das5yw4uLyifEcpIJ2QjjGqIs853tsV8uzeqzq5d9gggdtA-s7LoJR6Lcyo5zB80O65ecRENQbm4snqpSvajxW_xSQnE5NsGVzWrJozba23rJljDv_xWUoAsf)
 
 ### Gemini
 
@@ -5002,7 +5002,7 @@ Whenever you're ready, say the word and I'll run one clean batch update on your 
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6wLNcqMpvEhvsab12MdcJqZFddLexluzjwaPjEOAl_8bhB0DdvEDmsLYQSZBkTpAKQouo4qCfStlSxugakOCsZA3GMwl7LSF_qr8ovXOkdFT8tpAGoFipUeh_5ll2Abyzk3tB23JqN26EsH7tcFoHczAlanTkjP6sbl0wQQelBBCqknHjK)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7r__3gumkgmhlX7MStl2y9zmFhOA-W9gPK4JBxZYMQgLgUnlVhX3VM-eJh3_X0omDNQy_tpH40EhIKGEDWGJw2Zn93X53TbX4VwoOKflo03UKenIGw9Vf14-nHbmfI9-DE-4sDj_Vbr3CCqk-V4XxUEWdLCIh_ANzdkLq580UQRalZOI6e)
 
 ### Gemini
 
@@ -5029,7 +5029,7 @@ Whenever you're ready, say the word and I'll batch-update your consolidated Goog
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4t-RAg4WPnZvhHEiUDsheWm4d7JQtf3DzZhA7WDkQZrVo-5wRpj7aAT-Hl-tQ9PMALaFvBHj5GsUcf8iR3lLcBP68JoDV7eQ8BvxT3zdKCDTQq05i3tXW6zwCmMlmJ2mGs1qlafrsTLVcK3jnHVN0-BZo6b5kJH0X9jkWUYEN2gdPxa7ar)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4TXlPeWADo7VcG62xVa4aMxvtRFwp-p7Pu2q7PeXGIOaXnByVud5S2gN3gc9Fy3nlmwhokWhtfYrLcfUlzBELJc1bfOnXarMNkfGB8bqJbi8cbNMJUguQNam0eFa25s6XJHNdZL_SS8xmDtKeLBfCBgyhmbLP4fv-Rze6DQTxeEPqb8R2B)
 
 ### Gemini
 
@@ -5084,7 +5084,7 @@ Would you like me to batch-update your consolidated Google Doc (`Interdict Maste
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6Xlj7Tq_kDuebIj8rD4TkV1DuzM3zx8CpXCLBP38ljmgIdMSO8rLqc2zZQ6H0dlso2yT-spiHutVAYaXk682vXZkfrPqBkys9HtlMYAMkmjxw8fyNPBn2f-A_DX5Z5AvIZJz1nIi93h5cRbhilKR5DZ1MYNrGKlnFp2QBnS3My_PQgBU72)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4LbYZ3SX36MGuXyiLWSiEGn6PHuOMjhaEi0Z4lR-17YPjGCmCvYjLStbzz1E_AcPMSQzPt2cTKC6ZQ_0pPNQBC-x5xKdJhBES0ohWN6kuW0Wxcc4ATX5RtH6T1KLmEGDX1cj2rEqoZQH9tCy3YfoYHwDjFXAnhBnVkM2ZxtXsLpuoex7XY)
 
 ### Gemini
 
@@ -5110,7 +5110,7 @@ Add **Solo Founders Program (`solofounders.com`)** to your **Exclusions Log** ri
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7L6J3WdRVHdTn2RltqSjTgLrVKNt37J4IK3V8gfNkU38hBDppxLKOXAtUrm4R7DAj6oI_55iUNJ3ldCc6LRg0ZXX73BgZtlEDQ3oN668-eu6bnNH8hC8ciNNsf6z45ORcd-1QPqGTpF3K8ihgXyfXz0c_qsQoYfH-OdUNJJuv_HcjUfEQ)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T79ZURq84pT0jCyqPSG1UHES4cWKSXw-tlRSA4m15ANvXeBnVTv4Djs6qf8EQTi28KXvzdewGl7oUdx6sZ6AQeMZWh_XUKRD98nOdZccukJcSdNAyfS4e0nGTdCR-Zvf_kEs8dykSkP6aPGdaL7u85n7KzhSg9xUQFm_L6GxaVrTR50NpU)
 
 ### Gemini
 
@@ -5139,7 +5139,7 @@ Whenever you're ready, say the word and I'll batch-update your consolidated Goog
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5B_zHV165HtSNigdjrpe8SOsgqNJjZ8PLjGAySt25RyusoMqezQP1SHAsxfbb_Q5QMzqlNLA_S0Q3xzwCIUSVq7UYHvAch10D2D0nqYzBcTAjKS1wMnHNko7LRY-99oyav7ploRIAALcP4YQGpqpGmEpYUCSjW7siCd0Xsjkd2UbcmrBNh)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7JT93Qb6VkQE-8LX_Abskw_dMk9ouzcCyvQSxJYOleJ1jS0Ubw8GMugGF7H2qqdvLafkhw_ZE_55-ifelGRiRJPp0ALDNsmcGJIT3frbtmUf2SqaT6wMqBUnqUfXLqpA1z07d7bpCbeE7xMi72n__SQ6iGAeomkG49Xc3rMuBDrtYWYko-)
 
 ### Gemini
 
@@ -5182,7 +5182,7 @@ http://googleusercontent.com/immersive_entry_chip/0
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5uL351QpJ233DR_fXvljZ-bSG4mljFX-sNnxCF9ePQLdGl_bU-C2RHUpiqv4JjV07xxhbgFPc2eVe-BLZRlvvgzIGpQ_qg05KzJQeyP8SMl78mqbLSbRuU1fk_Bh1D3Cg_uQP3-nslfhjK6PtqHNHbI4JF4yIxZWbmk6ghR-0DNEWKJMM)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7izO28TrcpHyI9RAyyhArpe0EaVoHxKNCsGi1JRQQf0ZGpOv5kpuwMla7-C2zLbolQZMp2FaBeSTK1cG57c7sRBOuK1Lh6hwDGUKuZ46skmPV-V8zCcPwiHIY3YsSBxNYFdj8RftJyctyzYEZ3vzDNpT_72lhmuvd1ecQNVAguTkqt5YNZ)
 
 ### Gemini
 
@@ -5232,7 +5232,7 @@ http://googleusercontent.com/immersive_entry_chip/0
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6Q9IXaaw0PFUBe8zCcYtA8WceQr2iXieIKibHjUYkn34a51OmNergWAyqJ6Vjo7twEnV0iytqcNTHc1XU4uMfaTz1gktjOqTenlMk35ew4sjszey1T2awyJot3GomAgIMRo0u6gM0fMzUaXXoH-96gzh089LroEeVla7hroZ2ubrUCZHXg)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T559lZSa-vEUxwer5-gLVCFQYKJsocaeCuAYnUtJPg7Evqj-Tg8NeJczJX_Fc2Is0oCKNYEAJfGqmZvUPAzATAUeoJxyakymtTWCweTI2FCV8iLRUwpAAvKzv6ZXHq8u6Mg_UmRS5xctWiVtEwXMPP0BXayZ29G1-Ki4BvhUueHdiE_dk8H)
 
 ### Gemini
 
@@ -5336,7 +5336,7 @@ If you are looking at a specific portal right now that says *"Upload up to 5 fil
 
 Why you told no for microgarnts?
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5tEVXnwBhPL0BqCuzvTg9TH1Gx1EANc5ZW8zJnUwruQ-xJVI499xVKsfM9Jo-J6gtti7vgX9g0BBfUPzk6whz_dgkPSVA4mXK0sXSXDJ7eLUFtsc1zaIpA9GtRzAfiNXfdTyrKWugqR1H-PSqHqnoR3Qo9A-8Mc5PuRU0CGoh9g7yMjEE)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7DVZM4jhk5xzufpGXbHKf1ynW4G_iCnTNBDHf7QAmu6PCoOdYRgx1Ftq9VT_uQ759F4MmZWFx_0IoOWRHEGmBDROATt8dFn2QbHY1-Pur8S8mKL_Bh-a67dClLrK7yEfjD2LFLNQq3DDyWJA0yRTCqwspiSQk_6nrYC1JAynn1ZB7P3_yw)
 
 ### Gemini
 
@@ -5365,9 +5365,9 @@ To clarify: I did not reject **Macrogrants** (the program in your screenshot)—
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7TvO7C2BTvtKYOi2OWpdKwfHDuPaw_ZMujmI6moZNQSfjz8TGAhTjwzbMS5q3_KjXkn6Et_vBBkMMoXB00OshBM__20XT6hjLvMtxtmHIA6-Ggqk999HprFSRcV_E1NVi99PDnfbs7ui4gtULxdsJKwL2Mr74W3fv7eoKDYA9VJ8jPAhZt)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7CGUBspS9Liki_uLryghtQYNDPlxSo1DYrJ2NCagTXqBTwj8nlGGc4xQ74BfyJxpsfrPNQ6RlZhq7aOFLyqf1rpOyozXKiVr7OchmRUtbUHai-arDI-kicl8fdbUL4XzasdWLRnLwbf1g_Y_-gBDZe05jFygobgCqv4K5yAvDQEjiO1VOt)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7PwPnWyNiXpY6P3LKg4A0_qPSDUhyCbWt-PY-5fkQ3qCBd4QTCBriFVhYb1cQV4yCFuXGLhfYBFL5iTgqI86RcjEI7cfzhyhFntdrUVq-Hf9F9T49v9u0a5govTKbRxp9C71DKCw3YyrPL8p0ZocSWT-pS7kHsX59F_kzkNZY6ZhFBbELN)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7Z2j-PbgfvrWfJSllkOBjqmB5GovJnRPlgBBzx-J_1cOx7itOUNliwBCEEKd_6fMmfNx3FUgP-bplBftrci8mvfaozbXzelIZ19woLLS7jiX-XYVJU0yafXgJkdrEsQIxh2huDEaixPiURx1T7NyKgvt5o0PM83O8MLOASAkTFa3vk4-R2)
 
 ### Gemini
 
@@ -5405,7 +5405,7 @@ Would you like me to update `global_accelerator_directory_updated.pdf` with **Me
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T74Fq9vddm7cCn7uXExqsDevvhb2erb3kpEOhiNPnxgv97eq6iVlGGj3ZOmFwMy86gcyiM1DlbOr2fPol0mGhaIMAALmhUzFb_kLw4oek_vjbweWg0i6b37GwMp7kBD4mOfx_unijwcuiUTJBZjSu6iUn3JjhwcOSWWybiHdk0NDdqmy8M)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5ILPIgvgT2qI5SE3zKCvJy8pS5GidAjyrKtK5IxLSvCC50wpemeoEyL3sJc87Sx-Uv33UR7di2rxT8gAMTR8RovcrO4cN0PePb0kME5e9VGAOtkAdcqXhRwPMFvzXPEkaA-HUWSbc3M0oVh5Qg2Ksd6H3BS_cTaMgWdihYl9Px9kQAVeFN)
 
 ### Gemini
 
@@ -5433,7 +5433,7 @@ Would you like me to update `global_accelerator_directory_updated.pdf` to reflec
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7FonWhmlA9II9IrkMMq71sywRfMtKe95bVk25hddfV06vXiUAUCBwztmDRHROrqKtxizKUYEoAnAaXuH9gQSjsTBAjmklCYaEb5tTzDaDijmKLxx0m8fBdDgm7cnx-Qzh4Z2nZ5StnEr_RgFnXTpYGeL_ZDqVZ6IsZJphnVyiNK7OYG2w)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T47M0SQD7NgxpVSyGufQfeN-1ccgXYukivLHONXaOteF9GJQssbX75Moa5RaYnEDN0OiDlhmCvmDZIqAKVo_IhRpHuSwJatsYRDyivnzp258NB2x60OCkjLt5Mcpy0lxuqz7QuAYXEdFVXQQIAFPj4Mc-_IvRr2N1-YWJhIQfl9kLc9gHgM)
 
 ### Gemini
 
@@ -5466,7 +5466,7 @@ Would you like me to append **100X.VC** (as an India-entity optional tier) and l
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4315EqoMGJlGU2U5cTwOiQZIbQMpD9SrnmSvPcERlj6svX3G1dk7SUdlF6T0PstZu-0L_cmZ27p0Lc5SWzETtERBCFO2tfyMpSTcNMrlAW-lZ_i2YGVqU6VK6jKWvkk2W13NHHsJfRO3RhcsoGJUcKDlSYHKk2tj_RliLFlMJyYfgkESLM)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5OGu7XnluwUV1LFYvELox5PHs5MzYYqZL3aT8O3PhN98zWGFPvzlK0yLKCBAWXD0KWCs2rKLP3kKn2CfXUo2Iw-bDpVdvOV9mKzfT_-4d6dhdeY7SchHnRR69V_OjelkhKskczUT7ojplSzt4KdA9QYNvUkEiXPmEIKqa49O9sLAIrTIiH)
 
 ### Gemini
 
@@ -5618,7 +5618,7 @@ Would you like a quick checklist of the easiest 2–3 O-1A evidence items (like 
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6zIozsu5jkvmC8jSvR9HTAJkXG0onuPM4guli5l68k2qyni8iTetGIb5Pr61ArUFW_knxZPqbIiERoCRrEdIA-SvZ1mAgKDjmLzIWmKyC07KqzHKQB2ae8LTt4HF7TkGKbD2Y3rlls53e8j30cvhiFX08BCe9Xzs_5hyiX9-w84N1iDFyT)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6OwxG2T7lJg1N9zDkBuahNXvOG8FlrQCyrWC3LymgGorspmoedC-7dkVqa0PCmYKijVPvufsllUndXXJz3BMV4_mLg0_umAezIIwOxGu7KtWZVmxgbSbipmAMOHGZ6EBnTlNDveKc6OYW65tqpH-5cizKH0l7OSDoINHEsHEbyxJZgEDiz)
 
 ### Gemini
 
@@ -5646,7 +5646,7 @@ Even if you are ready to relocate to San Francisco, **none of the three programs
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4rWifCFHf-IIaMYNW4n0CsfCArBZXvAf2muLZkNLI_TC9-Fb9GqR1IcikySuwaaFMa-NJio-A-qbD4FKotnNvVRVm11VQ8YtQUKlhZkH8h7QS1RafV-JiKoHIpfF9D_i6OEF0SMpG-UVyHPuRALi2LI7M_YDalR14aToOMf3lhpQi6WkT8)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7w_O0LFjjBs6epnNJpiKWsxOcp5sLj4W-bw4hZvfsB2pRtULktBltIcRcXEKlQkuU4XuSiqvX-IQ-e5ncRmnSC-_8t_-iS6eTXkcDqu0Tx8DbTEsIN27WhqRwnViaEMiH17IoLd4U3w0JKFrZYftXv30vGTcQ9Tk_YKgQJ9S1xzTvxElM)
 
 ### Gemini
 
@@ -5675,7 +5675,7 @@ Would you like me to add the **OpenAI Cybersecurity Grant Program ($10M API Cred
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7j3VKwHDjjSH-vtj7DyIU4ORKmfi3FAl9i6Y6LE1GQtfNbEumaag-0ZsdzeOUvfK2cRtOB694w0V6jNgNnsnmhY4UFnL6weUeCUWwSpmAHIhIYYsD8y5CP-tKbDQlGnF_tLepvy_jZVvvQEpUbSB8jzVFu9h8HRtIrabXjeUK1nBzcNi-_)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T63Lo7DLSbKjoiIqkCOzU4R3i896tsf6U_RM42HwBEXvxSE__Jg3PuXfLnGCZUA0XTOWkbfGD_XVectWhdhyDApSKxE22A_bc36m3Qq5wbxq8tY0tyeA4zXGhVzw-qe71krdc4WDVgrVZE3BxdqyPbHPCZXehM8jdGuPjCcZr3U5DfDCtI)
 
 ### Gemini
 
@@ -5702,7 +5702,7 @@ Would you like me to add the **OpenAI Cybersecurity Grant Program ($10M API Cred
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5akpTp2jGMdxwWhLqUENQs5xy2kbmrJXSIG83GEHq3r1HDbVwmxrcSS77ssVkjKA8o0vCNx4D6uGXkQlLuvmEFBxyWTDHBySBW4szO3K9nlvZrvxc8N347XLnXXe8_xJK1Ixsv0ybI9OwZEFFYULXh6x3j6oPrF6IvU6kh2Wk6jOh5nuuO)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4driu3DphY4JioBGQNNajTuOYtBPa-MaCRIcXAlgAAWl5idVH6WmlriGKDAqv0A4W0PuzIdvDYYZQ3j6RjuUzSLaS_vQK--a3y4Pg_ckc5sPgrqdDisyuVt_iUgNhcZf3m7eghJ6uwPOy5UlmXt8uATimQ15wIl6THy48k5KMArQrW8BJp)
 
 ### Gemini
 
@@ -5731,7 +5731,7 @@ Would you like me to add the **OpenAI Cybersecurity Grant Program ($10M API Cred
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5NDP_zXTT6jwAWQg9Qi6iwMJ5rSOlM2TqISGWhlqdmCMBdLEzcGhhfpqdYNDvkAx_v00AnKlAA10yQUtc41f9EfV7Ok9sQD39s67CzPDqm8OJKHLFWrlM0PEb_6KkqX9lvGJyx60l-Z_kB4WCCPdtKwXNHpQgqjcOYOCgDOUOskxM-EGiI)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5wdNuVgFPflvIjBFXmaclilZcVcoRlTUv5hatOwowi6TePjChE94wmaJxt-Ji-YFrGLw-7OpBpTP5NiUeCG_RGwG-4yYiTGnwC9OoVasr42pyyuIrnHV7uS0q0PICgGt_mxO0yBGOg39pa8MNK7mWqH7pxvBOxRFStcgADrOggIngbBT83)
 
 ### Gemini
 
@@ -5764,9 +5764,9 @@ Would you like me to add the **OpenAI Cybersecurity Grant Program ($10M API Cred
 
 Https://x.com/1752vc/status/2130398788129030258?a=LIWLn6ZnkRj7YczjETY&s=19
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5aHword3EruAKyyp4G483vOWg7dqgbnbKNPz6inAMrkYFn0HFQRjlZE3uXk7m9gIqQv92NoAx8b2qgzdy9Va7diN6QsAtb6b6rNTj0kwyRzDyCCcDpUpcJaCs8EpRax-xTSj5Yn9-OTromhN30DiCJe4-iIefImqSmvcIwc7-3q42EIII)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7EhNm1TARSGNp767_r-QtR4gGnmdnQMWITHaPl-eZTZ08nx6ChrS7ZfVjbZJl7YpBYbLeLvPZ7mKci3Os6nLtQDHs8x0HgK4F8xywrcEEO4fRaSmFiJVl0UkH15YXT6lRB6ddmnVM8Us_41D4x22iH5ER8lP_MB5XaAMPUytTD0wC4ygDU)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T63a4b_29OZ2glv8tx7XZUeaeoVbFaIPcINR9jT9eW3CPAyFImi7eLGslrL9K-AmdkeBpJgpU7q-RO8U0Wq9Kpb8QA5rShvqXa1QdgpKhT4bpBr4X3V1ddSPHoJ_MoElD4vcmcFqbd7Q23hXpYTVlbM0BXrJGM1-AidejfAt5ps-W1wocFg)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5DJ2_SmpVf492BN8hDY7W5NjHdsOddEl9FPJn0D3MaOAxb8hkD1JNKj6XKF3RixDKUspO0DJKI5KFmoOY6uxK3Fa99ftQ8y5_DHbrLF56PfqNNGodHQb1JoDccVyChbYEH3dSY7ZrednrnRNBzW5oUs_pTwqLScbkUBkKld0K_pzwFf4ni)
 
 ### Gemini
 
@@ -5873,7 +5873,7 @@ Don't pay for the `1752.ai/fundraising` database promoted at the bottom—cold-b
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5xFTWbR1OVgZSAIMt-nJbIOk4IcgIHYGXKvJDOYonl_v4_pjna1ygUxcA3XuJHw2Ye6qT7PDu8Zvgdu3HjbpNWkn86ME7012NdM3QnD_oyHKzg9XFmU1VON96hiA7vMvxcBThrq3yNmwaJ2OuuXGkngCrrZERqT_NHtUFiHiYd99cMn0CN)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7MdrD-_DYHk_PxSnCrqoN7RyVF9D47CrOybxVtn_jWpGbTJsEUD-7yTHIaOL7-Dggjzo2FhVHlErFNiPO_dRfo8xtUaIXA6Sw_4p8DClLzPZKmDMMk9KbIKm1FxXsjBYukIXPwADShBgoF2HDdCaWH5bcOEvWCuC1ON7Ost4xKUB7PTgOp)
 
 ### Gemini
 
@@ -5963,7 +5963,7 @@ If you want to submit the **Mozilla Fellowship Letter of Intent** before **Decem
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6nci8lKIne6xBfdR3FiUAG1HBuCjNN94Wxlqd-kwsRlAoi4WjNNC_GEKtbWGe_Na5FVcALj-za8fkEFfs0BAIibC95kxjMY-Zor947-M6On93GsyIeR-WuXAX8YLQBhpj9I4JSDv1HPpZBrq8Yx-ql5a_Tt2Oqq_u9T6X_zT5n1ASM_Vna)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6PETdL0SiZ9t2NWdMewk6BnjhdWmxhuQX1V1KpdIXVIB05OpflgMnpQ3x0VMrPkFAj8NpI1dg2j7FMLMqX2ULiIPeofma6CEbpdA87UkkNuiZ5qpZFkIaGAJPWkpHKNxDZ7nxbBbC2CTxzRBb147FBKNSO-c99J1BSlg4pQJmNJguPI2s)
 
 ### Gemini
 
@@ -5990,7 +5990,7 @@ If you want to submit the **Mozilla Fellowship Letter of Intent** before **Decem
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T59MEHqfPnOlxRKwVfPxEpc5J1Ff6acPl-TA1qIYNpk0nPlHL1FSfWANByWIFsfHhdhvfN44Jda--8k6tLdtOyjGif7ZfLUvOUulx3cLti7BCKBswPiGEqkE4n_0h9Ryv628SvhTso-1fCX_-uX0H16Rcy-JkWW0IaWDQByPdMjAukFHPY)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4BxoLsN_XBmg2WU3JvQc0LG3E2YRveCxyNxX8iD-Cht0h9Fqp8c2X0b3AseDtvJ8T27Gwh6IbHYkCiZP5hYXUqto2A7kpNFkAr9a8NTT2kIrv-ZCKllEHjjywT_l45xInoTEN33WogImr7jQYaIDrWO9qRdI8vM16blbyknu4_aHvqp8WI)
 
 ### Gemini
 
@@ -6009,7 +6009,7 @@ That is the same program we just reviewed—**The Monastery by cyber•Fund (Bat
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6t7xIAJ2ghoPQXQZQ-4aLrLnn-jcF1IfRTslHVXmG8D1uyu6ep2UjUEr1PGafZNivx9LCa-BhtZSDiMkxfCJWj-bnNrxF1WcpPFilTNerP9NKB_8o-MwlO811WtfrHRBtTeGUdrraRtKXx162s1KfxK702dglUlckpBGeUErz-B631vD14)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T61hl6TuXaXCBo_lkXlbIU-F16_lUHr33Xr9MA3_czvtnMy7u21mODCyJYvpFRzZDvEXB9_imklFMjlgjxOFaCkJPgX95fdKNZAjjOzkfuy31gw-LDrD1Fne-EK1f-CLjGfzqNPtYUsJP2PX1GAfnyRX5xQhSVag2u9ykUWRqLNU65pl334)
 
 ### Gemini
 
@@ -6035,7 +6035,7 @@ That is the same program we just reviewed—**The Monastery by cyber•Fund (Bat
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T44G98k3nSwqGW-Hm6XMAVj2h8dTVJIQ_MH3dzt6AdnjL7BZsKxXQeFjGHQk6X3qVIp-yh-UODslzWxyh4Rf1zMjbcu93RqvKMa_JXSQE70H_olEetfng42kxTXuGySVKdqMxlXKEHhkcTN303NeKWnAU-zwGvzHp7l3-weUWTiyS65H3_M)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6gkhhC3OzhPHQtb3UWVZQwaOXS6a6MfEwyWvXeTMyZ51oIlng2gXC7EBTMpE7Du8xfVAICvGLF__sJ24iZXgPQVciaPJvjucT0fmPMZ1KvV-I0zG3ICU-480CBykPwBAyfGzlDpDLo-rbcu4QopfJz87EMxs5FlnfgmfcVE7GHcl1SKLBC)
 
 ### Gemini
 
@@ -6061,7 +6061,7 @@ Would you like me to draft crisp, high-signal answers for the Menlo Anthology Fu
 
 ?
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6qr4sZEXizGjJBvBscum4KeDBcBKkI4rUBcJnPnW5Xa7ewHZ1fDdZLMOmuZHoFVXSTvNoGKgfimcDr0_2K0R7UpCvNsmCiZeSAg_QiuetqPi1eVATSNj_gM1BctdDliZ9Dda4rpQ-ugOKSTrVUJH3rZ-UlHby3VXES9lUenu9oAGGLAe4R)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6Y1ceEcFIrq71doCNvCf95V3m7HtUFvz_32sHz7X2e2PhFeqroAOj8ZeUczW60S5L8J7iJ975xF-5Hd4YswLwfOJjv88xEIJwjSKVw_VvUvm6vZbdDPlc4Z3JgQQicKBEhooyQC28VlBz_yyduuMHVId8JPumN3W6NL4VW4lVMMumwB2VR)
 
 ### Gemini
 
@@ -6089,7 +6089,7 @@ Would you like me to add **DeepScale.Ventures (*First Conviction* — $250K–$5
 
 ?
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4tp8mQdCbQl0zI5a7wjwC4dpex-twrL-Gkq6U-1FFhke5TpacWI6a8gXs8K1T_1UBqoFM_At7hcDebp_rxLCb1EqUb2o9V4-sDm8pt2vkd02jktlOimWTXYq0JMnax44AjgyXZY9YUFDdHDIM7Z8ENWMe80nGmCM9FBUBsmCezP8B-usA)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T56dzxJUsEF4VU3XxZ7jEYjesNTgas5hFCSj3TskNCyctOTgoccUWp1blMlGQ3oOhXJc7S-24-2ZMD_U5x0j6iOJEf27kq2Bpi4PwARt7_ntBRFagk_DNV7ZoaAa_JWHhj9SkQoe5aghmAPjjIjXSIVIENSa67ssamM7DGeAAeexTSSEf6D)
 
 ### Gemini
 
@@ -6116,7 +6116,7 @@ That screenshot shows **Z Fellows (`zfellows.com`)**, which we briefly touched o
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6b2nKJFpsr5ov-AEgC6h_auiUYOFEjDWvfB77zYfGutkw4FzNOpoSwaXna_nrPJ0gZ6CoSp0Nwvu6YABxZxg9TX-cIExQkUMQEbsF7SeQco4ENl-sje8u7XS_XbrvGq11JTV5GxNQbncHUULxIqCaUp8yvtX69TmzwegeBfwMEuOD50rA)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7NcW6MavZ6jrt1N8rtEOaxfYcS79l1mvy1BzHvDmCYC7S0zvq7Vh38ngLQDdiOAX6XhF3ztTtEHi7DE3r7NCgg2Fthebt5-T3_0adSGP-NtSekJvOYk5YazHJmv4EaeYL071Z5vlV-zHk6c-Xw9HRCT2cRUktOC7FmDAsJusqzooHgFRJ_)
 
 ### Gemini
 
@@ -6141,7 +6141,7 @@ That screenshot shows **Z Fellows (`zfellows.com`)**, which we briefly touched o
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6QuULM7UDicHDpyf08NO__M9Wg4uqRReC3_6K_o2Wkhej134J_P2OEHA99njCL953e7g49djU9YdO23WCsoDnyDLh8auGQtgKXQbYWENGXRhGr-To8dQID2VpP5BfeKWBJtxULkOfUl7uEAU8HbJZ9JWjtEuAXRp1IpLYMMmwTV0WqfCw)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4Dv6fqPWw13duw-5OomjI5CjP98y1-uNr7Rqavp35x4UQzR15C6DkHTXhMXudGs1QZm9dB40yClMek6zrxgVfAswlEKQWsvSMjN85udqr5L2K94Ki5wDDuGcaKOd3fQ4zo-tded_3QeYFJGInLifo1MK5qMFgqqg6XiPJgd-dRUNjZjqXU)
 
 ### Gemini
 
@@ -6164,7 +6164,7 @@ Keep **Founders, Inc. (Frontier I)** in your **Exclusions / Low-Priority** bucke
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6KpKEHzhqWFaA6v-13RhN0oZg6z4X5GWfcLd-suUCb9sCfwfnR7TO2W_q71xi7frAVKfxiK2aYCMbBa9SGzcp-RGBiO16IuXT5rI4nnt5MQXfXCK41BUpJ4mgESLxgmqfIy__b702iIDQEuyr5exk6Yrj0mi9hKoXhn3cJWG-hXWA0DrSS)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4a6lMIA86KyFrkgSTlTiwaINjym4wX1CRF6NIoHliylVG3WoPVzgpOb3KLj4u8spkrtXLFK7vNPyI-wp-JAuMwhXHxfzQFNQCdOhxuD2cf6p_gw2zaD95nYwJSAbYgBm-A3kmXEOk5wfi7PCBGKuuNWEhRzPSq8uqLHI5MJ1_rc10acaHb)
 
 ### Gemini
 
@@ -6189,7 +6189,7 @@ Keep **Founders, Inc. (Frontier I)** in your **Exclusions / Low-Priority** bucke
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4aMeOB0HRvlRXofJ4ukP3slBvnOFoxN1YWhvxX05ACGkSviBblnjLIpbioeAel5G86c5T_80xLTid5OeK_WJqTz74zf9_gX3W8pqGmnx8o_UsV1qZEpE7CuOZZXWntdYKtVOiCBj-5b2_B8pluouqBXb_UzqfxvRJHx4VZsIB5cygxNGQ)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7Hf0AKbajrzRAYBYxq_pMQlxSJFe7BLqsWMZfOCaTB7IpzuQmxsIBzhl_I9dd72YClUtjCbn-5KaAUGUHM_4L1O9lDRaFAf1rDW0_odvPgLsUi2eqmmbpADoc7UOECAwyIJvDrCc2vHM9nqpjuyj6sth4zembuPTliXo4cWtM5xGJ5hz-2)
 
 ### Gemini
 
@@ -6230,7 +6230,7 @@ Drop a screenshot of the post (or paste the program name/text from `@benmathew`'
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6N4Rcx8Uqhj3xeL1JA69br5xRdd6PKdGhHce2X1v94iOWUvY95MCvow0VGftz_hvJ2QLvQx9awFcn1YtmgpipO9tqGUXaVHU6ZddPMutaCoue2blwK5HYP7vxaVqYmfbnF-rgdCCem-RfOAo5c3kf02KHF2Nvv8Pwxy_9MmySzEEs5KMA)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7a5_yANHcMRb9QjeHb-24bWJQg4vzmWn_cKrwCPlfXD3pO29RRAuQzgO9kcdURvng-Ovihmksn1rLDj4W5ilH38mbSzytGYPch4lzXssVGcuAJrxJuUJJIjr-5ZRfljUbqtF01ijViYfyzNBfx2cCq7ZzyT8IvMwZhFZXOR0w16rKoKn_p)
 
 ### Gemini
 
@@ -6259,7 +6259,7 @@ Drop a screenshot of the post (or paste the program name/text from `@benmathew`'
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T75vMFklfn4NCbg5mgEcgOHB19SgNFmljkAOgUQ173hTLfv2YtwGao5CeQioisA3O40BpxLJhJeV0-lTBVUz4mx6U-ombFOLJEJ0MqWwilk5_OkqLUnfMEGpv4AK2-UemXBXzUwlDGSzeSjldHwH_a3FeVyz0adgELsTODaxDD2NY41xEPS)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T65qAT5QMI6z_3Tlli1mkww7ukKXIOPwcQ2YaRYz9CtDvfai5CQkQeTvYRTXxj05WTPj_agxDl_fq9no9jc_r_7WAw-muBdWwagMoNNTWZrVNQLEevau8kGV3zegv23gVHK6vMssFwdhXylVuHLBUbxF0Q6wCfTgrxyEuCictee9I6im4Or)
 
 ### Gemini
 
@@ -6668,7 +6668,7 @@ Would you like me to add these 12 Indian funds into your Master Directory PDF (`
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7lRVG15rskAigg_Ox5icwPqsXDYHKq5BJ4nW9qBPW_kaopDgebAtaeCAxB2QnqbwVlw8Y11lqpO-QZs3DgpkZSOcvpwnI7KiRm_focbaRZObQlIRgkRtQJAefYj3XUwFIIYnUA10H81bDwJkbmtXYXx34ooZeT2D1G6bsseoLGS8Hz6zra)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4EvdAK6Rn0Y5QIEGruQVZ74-n-s6C4p0rk42yTWKduf38p3vuWa0MZIKfYzYLoIsJT13tFzm8s05ZDiIsdgD7kBquvS3eD9E0HLt5-yUTF80AwZMPwc1HrINSMjZCRBPeuDE9UF3PbodlFFg3aoY_Tsz68qcNVTjIQvmHfe6rTh-e4Llxs)
 
 ### Gemini
 
@@ -6698,7 +6698,7 @@ Would you like me to add **Together AI Startup Accelerator** (along with the **1
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T68GGyg9YKMGZPgFantpMkCLN0o1t8XA4_9C2rwJ6fN5mu5tkHsFxKbRrnnds9aZODsUaW7YMOs15etl__rPe5YQDOOfQU1C6w6SqfmX0MiaQL1pMo8NJirYJT-mW1BHxB8pHv6oL5awmuI8XY8dFVN10FRTFtEEQNz7TgfrmnfleSql95F)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4Siu4WVKaZ8-mcQtyYxzL6ONRQYoln0VZBeuTz2F4I3wbbo1z8ijMnJS4rLbqWG8_1AXXEwmN5FMU_VMZwqwAJ3uJvRV45O3QHHPC-MNnNoDZQVUQY3LAxXmwaMudkRrW30qQKbriAsGjfdA9GR_61FDBSm6rLTp65tUkU-D-gxlEt3cw)
 
 ### Gemini
 
@@ -6847,7 +6847,7 @@ Wait until your **arXiv LOTL preprint URL** is live, then submit to **DeepScale.
 
 Now regenerate the pdf and with add like what are added ti the pdd
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5DwlROhVP4c0uN2KLrQ6--yO3cAiRIQeRRJa26DU9RAGaEvK9rOZ-o445auYL_64RTRam39UthvuqXgsnop7gXUzyY45dObxmR2f03W5V_fISqji6_C53_cb_2V5zedrubMdC-QLsZpRANRysxwjiymXmSDMefHPcH2qUzD_6KgCCgFY0O)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5bv4X0q0h2CveF4QCJY6xxxMMhE7z8tucMvVthUO2F7LhEJ1oFZQSJIJIxa7YlhTw5B19jNH5NiBfnKvnLr2LXOgIyD7I9gDnDhh22iAJCZmMVohvX-P3ujtjZ7zdTgMTfV75oCuaohJVsxGpO6IWi1LaUsBwhZqRIlQNx1M4EqaSu925k)
 
 ### Gemini
 
@@ -6903,7 +6903,7 @@ If you want to go ahead with a fresh Emergent Ventures proposal for a standalone
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6N_mVz7PT6vc6ky5K52Sk2kgsiAV2wapRVOJmTEhI3N6oaSoJfKDzfLegIEVX1UFODonn1RmlHc8djAXMcIbbmx_2EeErLKo4VPc6FhQAxGW1RFam7YLP3SmZ-v-TO4hVs4yWvpKCwSgbSDepnAfjsR3ztjwf6Lgq8NcfxhwZj1pd-slne)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5KXso_UpwSm3S6-CB57d5gbJi9QPwa2pZC2Q0RHGLiDQ-YaPeqacyguFdQbtYwZxPgznGUsOgDdQoM6hM_EYsW7sCzJa5AL2oT9vdjAjeYJFfMF8FZHCVPaHi1TDq2ujKsBT1ScUxMYoeuzVX3xSY_GPJNxfWIwxZRhSWAQNDiioXZEDc)
 
 ### Gemini
 
@@ -7000,7 +7000,7 @@ Would you like me to draft a cold inception pitch email tailored specifically to
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6O08fdLE7QZGZp2yuFEvH3AmmL4ugSz5mdqT5y95JlZUNMiMjjMwluLhPtZoIHs8D3MzU5RXnx_wRb2Zcy9kOTPJGY8WQ71I9V6D6a5P1iB19TW2uBZrMPCGwtRQWHzn9pbu_2SEw5Tow4B1rQY6tpap2HUTktoqdJbuf_9U9fTMR50OHL)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7Ee7vYivzjEEhQtc9ZVjXQhTg7ZnB5-fX2WTffXk5QCM8LJb0AnAf__xCEgZVxptfa8OUG1XIOd39XbVhwoNR3boICrLsHV4qXntYP2QqLM3_BeD0nCuzpMjYn4WDq20MTdVdVatoPt_lzrM1-_MktMaEuveFJL6GqIO2Xb89BcoPg6rrh)
 
 ### Gemini
 
@@ -7023,7 +7023,7 @@ Log **Solo Founders Program (SFP — `solofounders.com`, Feb 2027 cohort)** in y
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7OBiYR3DCsvk78HGPpSulcaLM3XJ1Sq1rgeIsDAv2dzPtPIN78RXwki-SPZG4CVyWMlmZ_4m_J4000ISr2-Rfd5A0n-iNWvJrfebxVztGi-9yxz2BfGk7hZy5OO-xq4hiogiYBfCL8i0PZWZKAgRy-5LtBNVs-DNePaE5U2eEM0GHStPLs)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T52TOWJ5QPNmqIi-pdJgGbs_8cejGwNbkMXCS2xX1BpLUu_85qBIbOzBlgDhCMKsr2_cCiLs2NdXsY2b5Wez2JalzwrJLLSiFfGU3lA9HOCsdk7xoDL8Di-Nc89OQ95CTYhxVVEdvv6wI7goFkTeanZTw97BeP9CxF4s1mm4f-C2fQQFfI)
 
 ### Gemini
 
@@ -7084,7 +7084,7 @@ When Sentient Foundation advertises a **$42M Open-Source AGI Grant Program**, th
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4F2MzTDbzBxeTrqADwF_QbiM6oYdEIbR_7wEaCnbbyonVvpq_QgRcN-OkxXMBPCrmXFPtpMRV9Tm94c-oICCiue5iHVu4d18ePGx9xgYAVfDmmhBiWkWoGnCHuJHnpTVdt7BfC8i8emFECEI78uye4-MsCgmBq_p4w1LhsKOu3PKJzStJp)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7NRi_zKYH_km7GGvw-qBYPx8HnWZiOXzLItLuAQ6GM0xSLch-l-KuV1nhqbVLSRO5gDkVhps0J7gr_pKD0a9V0kYcbnDqw7B-GIbbpSRHBNrp4XwaKPdM-somC2KCqWccX8wEeSh_8cKAcuDwzSqj9WaTe2M5fUfpE__HBsXAQCAk-k1zl)
 
 ### Gemini
 
@@ -7120,7 +7120,7 @@ Would you like me to regenerate your Master Directory PDF (`interdict_funding_di
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5G8Il31DSsdtOgoUy2-Yd9WET6WCmfOYu7pHxb3o0Vc-69jzUOmLO2vJpr0TNO413N1aWRdYhOOjbMSpq1xt2R-uSHfnaycKFzt5jmSGPa5w7biujB1MhuVcjiLbIrCDyUtgoT8BOkVKznnfguTdFicPT9QHQcEnVvyfNJO6Z-4LczlXw)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5PUxbGPJYGLtcHwNpSkulPOd4PfnTR3T8Uk3UbcrSJX_5Lz0RVvs6h2wMdch4QlQ2rKZ0IZOqsXLprCpAMWVDLQ5UHVqM_0xGgGmd_HmUro5kfJ2kej_vcvdwH2PpRr-gO_O0KR1OJmZQuuwcB_QLo3Mwr1iI1Zeoh4SKRZdGO9VabXVo)
 
 ### Gemini
 
@@ -7148,7 +7148,7 @@ Across both screenshots of that X thread, the **only net-new high-priority targe
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4QMHq-SkTJcNqrHLMmddNkG1U6WYXuquc-gb2SlJg48jTP4W_pN2pOqrmXq5lIDJghrWQeSF1iH8NImZfjMiCtwx8X6giiCvLJ6-FnHfouU0oefmFCSwjt8EghCbFBNymqY0uECpLXK5A5K5enT9dx62FZ00khsufgLQXmXR3IOvIsrsLx)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4DHGIKkbNGM9CZgQSY4rBWvIDzavU9mVaknYKPT1b4AnakFt3mORqBNd1sGvtzFCyEXmJjPf0hY3dskUVMNyAs074Utp6NQVoJyHZmdlZlllwoYBFx1CNkLNmPT8jBAdNazIOGGso6SAK8ammtXyIjKl3QhwSaInZ5eQnmTXWFCCqQ2Kas)
 
 ### Gemini
 
@@ -7188,7 +7188,7 @@ Out of the 11 items in Bhavyam Arora's post, **10 are already in your directory*
 
 And this words after bracket is for your previous responce <i am okay with any country except africa and india like singapore taiwan etc just goal is good ciso and mssp access>
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4_DOJhi831DglWfXT12l-2pN93pS9kXkrQFOh-UrhUmt9muRoQcWgSMCGIdQLEJOr1KsvBkr0rvtpsd9PUrFcpOJyoeq7IPJtW1GSvkJoJZX_zYxoYeVGZ-CV6tOnhRH0DFz2hn_7DYVGcTDTBGGQJlDx2kiuNe5e-wQhxwEYXrRYHeQs)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5D_iSS8GoA8R5nRov6yfk_itoRDxNwGTnH-JmSWaP7QGuwKfjqlWuOUfF9W6NBdijs-g38Ukd3TaNOJKMy9sAoJzzkfMqhbRvpeRsWgfV1v_rmXCJFmdC683AtX2PVdSPYUMD45y03mfjhxP0bzj3_jJCko8LTS2gLK24i7yBng0OaJnR_)
 
 ### Gemini
 
@@ -7226,7 +7226,7 @@ With your geography open to **Singapore, Taiwan, APAC, Europe/UK, GCC, and the U
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6WRtzTpkt1lXngf7rqvbQmSBme0cfkoEXVkufKRkCCp90q2IVVPXVUnGvoy-B1CrgqYg0CTijHP2KRYDC-i_LVI-IKtLzIz31MKDq-ZRPDwkZqX8PXSzKs-E3Scm2ho4Yv2MNU09OzhOAe6zrfwUvKHEtmJI0uz-5jxW4qDozsW6tMoZ5p)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T75zsC03UrQrBJvu2uK10uBQXfJNWeZ31Us0h46qSCJPlMk57uWmFoeZcitsOOeSKq61GIk67yBzhl4tH0pEBhAKROrTHErlQNdw4FVEeOuudJ-lL-e7GH2wLo2ucVmigoGVBZgVj5m4_-OAkw-_0YTd9enks-xMHY-CF9oQN6XF19EThpB)
 
 ### Gemini
 
@@ -7274,7 +7274,7 @@ If that specific post announces a new AI/cybersecurity fund or cohort, you can p
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7kxdzjx8xSoyZbXMftrxA3GY2AprDjIwHbIhzcukxaezmuYruY61C1n11zM0NGyzgvxKUVoIMvEGZqYBR0nEKC9RTE1yBvc1MKznzTpnue0maccpgaY2gj9FH4t29CJk8k0o3f61fuU4fAY7rG-5I-lW88vmovJX2JS0B6lz3MbRVDUGhl)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5_0vYt4avkqCXfGsYT4agPprKsvDYFSBlzFFU5noh1v7G8DIRlq4zelLEWdrD43zC2kTWqirfDZFIKr_wp7nlR5TifFZ7M0s93D35YF9Z5fTGvuEH6bnRv3tkylmIQKUatiBGAo-M7ZKrskfn4SykFpx0XjQEk1B6kOC0cwJtBc8kOUIvS)
 
 ### Gemini
 
@@ -7291,7 +7291,7 @@ That post is just `@venture_launch` quote-tweeting Ivan Maltsev's announcement f
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6_nLbbDaLcnvUNtpvmHVQ1CPSwzsEeU3HOazt81w-yBSufoDNF3zp61zZTwYUPqlqDPuNVkWZ3BvW83c95JM_BBfJNEOv9dkLRqcyxa3O6P1VwpS91LynlWne67_AsUoGtYfJXIQZ8UZ3bICm7mZhZ6a3FBjDcAIYcHyEAczkG2yIDLgE)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4JcMtgLIqWjX_iuz48vh8TBI3IMjbRpYQntZcl8EhlWX6v_jkos6lOtHahMrreBC4jOx8VhybjXkAhzL31hQoYSMrKlHcA1bGXCxTlpjDaJkRBx-hunCVLyg5IUVZl4ER2qtLhXqrvq8P3OOAVEQFaRZ5wRHpfIXmbuuy-mosR3phjfqIr)
 
 ### Gemini
 
@@ -7312,7 +7312,7 @@ Log **Forethought Founders Fellowship (`forethought.org`)** in your **Vetted Exc
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7YCoeK4lC40QKHuuvvUZruxBliXpb1kg5jnNYjeMG-8htWJ2mDP_X_WGZijkdpt6JHaKTNaEePKBRR1-1PGyFmr-pE1ypT9B-pV9XckHtBLptHVIwMB0tyqOg5oY9iXIVEu3xPmUwoUjFEt6Zi-UCY_AcLksMCMvH7exSQr96-Vq2JUsu7)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6VrDULHVwqlkrMJSbZIk_ucAFqb1btB29r8icUWet-kRsfTYHbdHpXFMe5cugZYtbzzMV-TLIB_HvB3bbmt0I2EggkCk308OuhNAvOut7oZ2lhWqgmjtshE44gJCpsvuMLkbBdzLLfvtEpOu2ECxbGQPd09UE2ylcbs5iqe1T9Kuur3lc)
 
 ### Gemini
 
@@ -7330,7 +7330,7 @@ Do you want to review another program, or are you ready to move straight into dr
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5M7N_nFxWjuAlGt2m-tMcnxcnX_Oip5CmfYlihW6tGE1QpltpfDfoLseb76P8-R_ezTiwTP3kPCuumDsScYqZfEAplQZc0SBIiFiMYSokx7oDeeLGbW9ehNRrHs2nhMWwyNgFr6VbR1547meypy6VtM_zh-Hxr-KTHZ2QktFguk4aj9z1S)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6qotD6M2p8zZPwtxa__go9XfkLHVa5Uarp9FpawV117wuMYj28AQsggp6vncRVJeXRG47kwBbnYUMIeSzzekzK-Gtq1_jk0a8Ch9FSIXoBKRFsWd33ap5Ul8NRuF99WTjaoAJ4mJEBmpktvb5oZjD_z1LdRU4fAQDn4ezmz2AgyBTIO8Zc)
 
 ### Gemini
 
@@ -7364,7 +7364,7 @@ Would you like me to regenerate your Master Directory PDF (`interdict_funding_di
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7Dq3ajerhI0P6x8vcXvnepDq9MnYIp-OxT6MGHegBxuFZRkIQIO85XjrXuP6NjjLPtTa_nSOPuIYl3nWu43OP2ClGAmAJfCag21-tXgvQ7cu7gGgmLH_YPMYzKcvyBZEnsqjzSm5lf6XvNi8QIDGbcKSflrRrTZDmD05LXNXcXgg7SdAiH)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4issOs6EejviUtzuGabTTyLppN-vsD9UISTyy-J95XwGWX0kqk1cCrWyifSfWD9aUIp5Z6oKITbLvbQ7XJ5fVSV1fTsDz-UGst16cehN8VsW2mRa8TykIcOycdvhGkPBnh-s1xEb0ogM9ET5RlpmRDhI2C6MCn8Pvk0l1MkOoSC7cB5PSW)
 
 ### Gemini
 
@@ -7393,7 +7393,7 @@ Nothing new to add from this screenshot—keep your weekend locked on finalizing
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7aOFPG1EaLS2D_4ePO-1CDoMzhkbxLYar0gZjZCpFJjqXPmHIPhSfwpfKdfRhtNWD5orp3wjl7u_r5clr7KtP3WA1amEtxssYJsckvUy5siQsrbkzO4LpKIUkeoKVYNGbjaL9lSD6LEDHqHsW1dzWp4Ox90Qow938Uf3tXVUMoirgnxwUG)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T61r5mRqXi6pqK7qeOwsM2aMjwMnYMwwhMYd9CHB_dppFdWrhAD50u88VevxO0DtH4Bgvi1Yv8RDkKRNeto5HmBTfozQ-1vVQA3-nhPmpJLK5awvExOtwWyyETk3fZ_gk_bSqLIegW5rbD-x87o6GnzrWccvIWfzYAwdUJc4r0uLgUZ_ObU)
 
 ### Gemini
 
@@ -7418,7 +7418,7 @@ The **Baseten Startup Program (`baseten.co/talk-to-us/startup-program`)** is a s
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5DH9XIgbXfjs_lJm7bJ6-FjvdL0GHRc1jjNLxQnCU6oUv4bQUksrn-RfKQozPLmkHfB81lSMO5GnAPtccKSy2pHRW2oLpUM4fjUiqGyyq2WBCemjWqk2m5tAFU21yeeqFlnPELSj5CDPRGSjn5NADc8fOu3uGS0G5B92vsIvuBW666ZEj3)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6TXnzfZiGaK-0Hxqx5HrS6Qlw2oCHJjBmzOKZ1kbAuAQngllc9XQvjsdKAyiSCSW_uu1JNtvF3LiNFZ2KIFXd6LAKX6hQpx9ELdwKnutjTSRkspxnzcXN2ZbjHqNR7BIzCvEK3EepjpVBmECvthfp-zbAkbNqKA1RpjSSr_9wXl5AnLTfS)
 
 ### Gemini
 
@@ -7460,7 +7460,7 @@ Out of the 25 angels listed, **3 specialize directly in Cybersecurity** and **4 
 
 No
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T47jbX1lJ6wzC6AB-VsmY5c4fBMfRpDVUWE5lfAdOYgKHTjoIPEoGpeQpNFJgRyTisomqe0joidmFVAX0lf7X7n6ybXnSCjcRGWIHQtWcuX6lPmemSO4LmuPI75Mk5Ew5dAP5g70t4AGzklq8Jb6ecw1AG58FwAaGtGYSOC-GQ9SC0Cx0U)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4aYkC3666xUDK5jnaU-6GlblXRZ3UN46VwyPxsrzR5f9IKBCpCNV7-pbZFKP0dfVpf6HqV0sjjuyuyvq8G_kbyiOVDkvc2eE2WGpvcWnnlKSK1rBURh0QMXyqAAt8wD-lWH5D4a70zoG1Fp0htOsmPWGCA9Le0yTLgLKDLmwJi5923a7To)
 
 ### Gemini
 
@@ -7534,7 +7534,7 @@ Right now, I don't have a file-export tool loaded in this session, so if you wan
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T42LG_WinFbdwc_qUjzKkm-MrM3p9ma0D99qgQ1tHbasYkKrXIles-_vAov_KI7g0iM3R1a7j9HCj2F0yJD-tyyYjXqjXsxYGiF9Hcbxdynlf3vRFeF_66aUWBwDtPdP2f-D06gG2T2_o_k13rq91m0elqQlLb9NsXy0GztmjzH9oXvIWM)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7-XyclM-9oH42CE_EIo2Cw5w5dCtBUY9MGmxDcu7x6L1_ARr84nM7wBWmQSMQ-JDJplb3s9WoIbolFxQsUlO4rBttRr0eY8InBeZ9FbUdcagu1kG6n6n1vgUm7ESORHv7F8-JlGR0AKXLqLDT0moRoRsQMmAuaqCkp0MHlFbCvyT-ox84)
 
 ### Gemini
 
@@ -7554,7 +7554,7 @@ Log all three in your **Vetted Exclusions Log** and keep your January calendar r
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5YyjSX_5_jLZm8lZECcSyjbtc3JNWX21SXV1CSG9zk9vlFXFSXP60h5Bg60yMgbdfaMVLBgBr6oko0iVzaVshcqkEcLtLQmQ-idLFliQKvyMsFE-3A9Pv2Fn4Z2ImPi2nnlv71Kz_EwiBjVj5iRLUy8gVWpq1u5X_qMa5KDXAvcBnuCfJR)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6oLg1NmCh9Q3R-LKWOz7CGFSKr4IsjRS5S9U1H01ErSvv0jam-kOZpFT3krg24XmSFVSoCUkErIp_PXv4eK9vQ3Y3evGiPxOyoxE2c-MuqKDQjMZRBeMTQ16BCvvkiaVrGOJBfLpPGwrGSnJNtFQRo8QOWx6gOZesuL5WgM1s9wD5Na8PG)
 
 ### Gemini
 
@@ -7581,7 +7581,7 @@ Log all three in your **Vetted Exclusions Log** and keep your January calendar r
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5n-ZmXXX0X0XxxWvBrUkT8UPT47R5Sj5UTva4y2p5MArWkxhar82gr0-CCGhGDG2VSVOhMTMZfFE5cEnvCToDyWSJZcdrm_AvCrHuwI4l2jnmSj1BBtSMdFx_7V8gsYs0eDbSAMa02pZBDTmYc4vqpuTJn5ZDyKRVFwF6jphQghdEhWCcf)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6FuMdeipg_W1SgHyQqU2m7JwIGrbuZHxRJ5nvvvI-1vFxyOgGJX0D5-2FoRIY9kM4yiEKY1NmBc9ES5Df9bL6bHiuxugP0Gtg0LmS80kiqu_sFqDmpgpiH4zgdtpbqv-xI2v7h6Mo07V3ZnIUll0p1bgaZyLMCr9oNGJbSESoD8dBES4K_)
 
 ### Gemini
 
@@ -7607,7 +7607,7 @@ Log all three in your **Vetted Exclusions Log** and keep your January calendar r
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7zQ1ssvuBK88oUQoHGZmI_DeOmRvchuP4lUsCG_KrWiDlDmSbyEYw6ZOTKtzbHg7V7UK66cEg57FifbcJU_Y4txaH6e-zhwrRjynTo8qQZiZzXS5xHvCB_Dp_IzOs7repcHpOPl5VMoN_-slSHvn7r8E5OXa1nOvR3CUXE3gdEYSNwD1A-)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7dUk_sYSdLhN0qnt2UXTXasH1YAsSc5v9-nBuavcRjkDKvfJdjMcFwN2zOUs5UUeInmMvwIewg6ikwr9fJzJ-93oIR71YREKMVkWhlIChm_LjN6O9ju-9wCRTXkcVoJBPikTPnpj2wYf8-kXAfdETRkIl5kYUa6yJRnolCySOGEXG3JLa2)
 
 ### Gemini
 
@@ -7741,7 +7741,7 @@ Out of the 41 funds in Bhavyam Arora's November 2026 list, **5 are strong instit
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4a3lmaDKesZDuPBYLXRR60gkBEsrV1JhDeI4AnZDSAwHoDMhWhi7aP-wnoiDdwzF_SmlovLFxR5PQqObcx2yD1scGdvoy25YOqM2lXZwNQ5b3OpF0pUGHxnDe8FNKBLZ0Et_Ibuevt-WCc25CBMBXzgOHLD9kKDD5rAEs9XqLcM_BneBE)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5TSW6AnqiN3rdT0zT8wKFedwZyqXddUURMG8gFAiBKntaI8k9WC6oEkquVbPUCjxe1Mv-DSyFWPzNXc72107fmemWRx7o68sQlS76p2SwTNWNcTu3_Qf1BfNje3b0nnBcgC9H4gmRTmMaF9DmNwhxlcnGwAP50JvC7l0nd0fyvcXe24Q)
 
 ### Gemini
 
@@ -7767,7 +7767,7 @@ Out of the 41 funds in Bhavyam Arora's November 2026 list, **5 are strong instit
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T74qOrlEd8DC3R3oPZO_PApDgColUgyrb0bW3EZB1m7Dc5ayDiDBNqTjJQI7rQiZyTdpsCv69R5f86_y70mcPlAxozdQrwFl_qjJEws5dDh6fJeK_ga0at3iRpHprGJJcvYGEy8Q5fZFb2g9rH4wAAlwMy82Osh09JZhidPzUV-20Jih1Y)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6zyokVrxoN0Up_OIB2azdFrWgCeiYaQQ2wRVwar9pL3jP_d4irbtp3UEpbDp0XnLslxoI8r78kQaD_pz69fXc3ixekFkgzLGoaJhfmObGiJlrUS8gljGwCEvCCPNzVvxYZnkDnNaVY2NwyhTIJIWam_PaXio74-qerBvb4tYXkIVATq485)
 
 ### Gemini
 
@@ -7816,7 +7816,7 @@ Out of the 41 funds in Bhavyam Arora's November 2026 list, **5 are strong instit
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4IBU83RZFmBklb7KxwC4wcNIp_4R15hZv_ckqxM_l9kf60CUW_gzLUxnn2SeoKkFj0b0dzi7ZPStl7aBEj1HQFno1ZBV6DmCWT9eO_sN6OYx7_euzPM9SxKrpv32_DnpiPo0kvB1_UmJnUGIlhO7XSmNN0zDhPs8T_gVBvWVhuNgWSsk8v)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7_-tF4GBmagM702r_29NHp8crShcm5Dl-cfUrYhQwjbUKSMNs8M_Iyu4S-093V6DG7Lv7RlWAOKIQ4pNYLTpQJOEwV2XLYCENIkwGtKAO9F3DE1F49Vro40iFHSXSDEJjfcm2rLItvtxs7IN5_0KbDWiMe59REeLjlZfDNd3HxmzgGGOs)
 
 ### Gemini
 
@@ -7839,7 +7839,7 @@ The **OpenAI Foundation Fellowship (`fellowship.sites.openaifoundation.org`)** i
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6bRpyCicUtaXgZ25P1SLdmZHbo523KG_2D9wDNWUo9b1nmEPkROnjekM3RKEygKiMI_5nxPQm_Bzu0tOUbx9_zbGr7fR4ggnVns4hKp5vMwnm1tO4yFiv61LbfMWga9aJEk1UUEU9b02eixiIEZr0Eb4v8u01RCTFoP9bm1IBytZIBcBJX)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5PnweG5HbDevj_uCGErd0N7ZDRVVnRcSjUNPF63CpmAPVAaY3pXL_EiEursyD45LSmVo2D8S8L9kaJrE-h0F4fIUDJ3Z9IkYBju7E1m_oo4EY8oxwI_9UCwugoOTYi5dV-dU-7uMntGvgJ0RsWuLojMYkU1GMXIWbY0St-IQowskMkrKb6)
 
 ### Gemini
 
@@ -7867,7 +7867,7 @@ The **AWS Amplify Your Ideas Hackathon (`builder.aws.com`)** is a **moderate-fit
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4NYj8SHJhMOHE3odMM9bgvGwvX3NAKlpvyjP2NJr5Qiu7fTMld-tpqU6gXcdnT6E06fGCHHzDK6vv1J848hmZGJGlIiG01NE4aymMp_qOl9wJNzAAorNzeX26A0H6yxyGrJgKCUn6fTauDSbICoL5j-7dNAisLV1T91aPtAW9Um5-BCFV9)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6MX5UvzUv0FuockCu3_HmsswavmAOwgwbP2-sq298YxK0SxsqNw2vhgY0c2RCmCkIsPsoL5rFeEUEn6LFKqGYy0stXZi5YaXCEHOWv9UCaeMSH0dbBHVdVWLKyw1GRuZxYs93iVPC7dB3G1eckPPqRkTL6A6SxkfCCYK9CJxyZx3g33TWO)
 
 ### Gemini
 
@@ -7890,7 +7890,7 @@ The **AWS Amplify Your Ideas Hackathon (`builder.aws.com`)** is a **moderate-fit
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4Z4WkZxbP_SLBbNqXVoeGUX0AyXTfCEQXP6pD2JbZPWCxkxBb7ETqD0E1OPLsHizej79rYc4oNNK79-09DGcR8433wKdJSuPXF0atLAcoEnqwZ9AccILhaMVLuQaZ9RKJLmuZMNUpVw404ULLaMeo_3aXh1GmG9QKyq90XMCZ-rOmUuJ9a)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6x1Q5j3K_131aZWw06t0BoGZ1GJbrFE5aXqtAhW7iEwEfgWJO1jmREvPooXhwG-mxGWyaxkXQuKKkrbtkBEyibQ0KdM5Vc2xbzaKbkg89_u0WRHTvZQzIDliT92PBaTHLzKJPW6-SkwrIEeLBBy4KFjdwdM8znbCeuyqGufUvjKnSHn-gt)
 
 ### Gemini
 
@@ -7948,7 +7948,7 @@ Link below 👇
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6Ai1TrOJBIxuc5rZl0eJsgSgjrp16D57h6_jUwZrEKr_Tky1yyI9k2jhAyd9CIC4vEFivvGFoUqw7vs5aiZDf2B1H4ZgwAUobzlpGVV2FOm2ourjDqMRPqOLS7Lz4WGnShd9xMbtZawR7SxlICJxcvii_07h6VhQpbZuCYBwUn1JGXSZuP)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7obZCJZESquTc13aAPx1zyk4m5RJ-92yvR1LGf9vYM1d2D1KZ3s1yxumLWjzfriEJ1_QYTzJVPIqQlXonUqNTrOqc5Lth4vnSh7rn8BPO5QJOxi9niOazNJtBhpg7mvs1jS9OZQdWMOjyC2usnIxe-w1QY4DxGSbD9ftkoaL-gbDnCzf0)
 
 ### Gemini
 
@@ -7971,7 +7971,7 @@ The **Global Citizen Prize: 2027 Cisco Youth Leadership Award (`globalcitizen.or
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6YJDTR2lYdu7slWVd0wPyaqOLw4S5M4XP4RXSdR0nci16O_bEZYhrXad1rSWDeqCYIyeVzee_zPtg_BflbXKjdX5bsn1gHcZtd6LbcMB9wSUgyhKWV12AtVBE80LCq7OZDwdCpjSlKqXxNDe26I7N5Np-pic8YQfLfVgbmnuAkGhyRm0w)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6m5GUHm7Ei5KnoYwKE-UqsLR9J5lJ18UibdXlUkCFW3graPllz7vY5YDud5Di3XyfT5sMHAB80nMFP930rKIL418Hg7hLIX9o4K2HoZGmI_eld_z8R1AAWgFRyUkWwLZTcXifMf4JFhvCgnCX2CxPUH3rrgyNv7BM-8stIpCGHLZjsG11v)
 
 ### Gemini
 
@@ -7996,7 +7996,7 @@ The **Global Citizen Prize: 2027 Cisco Youth Leadership Award (`globalcitizen.or
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7g8oRBkSfG5lRgZp2M5NvX3i8iZI7DvPV9hhU1vQ0A-hFXwlZJ8pdIaBMoqPMDceBLebpaZj1gFOiR8-9J9g5-2exJ7FhR08WDL2cyIsFUUmdfENYdYaOOjJh2_zQzxQMAEOzGhYksHUENteXwtcrGyAl3OzFpYC3xbNZKcv9EnfuLfGcU)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6P1Upqbcla9lJvAJbFAq3UUwIA5Pe2VuJyNwGtu434Ej_ud-1OM-SBPie_fqfTfwWwWvMbGC2M3bp2UgZ-FIiol38Wo2E82436plkqkzei2uoEaNwqG4uuxv3E3OvO9_letD6G3m9xyMnFBglLa5mwDQJdz_3WYNC3aBTQ7GqtBgW5Qcx2)
 
 ### Gemini
 
@@ -8021,7 +8021,7 @@ The **500 Fellowship (`500.co/founders/flagship`, San Francisco)**—formerly th
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7IY-18sMWoEJ_P40rgfb93gd-R4KlA3HSaNXgVgxrS1SLtc7oxWQbFbse0sLQUlIuQRBJQcTzq_tQChAiiiuBIPm0UHWJ-JzYI-x2DOyL96tUM2PfJzgZEEsmPpVnLAEjF9qLlMNhpLQWu35TYFooe7OhtXUEB7Pkl2U_HlgDrcWlIDXQ)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5D7WwWHAgkd_bHCsu2TqseHrMH-eci2v9CRdRqUS-M1ko1fysd-F8dtR0TQXQPQ_2AA-101IYS3_LWoLLFdmWz0dBkdjTZhx9kWB6EWO_J8y5SooXeipGcTcloGWFLKTbnW-SzCHx6DMTe1WdyzWrvgrTF_UyeTUvNVOJ-t5YdOGdEIuOM)
 
 ### Gemini
 
@@ -8043,7 +8043,7 @@ The **500 Fellowship (`500.co/founders/flagship`, San Francisco)**—formerly th
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4SijFb2opEYPUPX0WpqMOkAU3NoKrBLANZJDlCaeEIN5Gid_cNXO2gYr776Z8fYOmL3Riz6xi5CS9piOGlrOvo4Qk0nDhuLI4oCiKPBG8_CRMO9RXp4tYy273BSkd-FCPNk9H-4CC1Brx8rq9zpqcWbu7WTRLBD8ocIkRH2BqS8oWgcB_A)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6C7NRO2Mlr7aAcGBn_IDg6kcx2niwBb5iUFKTZarEPLTqiQ0VT9XVYJQ5H4N7fr1S426LotrRpPM8imd0dCEwtE4HHs383aAinmu3OzSeVOZeHS0d6oVNCOz7_50KEWaoCCHyADkuMkNGvOpMtFEbQiGXX92YTVY5dImwKXiAFMCxxV6Cx)
 
 ### Gemini
 
@@ -8066,7 +8066,7 @@ The **500 Fellowship (`500.co/founders/flagship`, San Francisco)**—formerly th
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T49dviqlt7JEDxXL7K50mWi_oanRa82uGj0DGqbFFusVSuMLrBroIz3OvZkB5R_5NgZTJES_troKFmOehJFU5ITt1NvhlSnN5Zgzl9h-5nXf4xADmMWMVmO2nHzjvTGgPuiXphR6kVbBC-AY2ZxAVnffKg0q6UsJj_R-liN_6M-Wtsg0QKV)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6TQFNwHj3uGTTSNnUBJRNfmctUDPEnZ0Fob5N7XDi1YhCQSvY2cvQYCjrb0IytUrusDzsy3tRggDRSOn6vGOXhukderYpfrcb7ksLwJjojz6A4XKxQ2wfjTvlPHUnzOh2VruMxLYQMvWqMA8Iql3_qDZg-m-XZGoRymaMZWKILcNyHajU)
 
 ### Gemini
 
@@ -8090,7 +8090,7 @@ The **500 Fellowship (`500.co/founders/flagship`, San Francisco)**—formerly th
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5nUeh5Nr9v3ZhLUUyqEi4Yo4H0S7zhuqV6NjpPRPx64iX2J-IF2U8ZgOzGqqKYXynShaMBGRAsqgAi5t8umfYskfJhQmF65QgJETN_YYts4wJs7Zm3-d7d_-7D37gUSmgUwt02LtyFw65gST2XyEY-j-gpeInrnBCB0stmm-nbu7ULe84)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T74JJHlscKwmqo2gHNcUAyjTytyhod_c1SuRH7MRPPa9FtXIbgawx_R0MMKRe_BzYt9P_9-9C4haWifNNawKbOcookjR4jfHr4NIOtQVdkQkjecDvsMoDWH8cHRXEtFJLBpWOAdJwLx6Fv9qBn3v7i7p1FLaU2dWEuUF7LizHw_LXgpF2Ol)
 
 ### Gemini
 
@@ -8189,7 +8189,7 @@ Do you want to draft the **outbound pitch email / portal blurb** anchored on `ar
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5XzUKO-5rc4QK8n3MNus660NTYCpLrJPjYd-h7cVymF6X0Ru1pyhZbT4fSDblcrpUZSIdRigmHVLJqDDrteA9NqZXINtwSGzEYzWtR682pIFl2ecIPRT7vCcMkB_2Led0aFQetkRGssCho5bZ7M3Y4dTVksod_fyrGGUiMB6Ouax0PHiDi)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5hUc3SuQLGJGdk_c6_bZkMHAfufXF4rr4psCMX6TcPBNc2vBKkb6BpYLz1EHmF512iqWgqR0uKFIy4TFxSGRVoLcxnzxPFtBoEv8FIpigDQxH53bg7Fuh2Z0sfKMSp3bAdEQVDyaP5u6IXoVcXDMJqmigF-GXDLmCGlTdvBPcvT18BcBAA)
 
 ### Gemini
 
@@ -8215,7 +8215,7 @@ Do you want to draft the **outbound pitch email / portal blurb** anchored on `ar
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4iBFI7y2qQZeQpMV0I9kHdvdc8KUSzSuAcjvpu8dbRlYpX2InRC-4G4g-cEHlVbfXmMVrxIcy_iv1ZROkntmKqZo4B5f8--VQvmQXA-fVxJeFzcxWOO2E4_IZclkyA5ONOwMWhxhrmic-msi2Kw6Jdidg4H8s4lyAYeGlhSgRD8eIQ8rkQ)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4YElyWoovh3D1gYERImsqvBKjARAEylkS_4QiH8qQ9ZB1RPcCIMLzUnsi6XSbgVdeFGAVhSLzSONSl7GBipt8rrw_j6RahVV-yrlZ1hnurrm-12vnKDaqVsf7e1TXZAfwxDZ0R79pjlDSenzOg_2LFMADWxWjN1dPw9xdY8-qg6mz9v9QF)
 
 ### Gemini
 
@@ -8243,7 +8243,7 @@ Do you want to draft the **outbound pitch email / portal blurb** anchored on `ar
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4cMWQsoEPclG74vQ9fA5jq9TLzvJ91dZySW1M5VrEEaF9O3KE2hwaztkvk0faQumOlf_zComfQSjbq6kToyU3Ga7wlFVGTvi1exjZgmzxtuQ3dcOtfamn3v9KBp7ZjM07J-kbczLJaprJVNfe-h7t_NYZXfgYwEn20V68W1ZRSzNv2Ih7g)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5MEG4U0f6VWF4glBlysFMahIHg4Z7lT6GO8aykpRnSYdCjN_F4kQ3usJyuN_WH_on_rcDrrRlEeCKdd6F5Rn7CQBLgTr7eY2WCadx-NXwQD3Twn48lEaIvFdE6C1bNoYIkzkgNU9wELS5KFYzVfPNHBXCoIv1CaL9haFFRTCagl0wH4y2T)
 
 ### Gemini
 
@@ -8267,7 +8267,7 @@ Both **Circle Developer Grants (`[circle.com/grant](https://circle.com/grant)`)*
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7jfyWZwQVZZN1EkbnFDVwMv1Jh_kP0IFJY0Jdi9nlWvR6sgzgwvux5XUq00Ry7NspoIdDRXlI8F460Dc0Qh7_lQpt8vbrTaCjmYi2iEb_6E0OwEDT0LRrLqaA-Lx1PRFQDTpgvggR0lvjBnxyPo3RqSI7TvzGmzoWt_8GLz19uu7m1gYmX)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6N9U8_S3gCxb4JXmuJeQpMfMZKM-Zs-gOChBO-t-sH9y2WY4oy2s2o6o0quZ4pyE9H8yd9Me3QwKwvcDfsMbC2uVsARzqglw6Q6hGUHCtGcnZV9vML4qYcp7zgJ5MSLqAc26sNOVkD5XATNsUFoJoq5ZOEYhpl34jSF_ghF9pQaMkYMK92)
 
 ### Gemini
 
@@ -8293,7 +8293,7 @@ The **Harvard Berkman Klein Center (BKC) Fellowship (`cyber.harvard.edu`, 2027�
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6iVsguQhos9bapJKhzT0gKHQ1SZlDDrUbAdLoinkzytVf6JMExYVVVf23AiyMG9VHcizez8XzWGov5lSEyg63shq6ay8SNUoetyEbkjUnaFV95HnkfGzeWvW0yTshiVb1FbO7V09lMk4baP3seP0kzjtk1m8WNCSWqoN-7blkd8np5N539)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4PH_fIU0ZgReIRorZnOwlBkQY-qb32Y-iMo5IntddpK0tDsO9VyNhi3K2bfo48ROkoPyMj2n5XPj1PaiDywrdxRg3UpennIeiCAuABCskFA1iug107PuniWoW4MApFzf5ds09nhtjZjeqO_wum680R-GFed119-YOKjBbJSQ-oFkA0aFwj)
 
 ### Gemini
 
@@ -8318,7 +8318,7 @@ The **Harvard Berkman Klein Center (BKC) Fellowship (`cyber.harvard.edu`, 2027�
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4oYFpSkfR5RXtlptQqfUeKFU-tcen0phxCueOw2VwTQpwEnRlwz7sCfLRPoQyKLF27xS2CL0QytBGpSKaBWac9siAikxIB3wphpREx9a1C8zTo3-R9UlqU2ECnDY75dwtCauX1jwoksMZZhkkTWrW4_ZQiL-LCGE8PO_sRwNUrvU4E1I9i)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4aFDwtdomn46e14Y_s2s0h3T81PrZHs9O32P90GbdkaXfTEGW-ervafahAdocko-UCqdh7xxpC8DrgMJc0cYkOAY5xFBCaBUo_bgn83Sf1rvgvTQMLQu-pRSENKtXSn9zA7h-5-j9FgDrjWfHAu_fBvFRIUfCpJ0N-0mNBcjfUSzxBkBRo)
 
 ### Gemini
 
@@ -8537,7 +8537,7 @@ Both UI methods above export only the **currently active branch path** (`< 1 / 2
 
 Only these options I have for whole chat
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6I8etARc-UEXpUFqt6xMAxrrxJkEYK7sCSewiOc1zTBs7U2zo2Kp1k6q5grzQYpGER_hpsmNpdTkokl3Z8gZHJaEFBxnmtSVdZnFKWvJ7I3bABFMF8lo25Vlfs-0FPbMP5OtTMZkSiJeEj4kIjIoh4WtDRtD9taeUbr49FDswmyjJEDLY)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4jhzbXISOIHFxnwrYXcsRbAbM6_car_-niCyyYv53fH83qzOz7csr28yRyHMHsUrFtsPDYsT7q1_o9jUG65iXqwo0dFV9TVNXkqmBb7Smhtk0WdpTMjwneoZ0ZfBVJVWofMWJBhzyZ4xRse2w1CsMZhysb4Nyj--XMtKz-sRDk6lTKdus)
 
 ### Gemini
 
@@ -8912,7 +8912,7 @@ Paste this directly into `agy` (close other heavy apps/tabs on your Mac first so
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7LSIlF4yy3NkCzNiJGVqKYOTAbUfL3x7n_QkZ9TfbmGh-wXAc51jHuPVdxybNOfFUqtysFRoVJ9gLoSoqX-wYOBcU8XMUXPBCq1mxmEvBFihuUysSYhFGm-o4ptWogjPfCBmHM2TUQd4gUTXyRr8AQyzxe4vWrkKp3NP4H2rYwljC4jpHC)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7A_UXKPXTl15S29EYTK5GGaQ368YhKqWVw2C4sml10caJ5hv1H0Apjf0w7pG0mlflGWnQTXCdWIMxlxWnRWtE_0IuUtMkSHTCd0I-jSCrYqY_HHDC8wjh9wymn0TQSRRYtLTWPoMZfUzszaO3ZHwW_XQ_g2kKgGPMh_RNg0X_znwLi1Ofl)
 
 ### Gemini
 
@@ -8937,7 +8937,7 @@ Paste this directly into `agy` (close other heavy apps/tabs on your Mac first so
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5G7Xe8Xpp5M-u7XBN-7yYi7i4sqy2XKTH47OqkAl81Ars5CYxIr1VrVtNwnLo-ngayZFwGAipOBGMBR9JDLsKrZ3JCWclMum4Ex0rrXI-qQID4FspyjX4ibTEq2Z8nF47294TyPIvmCBKlh_DFe-0N5gXIaqBnXfYm3-qXXU0cO3hna_zI)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5QGlUn-wKJa1htfXCqMIiG2J8bVq0crKxfY3gC9RoP8qYe9jW0V1sigiqAo9eecjVB-jURSn9IGfqhqsVMbO3n30aCUHb6GrnwRYYfa5nwvQzlqDFLTgPuY69_eJ04Y9yB5Eytp99ZdXmUodoT0JThIXLptXU72z5GaSTMisZzYEN32sE)
 
 ### Gemini
 
@@ -8963,7 +8963,7 @@ Paste this directly into `agy` (close other heavy apps/tabs on your Mac first so
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4syQPD8O13XhCVbWBfXlYKNqufgo4hCjux1h0vDDLtpVT044Ef978OYfDdV0CtY1HXv75POdfS40abnlExYOJ23le1EiQh8QWj4a67OV5e3hVMweyTK8nsfof-09wFO4VpmHodMU-BnN2FExXLnDWZ2VfBNMjgtghXmfsB7slHv4d2W6Yz)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4SyqKw49mF60voGLQbnJ7aJpRVS0kF0Z57NZhejxNxLlI7bPwcOQ-_USdmzHP9EpYlBCxTNoLJxwOOapRKJl3evoA5nIKLEmigSNvgMwfCgYVFIrp0huI1SMgVgo9Qrf2uXYj_PczROVDTiteRjIVSuI7XgnnlbEy0UTOFZWXWSOHgYJNG)
 
 ### Gemini
 
@@ -8985,7 +8985,7 @@ Paste this directly into `agy` (close other heavy apps/tabs on your Mac first so
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5Ibg0IAZYy2zoL_Ais99mKXwzYm7BXb2F1-P0WGxTzkj-bV7sGsRzpLTxGsKukSmVngLL9u-7PpgQpffAaLvBYceFGEv_a89Qi2FK3STEeXOljLzuIALLjhQ3Q4m-PHlDfvk1IPJpKhiAVSwJHeqAuD8LxHFv9cgv5gUir7NfZnzE6kOU)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T61JP6zTpyBN49n44YRKwN0Nrj1YygGrwAcwmgKxqYdLFzMzk04Bwhe46QnkKZGaF7vJ9MlPZsDz9qtyj-zRTk5R_NXDvG5y2ymLMSEy8TU6fbFHHXfZP8rXpPu108A9tFjImGLtKW28meG2oq4_KvKmZaFK1jAoJinXoCVaDEMrqdehr0)
 
 ### Gemini
 
@@ -9038,7 +9038,7 @@ Nothing on Jackie’s list beats your active Wave-1 queue (**Asim, Array Venture
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T729FdpAojDtWzwKB4uemLgFD5f8kdcWPvSzG8oaPpr7vLAbROEGJbK_HQxefIfAXrWaHJ32ahpLP5eYyAUseD_YW0fKaOsiAtBdWkOTszvFOJSg--AHpUTzwF0aBWQgc-8eIgzT9gRAJ6-DsTVOkggdxvn5eUOntO_-1s4KF2LeU9NEZYD)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4U-r3z1WUQBlwEvkh3TW-7coX1QMT6PPLbhpXAKHO7-gHnGQ5T2NsC-JUmOjjyoWzZSQjur_M3GpSDEHZSgB47oT4BX98WSjGwc_Lb3bL--0i6DVdlYMb7gmTxefl-5RK9UOoc0XK0gfDnyr-_m9OeQWAMNGLc1yOkpIUrZp9aELGVYiVs)
 
 ### Gemini
 
@@ -9065,7 +9065,7 @@ The **Heron AI Security Research Fellowship — Cohort 3 (`heronsec.ai/researchf
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6fl027-H1YuQCVD3hDLtf1pcdoIh2aqyNyruhfo64PRdAFkY61kHchIVW1BKTJkymiBhYy1ewP_0LCeQvrepETuo2tUtFpBj8b2kSCW7cYAqTvxCw0BIZ3ImFd6EnU-5hi3xGHRxm9RAWvOmSHdRI1snuFWFhq-gTvxMyWuP3wNOU0b4qB)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5QrOcTEx2aAcVPUW-8lYTA85efDa_r1d9oRitwLO9nBsUx1h5tLqThl_2Tj3VSDKP9rIsoYinydKx8emVnDb2sfhd0-x2MXwMHkR0kf-m_CInJ7Ti2Pqb_AQj5VmU-ZVrh8AuMsIIzMxa1gnPCXUYa0nwf7fLVliQuiwaZXBwQwpE4yb5A)
 
 ### Gemini
 
@@ -9083,5 +9083,646 @@ The **Heron AI Security Research Fellowship — Cohort 3 (`heronsec.ai/researchf
 ### Action for Interdict
 * **Log in Secondary / Conditional Watchlist (`3★`):** Do not prioritize Redbud VC ahead of your **Wave-1 lead investors** (`Asim`, `Array Ventures`, `Boldstart`, `Paladin`, `Cyberstarts`, `Greylock Edge`, `Stage 2 Capital`) or your **non-dilutive / uncapped SAFE catalysts** (`Human Capital Fellowship — $150K non-dilutive`, `AppWorks AW#34 — Dec 27`, `YZi Labs — Dec 28/29`, `Dubai Create AI Agents Championship — Dec 31`, `Conviction Embed — Jan 11`).
 * **Conditional Round-Filler Use Only:** Once your **US Delaware C-Corp** is incorporated and you have a lead term sheet (or active diligence) from a Wave-1 institutional fund, send a concise note with `[https://arxiv.org/abs/2612.22030](https://arxiv.org/abs/2612.22030)` and your **Orange Cyberdefense** pilot traction to `brett@redbud.vc` as a fast `$100K–$150K` round-filler.
+
+---
+
+## Turn 265 (2026-12-16 15:53:10 UTC)
+
+### User
+
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6sz1tE-LMbVeqQTxMxxYQShsrxlZEHMlghzu84vhDce0bxDtrwJ9Z3BpQY7Rxt4h1EGOXRcoO9-eYeP496cqdA7qzcwyInO69auecWqtal3fX2fwRgOdrD7V6EimyGOMNyVn9-YFeZFhERdRdCx2xS4CHv8n8SFBF9zGw4BxcS2XoJ14k)
+
+### Gemini
+
+**Collide Capital — Collide Catalyst (`[collidecap.com/catalyst](https://collidecap.com/catalyst)`)** is already in your **Wave-1 / January Cohort Queue (`Fit: ★★★☆☆ (3.5/5) | Odds: ★★☆☆☆ (2/5)`)** with a **January 22, 2027** deadline—it offers **$250,000 upfront via a standard SAFE**, runs **mostly remote** with a lightweight cadence (kickoff + four working sessions + an in-person New York City closing gathering), accepts **pre-incorporation teams**, and actively brokers **warm design-partner introductions** across its enterprise and LP network. *(The IDFC FIRST Bank savings banner at the bottom of your screenshot is an unrelated ad[cite: 14].)*
+
+### Collide Catalyst (Winter 2027 Cohort) — Verified Terms & Fit Check
+
+* **Capital & Equity Terms (`$250K` Standard SAFE Upfront):** Selected teams receive **$250,000** at the start of the program on a **standard SAFE** (valuation cap is not publicly fixed upfront, giving you room to negotiate alongside parallel institutional interest), plus compute and cloud credits from AI lab and infrastructure partners.
+* **Format, Cohort Size & Timeline (`Jan 22` Cutoff):**
+  * **Ultra-Selective Small Cohort:** Only **5 founding teams** are selected for the Winter 2027 cohort on a rolling review basis.
+  * **Dates & Cadence:** Applications close **January 22, 2027** (`~30–60` minute application); the program runs **February 16 – April 20, 2027**, structured remotely around a kickoff, four working sessions, and a closing gathering in **New York City**.
+  * **Pre-Incorporation Friendly:** Explicitly welcomes founding teams prior to incorporation (though you will likely need your **US Delaware C-Corp** completed before wiring the $250K SAFE and traveling to NYC for the closing session).
+* **Enterprise Design-Partner Fit & Caveats (`3.5/5` Fit):**
+  * **Strengths:** Collide Capital (`$170M` AUM, `$95M` Fund II closed in April 2026) explicitly includes **AI infrastructure operations** among its core themes and focuses on pairing technical builders with **paying enterprise design partners** rather than a theatrical Demo Day.
+  * **Caveats:** With only **5 spots**, a US/NYC operational footprint, and a broader thesis spanning enterprise software and physical-economy AI (rather than dedicated Fortune 500 CISO / MSSP channels), it is best treated as a strong **January Wave-2 / Wave-1B** check alongside **Conviction Embed (`Jan 11`)** rather than a replacement for pure-play cyber leads.
+
+### Action for Interdict
+* **Keep in Your January Cohort Queue (`3.5★` — Deadline `Jan 22, 2027`):** Since applications are reviewed on a rolling basis for just 5 spots, submit in early January—right after your **Dec 27–31** cutoffs (`AppWorks AW#34`, `YZi Labs`, `Dubai Create AI Agents Championship`) and **Conviction Embed (`Jan 11`)**—once your **US Delaware C-Corp** filing is underway.
+* **Pitch Framing:** Anchor on **`[https://arxiv.org/abs/2612.22030](https://arxiv.org/abs/2612.22030)`**, your working **18,000+ line BYOC Microsoft Sentinel/Defender XDR engine**, and **Orange Cyberdefense** PoC scoping, framing Collide Catalyst's design-partner network as your bridge to convert **US enterprise SOC buyers** alongside your European MSSP traction.
+
+---
+
+## Turn 266 (2026-12-16 18:04:37 UTC)
+
+### User
+
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5g9cWVOX-5sABQXa6fd_GXEojdKe9W192FHoNYPfKG-IgO5NErVZ1MIgQWFoV1xqFrEYOcsE6MkNPpd90pQ7k_YfFuZS2hRurGRUqISohmXlfXYZbAkH3Iss24oCCp6LzQ5Me5XIY_1DLYO1ZXmu4DSvjKVy8vOHc5MiBxIs2X36Cdsfc)
+
+### Gemini
+
+**Llama Beta Fellowship (`llamabeta.com`, Beta Fund — Palo Alto / Silicon Valley)** is a **secondary/conditional option (`Fit: ★★★☆☆ (3/5) | Odds: ★★☆☆☆ (2.5/5)`)** that belongs in your **Secondary / Conditional Watchlist**—while its clean **$200K for 3% standard post-money SAFE (`~$6.67M` implied post-money cap)** and global/pre-incorporation flexibility are reasonable on paper, its **Silicon Valley in-person event ecosystem** and **generalist AI agent/hackathon community** lack the dedicated Fortune 500 CISO / global MSSP distribution you get from your Wave-1 cybersecurity leads. *(The Interactive Brokers ad at the bottom of your screenshot is unrelated[cite: 15].)*
+
+### Llama Beta Fellowship (`llamabeta.com`) — Verified Terms & Fit Check
+
+* **Capital & Valuation Math (`$200K` for `3%` + up to `$1.8M` Follow-On):**
+  * Begins with **$200,000 for 3% on a standard post-money SAFE** (an implied **~$6.67M post-money cap**—significantly less dilutive than 7% accelerators like LAUNCH or YC, though still more dilutive than an uncapped MFN SAFE) with **no board seat**, no program fees, and full freedom to raise alongside other investors.
+  * Advertises up to **$2M total per company**, with the remaining **$1.8M** conditional on future round triggers rather than guaranteed upfront.
+* **Cohort Format & Global Eligibility:**
+  * **12-week cohort of 20 AI founding teams** featuring weekly office hours, monthly demo sessions, private dinners, and cloud/GPU/model credits; accepts international co-founding teams prior to incorporation and assists with **Delaware C-Corp** setup upon acceptance.
+* **Network & Geographic Skew (`3/5` Fit for Interdict):**
+  * **Bay Area In-Person Gravity:** Operated by Beta Fund (`555 Hamilton Ave, Palo Alto`) with frequent in-person dinners and developer hackathons across Menlo Park, Stanford, Sunnyvale, and SF—meaning remote teams outside the Bay Area miss much of the core peer and dinner network.
+  * **Generalist Agentic AI vs. Enterprise Security Buyers:** Focuses broadly on consumer/developer agents, multimodal AI, robotics, and token-economy apps rather than enterprise SOC telemetry, Microsoft Sentinel/Defender XDR remediation, or CISO/MSSP procurement channels.
+
+### Action for Interdict
+* **Log in Secondary / Conditional Watchlist (`3★`):** Do not prioritize Llama Beta ahead of your **Wave-1 pure-play cyber & institutional leads** (`Asim`, `Array Ventures`, `Boldstart`, `Paladin`, `Cyberstarts`, `Greylock Edge`, `Stage 2 Capital`) or your **non-dilutive / uncapped SAFE catalysts** (`Human Capital Fellowship — $150K non-dilutive`, `AppWorks AW#34 — Dec 27`, `YZi Labs — Dec 28/29`, `Dubai Create AI Agents Championship — Dec 31`, `Conviction Embed — Jan 11`).
+* **Conditional Round-Filler Only:** Only consider submitting (`llamabeta.com`) in January 2027 as an optional **$200K (`3%`) co-investor / GPU-credit add-on** once your **US Delaware C-Corp** is incorporated and your Wave-1 institutional lead outreach is already underway.
+
+---
+
+## Turn 267 (2026-12-16 18:12:53 UTC)
+
+### User
+
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4lMfxmACRv0E2ACK6lJ93IFeRlem5MZZr3P844csGawgKdJTL1zkf3q63cEVxeOH8pB-jKdR5avOo841LwTpY2xZk88DCB1gaGON4NtPZ3jDiJ0RjjpPphu1KuNBsWRQHpX-fSwpQ8TqH_9tSqDG2fQk_bljiSyBFFU2dGXW5c9cLxMXI)
+
+### Gemini
+
+**Substance (`substance.fund`, California)** is a **secondary/conditional inception check (`Fit: ★★★☆☆ (3/5) | Odds: ★★☆☆☆ (2.5/5)`)** that belongs in your **Secondary / Conditional Watchlist**—while it explicitly lists **Cybersecurity**, **Deep Tech**, and **Infrastructure / Developer Tools** among its core sectors and writes a fast **$300K** first check with 12 months of 1-on-1 GTM support, its **fixed $5M post-money SAFE cap (`6%` dilution)** is steeper than uncapped/higher-cap institutional leads given that you already have an 18,000+ line working product, `arXiv:2612.22030` published, and **Orange Cyberdefense** PoC scoping. *(The other posts in your feed—`@sjmhef`, `@Divya_techy`, and `@aditya_shr...`—are unrelated timeline posts.)*
+
+### Substance (`@substancefund`) — Verified Terms & Fit Check
+
+* **Capital & Dilution Math (`$300K` at `$5M` Post-Money Cap = `6%`):**
+  * Invests **$300,000** at inception on a **post-money SAFE with a fixed $5M valuation cap**, locking in **6% ownership** upfront.
+  * Designed for **pre-product / inception domain experts** (including solo founders) who need 12 months of hands-on validation to reach a seed round—meaning Interdict would be giving up a $5M cap priced for an idea-stage bet despite already having a working BYOC engine and live MSSP pilot scoping.
+* **Turnaround & Thesis Alignment (`3/5` Fit for Interdict):**
+  * **Fast Decisions & Sector Fit:** Makes decisions in days and explicitly focuses on domain-expert founders across **Cybersecurity**, **Deep Tech**, **Enterprise Software**, and **Infrastructure / Developer Tools**.
+  * **California / US Entity Skew:** Headquartered in California and oriented toward helping founders put together a US seed round, so closing cleanly requires your **US Delaware C-Corp** to be in place.
+
+### Action for Interdict
+* **Log in Secondary / Conditional Watchlist (`3★`):** Do not take a fixed **$5M cap (`6%` dilution)** before testing your **Wave-1 uncapped / higher-cap institutional leads** (`Asim`, `Array Ventures`, `Boldstart`, `Paladin`, `Cyberstarts`, `Greylock Edge`, `Stage 2 Capital`) and **non-dilutive / uncapped catalysts** (`Human Capital Fellowship — $150K non-dilutive`, `AppWorks AW#34 — Dec 27`, `YZi Labs — Dec 28/29`, `Dubai Create AI Agents Championship — Dec 31`, `Conviction Embed — Jan 11`).
+* **Conditional Fallback Use Only:** Keep `substance.fund` in reserve only if you want a fast **$300K** anchor check once your **US Delaware C-Corp** is incorporated and you decide a $5M post-money cap fits your pre-seed round structure.
+
+---
+
+## Turn 268 (2026-12-16 19:00:01 UTC)
+
+### User
+
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6k6xRMJRArLPMcMKlGkRr7bTrQCp-JC20aVs0eD3oUg_4aDyL7KwEu3yxqYBq2_kYsnxrM6FLfaVl9JrP2ZK-gRf9Gb36ntEOK14qGp8nkHlz95F_b6yqnoNsj5YX0kTj1jo7-C4edGp5K0QL2jlCdeOnobT2MmbqHvp4xp82REvYjy2M)
+
+### Gemini
+
+**Founders, Inc. — Frontier I (`f.inc` / `@fdotinc`)** belongs in your **Vetted Exclusions Log (`Fit: ★★☆☆☆ (2/5) | Odds: ★★☆☆☆ (2/5)`)**—it requires **9 weeks of mandatory in-person building on their San Francisco (Fort Mason) campus starting January 21, 2027**, skews heavily toward **physical frontier hardware/robotics**, and carries **fixed ~6.67% equity dilution (`$200K` for `6.67%`)**. *(The Tickertape MCP prompt at the bottom of your screenshot is an unrelated ad[cite: 15].)*
+
+### Founders, Inc. (`Frontier I`) — Verified Terms & Fit Check
+
+* **Dates & Immediate Cutoff:** Applications close **December 20, 2026** (in 3 days), decisions go out **January 15, 2027**, and the **9-week cohort runs January 21 – April 2, 2027** for 25 teams.
+* **Mandatory San Francisco Residency (`Hard Friction`):** Requires working **in person out of their Fort Mason, San Francisco campus** for the 9-week sprint—incompatible with your three technical co-founders operating full-time from India without relocating on a month's notice.
+* **Capital & Equity Terms (`~$200K` + `$2M+` Perks):** Offers up to **$200,000 upfront** and **$2M+ in partner perks**, with equity terms typically structured around **~6.67% (`$3M` implied cap)** rather than uncapped or non-dilutive financing.
+* **Hardware / Physical Frontier Skew (`2/5` Fit):** Recent Frontier cohorts center on physical-world hardware and deep tech (atomic force microscopes, self-sensing actuators, underwater robotics, aerial vehicles) and generalist consumer/dev Demo Days rather than Fortune 500 CISO or enterprise MSSP distribution.
+
+### Action for Interdict
+* **Log in Vetted Exclusions (`2★`):** Skip the December 20 deadline—do not spend application cycles on a mandatory SF in-person hardware-skewed batch.
+* **Keep Your Bandwidth Locked on Active Wave-1 & Non-Dilutive Targets:** Stay focused on submitting your **Human Capital Fellowship (`$150K` non-dilutive for your 3-co-founder team)**, **Asim (`asim.vc`)**, **Array Ventures (`array.vc/pitch`)**, **Greylock Edge**, **Boldstart**, **Paladin**, **Cyberstarts**, **Stage 2 Capital**, and your **Dec 27–31** cutoffs (**AppWorks AW#34**, **YZi Labs**, and **Dubai Create AI Agents Championship**) with `[https://arxiv.org/abs/2612.22030](https://arxiv.org/abs/2612.22030)` live.
+
+---
+
+## Turn 269 (2026-12-16 19:01:39 UTC)
+
+### User
+
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5uAiX6QTaCf7IYPCzLoLxQ-ayeouQm1lFNlsApE9r8uPq22USSfniCOGQWdMoZpTFs5waUTGfrVtk4kKcXKk0e7P6S078pDHqYQg-EeU3CFB6m0F3kDvMVHhFVSSacInmJQm9gp_e9X43r3cKGIgusP0xVdwTZ5GZJqWRZBiIwowPd51w)
+
+### Gemini
+
+**SE Ventures Accelerator (`[seventures.com/accelerator](https://seventures.com/accelerator)`)**—backed by Schneider Electric and AVEVA—belongs in your **Vetted Exclusions Log (`Fit: ★☆☆☆☆ (1.5/5) | Odds: ★☆☆☆☆ (1/5)`)** due to both a **domain mismatch** (physical AI, robotics, power electronics, and thermal cooling rather than enterprise IT/cloud SOC triage) and a **strict North America / Europe location requirement**.
+
+### SE Ventures Accelerator — Verified Terms & Fit Check
+
+* **Capital, Timeline & Structure (`$100K` SAFE):**
+  * Offers a **$100,000 SAFE** investment alongside a 12-week hybrid program (`March 15 – mid-June 2027`, ~1–2 hours/week of virtual sessions plus in-person kickoff/Demo Day events in Menlo Park/SF or Paris/VivaTech).
+  * Rolling review with a hard deadline of **January 15, 2027** (cohort announced March 1, 2027).
+* **Eligibility & Domain Barriers (`1.5/5` Fit for Interdict):**
+  * **Physical AI & Industrial OT Focus Only:** Evaluates startups strictly across six priority areas in **Energy and Industrial Intelligence**: *Physical AI & Industrial World Models*, *Robotics & Autonomous Industrial Systems*, *AI-Driven Materials & Process Engineering*, *Energy Intelligence & Autonomous Energy Systems*, *Thermal Optimization & Cooling*, and *Power Electronics*—rather than enterprise IT/cloud Microsoft Sentinel and Defender XDR security operations.
+  * **Location & Incorporation Gate:** Explicitly requires startups to be **already incorporated** and **based in North America or Europe** (with full-time founders and plans to raise a seed round within 12 months).
+
+### Action for Interdict
+* **Log in Vetted Exclusions (`1.5★`):** Skip the January 15 deadline—Schneider Electric's industrial/energy accelerator is built for physical-world industrial tech in North America and Europe rather than enterprise cloud/endpoint SOC triage.
+* **Keep Your Bandwidth Locked on Active Wave-1 & Non-Dilutive Targets:** Stay focused on your **Human Capital Fellowship (`$150K` non-dilutive for your 3-co-founder team)**, **Asim (`asim.vc`)**, **Array Ventures (`array.vc/pitch`)**, **Greylock Edge**, **Boldstart**, **Paladin**, **Cyberstarts**, **Stage 2 Capital**, and your **Dec 27–31** cutoffs (**AppWorks AW#34**, **YZi Labs**, and **Dubai Create AI Agents Championship**) with `[https://arxiv.org/abs/2612.22030](https://arxiv.org/abs/2612.22030)` live.
+
+---
+
+## Turn 270 (2026-12-16 19:46:37 UTC)
+
+### User
+
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4-1aO6ABn4lyH7bU2P5SZUGxCNfKcHouE_Hhxabyj8i_8rel7WjLMv9H1SUIbvkHai2ERlIA1TT1DaKCeL5ri-MpxAPtETZybpeoseKcZUX1uQVljmH0XFgO-PaFqpeXKSPUKfjCTSWLwS6zpznERPxyyGqEgGaErYzn0yh4PKbYurfdLO)
+
+### Gemini
+
+**Harvard Berkman Klein Center Fellowship (2027–2028 Open Call, `brk.mn/2728apply`)** belongs in your **Vetted Exclusions Log (`Fit: ★☆☆☆☆ (1.5/5) | Odds: ★☆☆☆☆ (1/5)`)**—it is an **academic public-scholarship residency**, not startup funding, and requires **relocating in residence to Cambridge, Massachusetts from September 2027 through May 2028** while licensing your fellowship output publicly to Harvard.
+
+### Berkman Klein Center Fellowship (2027–2028) — Verified Terms & Fit Check
+
+* **Capital & IP Trade-offs (`$0` Equity Capital / Public-Interest Licensing):**
+  * **Standard In-Residence Fellowship:** Pays a personal living stipend of **up to $75,000 ($6,250/month)** for 12 months (`September 1, 2027 – August 31, 2028`)—not corporate startup capital—and expects you to leave regular employment and reside in Cambridge, MA from **September 2027 through May 2028**.
+  * **Fellowship From Practice:** Pays only **$10,000** for the year and requires at least three multi-week trips to Cambridge (September 2027, January 2028, and May 2028).
+  * **Public Output & IP Licensing:** Requires producing public-interest scholarship (academic papers, policy briefs, or open-source tools) and signing a **Contributor License Agreement** granting Harvard a broad public-interest license—plus signed **employer IP consent** if you are employed full-time.
+* **Timeline, Visa & Market Mismatch (`1.5/5` Fit for Interdict):**
+  * **Starts Too Late & Locks Up a Co-Founder:** Applications close **January 8, 2027 (11:59 PM ET)**, and the fellowship does not begin until **September 2027**, pulling one founder into academic public-policy research in Massachusetts rather than scaling a commercial B2B cybersecurity company.
+  * **Immigration & Employer Friction:** Requires obtaining a research-eligible US visa (`B1/B2` and `ESTA` are explicitly ineligible) and securing formal IP release sign-off from your current employer.
+  * **Academic vs. Enterprise SOC Buyer Network:** Research priorities (*Multi-Agent Environments*, *AI & Youth Safety*, *Interpretability & Transparency*) are geared toward law, ethics, and public-interest governance rather than Fortune 500 CISOs or MSSP procurement teams.
+
+### Action for Interdict
+* **Log in Vetted Exclusions (`1.5★`):** Skip the January 8 academic fellowship deadline—do not spend time writing a 2–3 page academic proposal and cover letter for a September 2027 Cambridge residency that brings zero commercial capital or CISO/MSSP distribution.
+* **Keep Your Bandwidth Locked on Active Wave-1 Capital & Enterprise GTM:** Focus your energy on your **Human Capital Fellowship (`$150K` non-dilutive for your 3-co-founder team, 0% equity, no relocation)**, **Asim (`asim.vc`)**, **Array Ventures (`array.vc/pitch`)**, **Greylock Edge**, **Boldstart**, **Paladin**, **Cyberstarts**, **Stage 2 Capital**, and your **Dec 27–31** cutoffs (**AppWorks AW#34**, **YZi Labs**, and **Dubai Create AI Agents Championship**) with `[https://arxiv.org/abs/2612.22030](https://arxiv.org/abs/2612.22030)` live.
+
+---
+
+## Turn 271 (2026-12-17 03:21:38 UTC)
+
+### User
+
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5Gj2uc2W5_v7LmJ8CRhh6lP31FRgT53AUxe4R6fZroPGYOrXefiEiLHqQtN2-6uwijjUuhtKxcvOZ5tKu23S3KzvyJfUiuLsitQvvxmk4QN9sPp3XRlH6PKXRpHvDnxzT5HGMqzNRPRCPFnY2cnGDE8EQOcgPgXT2FhaFKhBi3FXuVbQk)
+
+### Gemini
+
+Suraj Sharma’s post compiles 15 well-known pre-seed and seed names, most of which fall into three clear buckets for **Interdict** (3 technical co-founders, `arXiv:2612.22030` published, 18K+ line BYOC Sentinel/Defender engine, Orange Cyberdefense PoC scoping, avoiding steep fixed dilution and forced SF relocation): **2 already in your Wave-1 queue**, a handful of **conditional/warm-intro round-fillers**, and the rest **vetted exclusions**.
+
+---
+
+### 1. Already Locked Into Your Wave-1 Queue
+* **Conviction (`Conviction Embed`)** — `$250K` uncapped MFN SAFE + `~$1.2M` credits (deadline **Jan 11, 2027**). Best uncapped AI infrastructure/security signal on the graphic.
+* **South Park Commons (`SPC`)** — `$1M` total (`$400K` upfront for `7%` via SAFE + `$600K` guaranteed in the next outside-led round, plus up to `$1M` in credits) with offices in **Bengaluru**, SF, and NYC. Use the **Bengaluru track** if you want SPC's network without US relocation.
+
+---
+
+### 2. Selective / Conditional Co-Investors & Angels (Warm-Intro Only)
+These are high-signal names to add as **non-lead round-fillers** *after* your **US Delaware C-Corp** is incorporated and you have Wave-1 lead momentum—none of them substitute for pure-play cyber leads like **Asim**, **Array Ventures**, **Boldstart**, **Paladin**, **Cyberstarts**, **Greylock Edge**, or **Stage 2 Capital**:
+
+* **Elad Gil & Naval Ravikant (Solo Angels):** Tier-1 cap-table signals, but almost exclusively accessible via **warm founder-to-founder referrals** once a lead term sheet is in motion—skip cold outreach here.
+* **SV Angel:** Classic SF seed/pre-seed co-investor; high brand signal, rarely leads, best approached through a warm intro alongside a priced/capped US seed lead.
+* **Initialized Capital & BoxGroup:** Active generalist pre-seed/seed funds; occasionally back technical/infra security, though neither is a specialized Fortune 500 CISO / MSSP channel.
+* **Precursor Ventures:** High-volume pre-seed generalist (`$250K–$500K` first checks); open to cold outreach, though heavily skewed toward North American software/consumer and lower enterprise security depth.
+* **Hustle Fund:** Fast-moving pre-seed micro-checks (`$25K–$50K`) with global openness, but very small check sizes and generalist operator base—only useful if you specifically need quick round-filler capital.
+
+---
+
+### 3. Vetted Exclusions / Skip for Interdict
+* **a16z Speedrun (`$500K` for `10%` upfront + `$500K` follow-on within 18 months + `$10M+` partner credits):** Steep **10% fixed dilution** upfront, **non-negotiable in-person San Francisco residency** for 12 weeks, and sub-1% acceptance rate (`<0.4%` in recent cohorts).
+* **Y Combinator (`$500K`: `$125K` for `7%` + `$375K` uncapped MFN SAFE):** Strongest generalist brand globally, but mandatory **3-month in-person SF batch** (`W27` already closed Nov 2, 2026) and fixed `7%` equity cut.
+* **Pear VC (`PearX`: `$500K–$2M`):** Strong B2B track record (*Vanta*, *DoorDash*, *Gusto*), but `W27` closed Oct 4, 2026 and the cohort favors in-person Bay Area / US university networks.
+* **Neo Residency (`$750K` uncapped SAFE):** Great uncapped terms, but heavily concentrated around US university / early-career technical talent pipelines.
+* **Afore Capital (`$250K–$750K`):** Pre-seed generalist skewed toward Bay Area consumer/prosumer and vertical SaaS rather than enterprise SOC infrastructure.
+* **Z Fellows (`$10K`):** Micro-grant/fellowship for young solo builders—irrelevant to a 3-co-founder enterprise cybersecurity raise.
+
+Nothing new on this graphic beats your immediate **Wave-1 & Dec 27–31 queue**: **Human Capital Fellowship (`$150K` non-dilutive)**, **Asim**, **Array Ventures**, **Greylock Edge**, **Boldstart**, **Paladin**, **Cyberstarts**, **Stage 2 Capital**, **AppWorks AW#34 (`Dec 27`)**, **YZi Labs (`Dec 28/29`)**, **Dubai Create AI Agents Championship (`Dec 31`)**, and **Conviction Embed (`Jan 11`)**.
+
+---
+
+## Turn 272 (2026-12-17 03:23:40 UTC)
+
+### User
+
+Wtf yiu removed a16z afore neo and pear i thought these are our top listv
+
+### Gemini
+
+Fair call—I shouldn't have dropped those four straight into the "Exclusions / Skip" bucket without separating **program fit/terms** from **timing and relocation friction**. Looking directly at the actual 2026 terms for all four, they are very strong programs worth keeping on your radar—each just has a specific **timing, geography, or dilution catch**:
+
+| Program | Verified 2026 Terms | Why It Belongs on Your Conditional / Next-Cycle List (Not "Skip Forever") | The Exact Catch |
+| :--- | :--- | :--- | :--- |
+| **a16z Speedrun** | Up to **$1M** funding + **$10M+ credits**; targeting a 2-week close. | **SR Insiders** puts you directly in front of **Fortune 500 buyers** and a16z portfolio executives, plus a full-day **AI Faire** demo. | Heavily **North America-focused** in-person cohort with a very low acceptance rate and competitive terms. |
+| **Neo Residency** | **$750K uncapped SAFE** (up to 5% participation rights in next round) + **$450K+ Azure/AWS/OpenAI credits** + **$10K** fund profit share. | Best-in-class uncapped terms for deeply technical teams with strong shared history (like your 3-co-founder team). | **Annual cycle** (`2026` deadline closed **Apr 30, 2026**) + **3 months in-person in SF** (`North America` focus). |
+| **Afore Capital (FIR)** | **$250K–$750K** on customized terms (often **$100K+** lead pre-seed) + access to **100,000+ enterprise buyers**. | Explicitly backs technical builders with **2+ years of experience** pre-product to land their **first 5 design customers**; **Spring 2027 kicks off Feb 1** on a rolling basis. | **2 months in-person at South Park, SF**—requires relocating for the sprint. |
+| **Pear VC (PearX)** | **$500K–$2M** pre-seed/seed (typically flexible terms for B2B). | Top-tier enterprise B2B network (*Vanta*, *DoorDash*, *Gusto*). | `W27` window already closed; favors in-person Bay Area / US teams. |
+
+### Where They Actually Fit in Your Plan
+* **Keep `Neo Residency` and `Afore FIR (Spring 2027)` on Your Active Radar:**
+  * **Afore FIR** invests **on a rolling basis** with **Spring 2027 kicking off Feb 1, 2027**—if you and your co-founders are open to doing 2 months in San Francisco, you can apply right now.
+  * **Neo Residency** is worth targeting for the **2027 annual cycle** (watch for spring deadlines around April) if you're willing to spend the summer in SF, because **$750K uncapped** is among the cleanest terms in the market.
+* **Keep `a16z Speedrun` and `Pear VC` as Warm-Intro / Wave-2 Targets:** Once your **US Delaware C-Corp** is incorporated and you have your **Orange Cyberdefense** pilot traction + `arXiv:2612.22030` packaged cleanly, both are worth a shot if you are ready for an SF residency—they just shouldn't block your immediate **Dec 27–31** non-relocation deadlines (`AppWorks AW#34`, `YZi Labs`, `Dubai Create AI Agents Championship`) or your **Wave-1 pure-play cyber funds** (`Asim`, `Array Ventures`, `Boldstart`, `Paladin`, `Cyberstarts`, `Greylock Edge`, `Stage 2 Capital`).
+
+If you *are* willing to relocate to San Francisco for 2–3 months in early 2027, tell me and I'll move **Afore FIR (Feb 1)**, **a16z Speedrun**, and **Neo Residency** straight into your **Wave-1 outreach queue**.
+
+---
+
+## Turn 273 (2026-12-17 03:24:15 UTC)
+
+### User
+
+Not just these 4 but all of them
+
+### Gemini
+
+Fair point—none of these 15 should be written off permanently without weighing their actual upside against the timing, dilution, and relocation catches. Here is the full breakdown of all 15 investors from that list with current 2026–2027 terms and the exact trade-off for Interdict:
+
+| Investor | Current Terms / Check Size | Upside for Interdict | Exact Catch & Timing | Best Approach |
+| :--- | :--- | :--- | :--- | :--- |
+| **Conviction (Embed)** | `$250K` uncapped MFN SAFE + `~$1.2M` credits | Top uncapped AI infra/security signal; no valuation-cap dilution | Competitive AI-native cohort; deadline **Jan 11, 2027** | **Wave-1 (Apply Now)** |
+| **South Park Commons (SPC)** | `$1M` total (`$400K` for `7%` + `$600K` follow-on) + credits | **Bengaluru office** avoids US relocation while giving global fund access | `7%` upfront equity cut on the initial `$400K` | **Wave-1 (SPC India Track)** |
+| **Y Combinator** | `$500K` standard (`$125K` for `7%` + `$375K` uncapped MFN SAFE) + `$12M+` partner credits | Strongest global brand and alumni network; **Spring 2027 deadline is Feb 15, 2027** (Summer: Apr 26) | Mandatory 3-month in-person SF batch (Mar–Jun) + fixed `7%` dilution | **Apply for Spring 2027 if open to SF** |
+| **a16z Speedrun** | Up to `$1M` + `$10M+` credits | Direct access to Fortune 500 buyers (`SR Insiders`) and AI Faire demo | Mandatory in-person SF batch, steep dilution, sub-1% acceptance rate | **Next Cycle / Warm Intro (if SF-ready)** |
+| **Neo Residency** | `$750K` uncapped SAFE + `$450K+` Azure/AWS/OpenAI credits | Arguably the cleanest uncapped terms in the market for technical teams | Annual cycle + 3 months in-person in SF; favors US early-career networks | **Spring 2027 Cycle (watch Apr)** |
+| **Afore Capital (FIR)** | `$250K–$750K` customized terms (lead pre-seed) | Backs technical builders pre-product to land first 5 enterprise design partners; rolling **Spring 2027 kicks off Feb 1** | 2 months in-person at South Park, SF | **Apply Now if open to 2 mo in SF** |
+| **Pear VC (PearX)** | `$500K–$2M` pre-seed/seed | Strong enterprise B2B track record (*Vanta*, *DoorDash*, *Gusto*) | `W27` window closed; prefers in-person Bay Area teams | **Next Cycle / Warm Intro** |
+| **Initialized Capital** | `$1M–$5M` seed (can lead) | Operator-heavy 0→1 support (engineering, recruiting, GTM) | Seed-stage focus; requires **warm intro** | **Round-Lead / Seed Stage (Warm Intro)** |
+| **Precursor Ventures** | `$250K–$750K` pre-seed/seed (typically `$100K–$500K` recorded) | Open to cold pitches; backs founders before traction in B2B/enterprise software | Primarily North America deals; generalist rather than pure-play cyber | **Active Outreach (once C-Corp ready)** |
+| **Hustle Fund** | `~$25K–$150K` first check | Fast decisions, explicitly invests in **APAC & North America** | Small check size; generalist SaaS/commerce rather than enterprise CISO | **Fast Round-Filler** |
+| **BoxGroup** | Pre-seed/seed co-investor checks | Fast-moving, founder-friendly generalist cap-table signal | Rarely leads; prefers warm intros and US-based rounds | **Co-Investor (Warm Intro)** |
+| **SV Angel** | Pre-seed/seed co-investor checks | Tier-1 SF cap-table signal | Almost never leads; requires warm intro alongside a priced/capped lead | **Round-Filler (Warm Intro)** |
+| **Elad Gil** | Flexible solo angel checks | Top-tier enterprise/AI operator signal | Almost exclusively warm founder-to-founder referrals once a round is in motion | **Warm Intro Only (Post-Lead)** |
+| **Naval Ravikant** | Flexible solo angel checks | Iconic founder brand signal | Extremely selective; warm network access only | **Warm Intro Only (Post-Lead)** |
+| **Z Fellows** | Optional `$10K` on an uncapped SAFE | Rolling 1-week Silicon Valley sprint for young technical builders & warm investor intros | Very small check (`$10K`) and requires 1 week in Silicon Valley | **Optional Network On-Ramp Only** |
+
+### How to Sequence All 15 Without Splitting Your Focus
+* **If you are staying remote / India-based for Q1 2027:** Prioritize **Conviction Embed (`Jan 11`)**, **SPC (Bengaluru)**, **Precursor Ventures** (once your Delaware C-Corp is live), and **Hustle Fund** alongside your pure-play cyber leads (**Asim**, **Array Ventures**, **Boldstart**, **Paladin**, **Cyberstarts**, **Greylock Edge**, **Stage 2 Capital**).
+* **If you and your co-founders are open to 2–3 months in San Francisco:** Add **Y Combinator Spring 2027 (`Feb 15` deadline)**, **Afore Capital FIR (`Feb 1` kickoff)**, and **Neo Residency** (watch for spring applications) right onto your active calendar—then use any lead momentum from those to unlock warm intros into **Initialized Capital**, **SV Angel**, **BoxGroup**, **Elad Gil**, and **Naval**.
+
+---
+
+## Turn 274 (2026-12-17 08:22:11 UTC)
+
+### User
+
+_(no text)_
+
+### Gemini
+
+Your consolidated master directory (`269` deduplicated programs: **93 Wave 1**, **112 Wave 2**, **64 Vetted Exclusions**) is clean, structured, and—crucially—updates the relocation assumption to **global relocation open**, which explains why **YC**, **a16z Speedrun**, **Afore FIR**, **PearX**, **Neo**, **HF0**, and **Hub71 / Startup Qatar** are all properly promoted instead of filtered out.
+
+Here are the **immediate, time-critical actions** from **today (Dec 17, 2026)** through **Jan 31, 2027**, followed by a couple of small cross-check flags to clean up before you submit.
+
+### 1. Immediate Countdown (Next 45 Days)
+
+* **Dec 17 PT / Dec 18, 1:29 PM IST (Today/Tomorrow):** **Mozilla Foundation Fellowship (2027–2028)** — `$125K` (`$100K` stipend + `$25K` budget, 0% equity) LOI cutoff. Pitch a standalone open-source LOTL telemetry/audit utility rather than closed SaaS.
+* **Dec 27, 2026:** **AppWorks Accelerator (AW#34)** — 0% equity APAC/Taiwan/Singapore enterprise distribution.
+* **Dec 28–29, 2026:** **YZi Labs (EASY Residency Season 6)** — frontier AI systems backing.
+* **Dec 31, 2026:** **Dubai Create AI Agents Championship** — 0% equity showcase + MENA sovereign/enterprise intros.
+* **Jan 3, 2027:** **NLnet Foundation (NGI)** — €5K–€50K non-dilutive open-source security/telemetry grant.
+* **Jan 11, 2027:** **Conviction Embed (Cohort 7)** (`$150K–$250K` uncapped MFN SAFE + `~$1.2M` credits) **and** **Afore Capital FIR** (`$250K–$750K` SAFE, 8-week SF enterprise GTM bootcamp starting Jan 25). *If you only want one SF-heavy sprint in Q1, prioritize **Conviction Embed** first for terms.*
+* **Jan 15–31, 2027:** **CrowdStrike, AWS & NVIDIA Cyber Accelerator** (`$25K–$100K` non-dilutive + `$250K` credits + Falcon XDR co-sell) and **The Monastery by cyber•Fund Batch II** (`~Jan 17`).
+* **Jan 22, 2027:** **Collide Capital — Catalyst** (`$250K` standard SAFE, mostly remote + NYC close, pre-incorp friendly).
+
+### 2. Rolling Wave-1 Targets to Trigger in Parallel This Week
+Since **`arXiv:2612.22030`**, your **18K+ line BYOC engine**, and **Orange Cyberdefense** PoC scoping are already live, hit these rolling, non-deadline gates in order:
+1. **Pure GTM & Cloud Underwriting (0% Equity):** **CISO Network Design Partner Program** (`6,500+` CISOs), **Microsoft for Startups Founders Hub** (up to `$150K` Azure credits for Sentinel/Defender XDR), **NVIDIA Inception**, and **AWS Activate**.
+2. **Non-Dilutive Cash:** **Human Capital Fellowship** (`$150K` team grant), **The Basis Fellowship** (`$50K`), **OpenAI Cybersecurity Grant Program** (`$10K–$100K` API credits), and **Macrogrants** (`$500–$25K`).
+3. **Institutional Pure-Play Cyber Leads:** **Boldstart**, **Paladin Capital**, **YL Ventures**, **Rain Capital**, **Work-Bench**, **Ballistic Ventures**, **Greylock Edge**, **Heavybit**, **Nexus Venture Partners**, **Decibel Partners**, **Glasswing Ventures**, and **Amplify Partners**.
+
+### 3. Quick Directory Sanity Checks (3 Items to Double-Check)
+* **Duplicate / Split Entries to Keep Distinct:**
+  * **1517 Fund** (Main VC = Wave 1 vs. Medici micro-grant = Excluded), **16vc** (Main VC = Wave 1 vs. Founder Grants = Excluded), **CoFound Partners** (Main Team Fund = Wave 2 vs. Solo Fellowship = Excluded), and **Entrepreneur First** (Bangalore/US = Excluded vs. The Bridge = Wave 2) are cleanly separated—good.
+  * **Founders, Inc. (`f.inc`)** is listed as Wave 2 rolling (`$100K–$250K`), whereas the **Frontier I** batch specifically closes Dec 20, 2026. Keep that distinction if you ever decide to apply.
+* **Out-of-Scope Note:** **Cyberstarts** is properly moved to **Vetted Exclusions** for cold outreach due to the **Vega Security** conflict and Tel Aviv invite-only ecosystem.
+
+Would you like to **save/work from this exact file as your live tracker**, or should I draft the **Dec 18 Mozilla Fellowship LOI** + **Jan 11 Conviction Embed / Afore FIR** application copy next?
+
+---
+
+## Turn 275 (2026-12-17 10:18:59 UTC)
+
+### User
+
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7UFBjAPQ_Qmvut1bbU3ALU_h2Rh4kINhUjc2-XsNWjd0zuWeEyRBhxokWig8i8Z2mQt14Ew-iAZyvjMvHzj5mVOsx4M7o2jzw2bXv9GsXGXH-y1ai3qjCygBgmRTHGO3u-5czeq0Y76Cy4vHZ6A__CFJ7TydtIGvyS7C9wzrC8coOpncA)
+
+### Gemini
+
+**LvlUp Ventures (`@Lvlupvc`)** belongs in your **Vetted Exclusions Log (`Fit: ★★☆☆☆ (2/5) | Odds: ★★★☆☆ (3/5)`)**—its micro-check model (`$1K–$10K` across 1,000 startups in 2027) is built for idea-stage/pre-formation companies with zero traction, adding cap-table clutter and minimal signaling value relative to your **93 Wave-1 institutional, pure-play cyber, and non-dilutive targets**[cite: 15, 16]. *(The other post at the bottom of your screenshot is unrelated timeline content.)*
+
+### LvlUp Ventures (`@Lvlupvc`) — Terms & Fit Check
+
+* **Capital & Terms (`$1K–$10K` Micro-Checks on Standard SAFEs):**
+  * Targets **1,000 first checks in 2027** ranging from **$1,000 to $10,000** on standard SAFEs with no special terms.
+  * Welcomes idea-stage or pre-formation teams in any industry and any region, with no data room required[cite: 16].
+* **Why It Doesn't Fit Interdict (`2/5` Fit):**
+  * **Cap-Table Noise vs. Check Size:** A `$1K–$10K` SAFE check won't meaningfully extend runway for a 3-co-founder team, yet adds another small investor to manage on your cap table and future consent/information rights.
+  * **Too Early / Generalist vs. Your Current Traction:** Built to give a "first yes" to pre-product ideas—whereas you already have **`arXiv:2612.22030`** published, an **18,000+ line BYOC Sentinel/Defender XDR engine**, and **Orange Cyberdefense** PoC scoping[cite: 15].
+  * **Zero CISO / MSSP Distribution:** High-volume generalist micro-checks (`1,000` deals/year) cannot offer the enterprise security buyer access you get from **Wave-1** funds like **Boldstart**, **Paladin**, **YL Ventures**, **Greylock Edge**, or **CISO Network**[cite: 15].
+
+### Action for Interdict
+* **Log in Vetted Exclusions (`2★`):** Skip `@Lvlupvc`—even a fast `$1K–$10K` yes isn't worth the cap-table overhead when you have **$50K–$150K non-dilutive grants** and **$250K–$500K+ institutional/uncapped SAFE** applications open right now[cite: 15].
+* **Stay Focused on Immediate Deadlines:** Keep your bandwidth locked on **Mozilla Foundation Fellowship (`Dec 18, 1:29 PM IST`)**, **AppWorks AW#34 (`Dec 27`)**, **YZi Labs (`Dec 28–29`)**, **Dubai Create AI Agents Championship (`Dec 31`)**, **NLnet (`Jan 3`)**, and **Conviction Embed / Afore FIR (`Jan 11`)**[cite: 15].
+
+---
+
+## Turn 276 (2026-12-17 10:29:41 UTC)
+
+### User
+
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6Qaque84ejt4XqN8a5uHVGjizE4LVGkyCN_8MZ9RzhgNR8HG5MxWWvQGKqrd85nUsKOL3f5-9wLBaEEOvgF9EYMeBGIw1j7JUUN1006ge1cpN1MhWFWJc5B0D4ihWx2jll6jTGgofTyd3Gxu_6gjtETl7tL1UA6PMOFYitxeyowc0D-jvK)
+
+### Gemini
+
+**R-Squared Ventures (`r2vc.com`)** is a **Wave 2 (Secondary / Conditional) target (`Fit: ★★★☆☆ (3/5) | Odds: ★★☆☆☆ (2/5)`)** — it just closed a **$50M Fund III** (December 2026) and writes **$500K–$2M** pre-seed/seed checks with a strong operator-founder partnership, *but* its stated geographic mandate is **US and Israel**, with a heavy portfolio skew toward Israeli-founded B2B startups expanding into the US.
+
+### R-Squared Ventures (`@royerez` / `r2vc.com`) — Verified Terms & Fit Check
+
+* **Fund & Check Size:** **$50M Fund III** (launched December 2026), writing **$500K–$2M** checks at Pre-Seed and Seed, led by ex-founders **Roy Erez** (co-founder of Loop Commerce / GiftNow) and **Roy Rubin** (co-founder of Magento, acquired by eBay/Adobe) with no junior associates.
+* **Sector Focus:** B2B **vertical AI**, **regulated industries**, **data infrastructure**, **deep tech**, **physical AI**, and **defense**; lists **Cyber Security** among its portfolio tags alongside Fintech, InsurTech, LegalTech, and Digital Healthcare.
+* **Geographic Mandate (`Key Catch`):** Explicitly focuses on the **US and Israel** — specifically helping non-US (primarily Israeli-founded) companies expand into the US market with California-based operator support and an 80+ industry-leader LP network.
+* **Direct Contact:** `founders@r2vc.com` (headquartered in Los Altos / Agoura Hills, California).
+
+### Action for Interdict
+* **Log in Wave 2 (Secondary / Conditional Watchlist — `3★`):** Don't prioritize R-Squared Ventures ahead of your **Wave-1 pure-play cyber leads** (`Boldstart`, `Paladin`, `YL Ventures`, `Work-Bench`, `Rain Capital`, `Ballistic`, `Decibel`, `Glasswing`, `Amplify`) or India-to-US bridges (`Nexus`, `Accel Atoms`, `Surge`, `z21 Ventures`).
+* **Conditional Pitch Only (Post-Delaware C-Corp):** Since global relocation and US incorporation aren't blockers for you, you can send a concise cold note to `founders@r2vc.com` once your **US Delaware C-Corp** is live—leading with your **Orange Cyberdefense** pilot, `arXiv:2612.22030`, and regulated-industry BYOC architecture (zero data leaves the tenant) as your US-expansion hook.
+
+---
+
+## Turn 277 (2026-12-17 11:42:11 UTC)
+
+### User
+
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7FMxX7l8lQpyCysOfdvC0lPpg2Y2T11a1UaJRzPcZK4ha2rYC_FHKz5siilpT9YOk0bCxopXw_eigCZRJF0i3p0QFDXvhkCCAQDWlAImKN4NfcAPq9Obj7vdFSivphb3kTxeZB-oZhOaNUzZoKNWk6C9_oRSe3EksiLWS_SYFk7WzqeoI)
+
+### Gemini
+
+**Hatz AI Fellowship (`hatz.ai/fellowship`)** belongs in your **Vetted Exclusions Log (`Fit: ★☆☆☆☆ (1/5) | Odds: ★☆☆☆☆ (1/5)`)** — it is a **paid 6-week hourly internship / recruiting pipeline** (`$25–$40/hr` for potential full-time employment at Hatz AI), not startup funding or a founder grant.
+
+### Hatz AI Fellowship (`hatz.ai/fellowship`) — Terms & Fit Check
+
+* **Structure & Compensation (`Hourly Employment`, Not Startup Capital):** Pays **$25–$40/hr (overtime eligible)** plus daily lunch for a **6-week full-time on-site stint in New York City (Jan 11 – Feb 19, 2027)** with tracks in Software Engineering, Forward Deployed Engineering, and Product Marketing, ending in a showcase and possible full-time job consideration.
+* **Immediate Cutoff:** Applications close **tomorrow, December 18, 2026**.
+* **Why It Doesn't Fit Interdict (`1/5` Fit):**
+  * **Wrong Vehicle:** Like the Palantir Neurodivergent Fellowship and OpenAI Foundation Fellowship already in your Vetted Exclusions, this is salaried/hourly work inside someone else's company—it provides **$0 startup equity capital**, zero IP ownership over Interdict, and pulls you full-time out of building your own company during a critical Q1 window.
+  * **On-Site NYC / Work-Auth Friction:** Requires full-time in-person attendance in NYC starting in ~3.5 weeks (Jan 11, 2027), which typically requires US work authorization rather than a visitor visa[cite: 17].
+
+### Action for Interdict
+* **Log in Vetted Exclusions (`1★`):** Skip the December 18 Hatz AI deadline immediately.
+* **Keep Your Bandwidth on Real Dec 18 – Jan 11 Catalysts:** Focus your Dec 18 deadline energy on the **Mozilla Foundation Fellowship (`$125K` non-dilutive)** instead, followed by **AppWorks AW#34 (`Dec 27`)**, **YZi Labs (`Dec 28–29`)**, **Dubai Create AI Agents Championship (`Dec 31`)**, **NLnet (`Jan 3`)**, and **Conviction Embed / Afore FIR (`Jan 11`)**[cite: 14].
+
+---
+
+## Turn 278 (2026-12-17 18:00:33 UTC)
+
+### User
+
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5s-Fj0yAKgsQpuhVBkjTvM4lVxO4SQ5D4rFr4eFitKSuWw3DnkOW0ln1APjVnL6EAS8d0AaW7aIE4wjws5uwqa3U7DOa9uJidJr21ox510tNjhRnmJZLoKNE5R4trr7FClNCgpBh_auJBj5SyJMCqln4Zk4TBf25pi30WSXZcWEBRk-O0s)
+
+### Gemini
+
+Out of the 10 grants in Ivan Maltsev’s graphic, **8 are Web3/blockchain-locked** (already excluded in principle from your directory), and the remaining **2 are AI safety grants** (`BlueDot` and `Manifund Sunlight`) that only fit if you carve out a **standalone open-source / AI-safety research proposal** rather than pitching Interdict's closed commercial SaaS.
+
+### 1. The 2 Non-Web3 Grants (Optional Research Side-Bets — Wave 2)
+
+| Program | Verified Terms & Scope | Deadline | Interdict Fit (`Wave 2 / Conditional`) |
+| :--- | :--- | :--- | :--- |
+| **BlueDot Impact — Short Timelines Orientation Fund (STOF)** | **$20K–$50K** (covers up to 3 months of expenses for individuals executing short-timelines AI safety work) | **Dec 31, 2026** | **Conditional (`2.5/5`):** Built for individuals stepping back into full-time AI safety rather than funding a commercial B2B SOC startup. Skip unless one co-founder applies independently on an AI-safety/security eval track. |
+| **Manifund — Sunlight Fund** | **$1K–$50K** for early-stage AI safety projects (decisions typically within a week); **all applications, grants, and reasoning are public in real time** | **Rolling** | **Conditional (`2.5/5`):** Because proposals are **100% public**, never post proprietary Interdict architecture there. Only usable for a standalone public AI-security/LOTL benchmark alongside `arXiv:2612.22030`. |
+
+*(Both Circle Developer Grants and Nosana Grant Program are already in your **Vetted Exclusions** log in the master directory.)*
+
+### 2. The 8 Web3 / Blockchain-Locked Grants (Vetted Exclusions — Skip)
+Every remaining item on the graphic requires building on a specific crypto network, token economy, or decentralized GPU layer, which conflicts with enterprise BYOC Microsoft Sentinel/Defender XDR data-residency requirements:
+* **Circle (`$10K–$100K`)** — Agentic and stablecoin payments (already excluded).
+* **Nosana (`$5K–$50K`)** — AI projects on a decentralized consumer GPU network (already excluded).
+* **Prezenti (`Up to $50K`)** — Celo blockchain apps and agent infra.
+* **Starknet (`Up to $25K`)** — Seed grants paid in STRK for Starknet ecosystem apps.
+* **ChainGPT (`Up to $30K`)** — Web3 AI API credits + cash tied to ChainGPT's ecosystem.
+* **Team1 (`Up to $10K`)** — Avalanche blockchain mini-grants.
+* **GOAT Network (`$2K base`)** — On-chain agent apps with live GOAT Network usage.
+* **Zcash Grants (`100K ZEC pool`)** — Zcash privacy-coin ecosystem builders.
+
+### Action for Interdict
+* **Add 8 to Vetted Exclusions** (`Prezenti`, `Starknet`, `ChainGPT`, `Team1`, `GOAT Network`, `Zcash Grants`, plus keep `Circle` and `Nosana` excluded) — zero overlap with enterprise SOC/MSSP distribution.
+* **Skip STOF & Keep Sunlight Only as a Public Benchmark Note:** Don't dilute your **Dec 18 – Jan 11** focus (`Mozilla Fellowship`, `AppWorks AW#34`, `YZi Labs`, `Dubai Create AI Agents Championship`, `NLnet`, `Conviction Embed`, `Afore FIR`) on Web3 or AI-safety orientation stipends.
+
+---
+
+## Turn 279 (2026-12-17 19:05:52 UTC)
+
+### User
+
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7i2Zluscd2HHv2tk2rr-5bYShEXQST6xRazO8tI9fuF30U6Qy3alHcXufGy4t3HVO1LE8EUpMfA3lt3YFgHyaFdIlzueknvyCEvewzUAxeriKaMlXuOFni_W-HHNcnjTzO-7OzrGV3ykTBdBfIa_q0Iw5D07glgomq4j9EUm_-ek103auf)
+
+### Gemini
+
+**Right Side Capital Management (`@RightSideCapVC` / `rightsidecapital.com`)** belongs in your **Vetted Exclusions Log (`Fit: ★☆☆☆☆ (1/5) | Odds: ★☆☆☆☆ (1/5)`)** — it enforces **three hard automatic disqualifiers** directly against Interdict's current profile: a **strict India/Asia geographic ban** (even with a US Delaware C-Corp), a **hard pre-revenue ban** (`$5K–$30K+` MRR required), and a **hard valuation cap limit (`$1.5M–$4M` typical, `$6M` max)**. *(The Red Chillies Entertainment `KING` banner at the bottom of your screenshot is an unrelated ad.)*
+
+### Right Side Capital Management (`RSCM`) — Verified Terms & Disqualifiers
+
+* **Check Size, Valuation & Round Caps:** Writes **$150K–$300K** checks into **$150K–$500K** rounds (hard max **$1M** round size) at **$1.5M–$4M** valuations (soft limit **$3M**, hard max **$6M**).
+* **Hard Revenue Requirement (`No Pre-Revenue`):** Explicitly triggers an automatic "No" if the primary offering is at the **idea, mockup, prototype, or pre-revenue MVP stage** — generally requiring **$5K–$30K+ in MRR** from paying customers.
+* **Hard Geographic Disqualifier (`Automatic No` for India):** RSCM's official submission rules explicitly reject any company *"based in ... India, South Asia, China, Southeast Asia ... — Even if the corporate entity is domiciled in the US. Even if the company intends to move its operations to a jurisdiction where we do invest."*
+* **Other Hard Rules:** Requires **at least one full-time founder** already working on the business, and rejects rounds with more than **$500K** in prior outside investment or a **$500K+** minimum check size.
+
+### Action for Interdict
+* **Log in Vetted Exclusions (`1★`):** Skip `[rightsidecapital.com/submit](https://rightsidecapital.com/submit)` — even after you form your **US Delaware C-Corp**, RSCM's explicit India-based founder exclusion, pre-revenue ban, and low `$1.5M–$4M` valuation ceiling make it an automatic rejection.
+* **Keep Your Bandwidth on Active Wave-1 Deadlines:** Since it is already **Dec 18, 2026**, stay locked on the **Mozilla Foundation Fellowship (`Dec 18, 1:29 PM IST`)**, followed by **AppWorks AW#34 (`Dec 27`)**, **YZi Labs (`Dec 28–29`)**, **Dubai Create AI Agents Championship (`Dec 31`)**, **NLnet (`Jan 3`)**, and **Conviction Embed / Afore FIR (`Jan 11`)**.
+
+---
+
+## Turn 280 (2026-12-17 19:33:30 UTC)
+
+### User
+
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6jbv51AhmN3LwFeLgpf2kmhtGpUkWfNgcxWvLAWI92KOoOQdI7bL0W_wRXvWEdw1d4joaTwyCzXMVNtoxvno8cSNYz9rF3jU0fniOZMZx8RZ0-nQSfXr4IP0j2k2qMJejXcbiSabG-negZ99lc4soJLSm0WRXdtgtDtaa4d6wfE_JsdQ9C)
+
+### Gemini
+
+This is the same **Founders, Inc. — Frontier I (`@fdotinc`)** program from your earlier screenshot, reposted by `@tarasss13` *(the Google Cloud India post at the bottom is an unrelated ad)*.
+
+### Quick Confirmation & Update (as of Dec 18, 2026)
+* **Priority Cutoff:** **December 20, 2026** (2 days left); priority decisions go out **January 15, 2027**, late decisions **January 21, 2027**, and the **9-week cohort runs January 21 – April 2, 2027** for 25 teams.
+* **Funding & Perks:** Up to **$200K upfront** and **$2M+ in perks** (equity terms are not published on their homepage, so confirm before signing—prior cohorts typically used fixed mid-single-digit SAFEs).
+* **Program Reality:** **Mandatory in-person** at their Fort Mason, San Francisco campus, heavily skewed toward **physical frontier tech** (atomic force microscopes, self-sensing actuators, underwater robot arms, flying vehicles) rather than enterprise SOC/CISO distribution.
+
+### Status in Your Directory
+* **Frontier I Cohort (`Dec 20`):** Keep in **Vetted Exclusions / Skip**—tight 2-day turnaround, heavy hardware/robotics skew, and no dedicated Fortune 500 CISO/MSSP pipeline.
+* **Rolling Studio Check (`f.inc/apply`):** Remains in **Wave 2** (`$100K–$250K` rolling) if you ever relocate to San Francisco later.
+
+Your immediate bandwidth is much better spent on the **Mozilla Foundation Fellowship** (closing today, **Dec 18, 1:29 PM IST**), **AppWorks AW#34 (`Dec 27`)**, **YZi Labs (`Dec 28–29`)**, **Dubai Create AI Agents Championship (`Dec 31`)**, and **Conviction Embed / Afore FIR (`Jan 11`)**.
+
+---
+
+## Turn 281 (2026-12-18 02:42:40 UTC)
+
+### User
+
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7WIFlN8Za5BM3kWUO6XIn6qRXj5ypq5S7EuUrlwlIV9x1A3bsa62lUjjlGniK77L2rJ697hp64iM0bbHE1N9DHwaZ4BPd6LfHx7L7cgGqqlwI824Tsu667ALB97lFX1OBXnXRWVBamxDPPtA_AAhl3ZJEIuMaehM_zAMDA6NiomtbaVLHD)
+
+### Gemini
+
+This is the same **Collide Catalyst — Winter 2027** program by **Collide Capital** that is already logged in your **Wave-1 / January Cohort Queue** (reposted by `@ivan_nomadz`; the Kotak Neo banner at the bottom is an unrelated ad).
+
+### Quick Confirmation (as of Dec 18, 2026)
+* **Terms:** **$250,000** upfront via a **standard SAFE** (valuation cap and dilution are not publicly disclosed) plus compute/cloud credits and warm design-partner intros across Collide's portfolio and LP network.
+* **Cohort Size & Format:** **5 teams** selected on a **rolling review basis**; runs **February 16 – April 20, 2027** (mostly remote with a kickoff, four working sessions, and an in-person closing gathering in **New York City**).
+* **Deadline:** **January 22, 2027** (`~30–60` minute application).
+* **Eligibility:** Welcomes solo founders and teams, **pre-incorporation or recently incorporated**, pre-seed or earlier (though US incorporation, travel, and visa details should be confirmed directly with the organizers).
+
+### Status in Your Directory
+* **Keep Locked in Wave 1 (`Jan 22, 2027` Cutoff):** No change needed—since applications are reviewed on a rolling basis for just **5 spots**, submit in early January right after your **Dec 18–31** deadlines (**Mozilla Foundation Fellowship**, **AppWorks AW#34**, **YZi Labs**, **Dubai Create AI Agents Championship**) and **Conviction Embed / Afore FIR (`Jan 11`)**.
+
+---
+
+## Turn 282 (2026-12-18 08:09:25 UTC)
+
+### User
+
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7QbXVD_tGxWxFsoL2nKllZH5hU29C4dUsCGmtUK99xPJm9DQfsaKGfJM94bPbr1BgwPdI7SIITbpO3a6asHTCdAst0bW_mZl9HmFB9KQeQbz9bQLde1LVePCavAHKvj6tQN8xlnbQLqsbonL6o_2L0Vxr4un1IjVTr1rIhMITjdkWKDWsC)
+
+### Gemini
+
+**Forum Ventures — Pre-Seed Fund (`[forumvc.com/pre-seed-fund](https://forumvc.com/pre-seed-fund)`)** is already in your **Wave 2 (Secondary / Conditional Watchlist)**, though it is worth separating from their **Accelerator** (`$100K` for `7.5%` equity) and **Foundry** (`25–40%` studio dilution) tracks—the **Pre-Seed Fund** specifically writes **$250K–$1M** checks on negotiated terms and offers direct intros to **300+ Fortune 500/1000 companies**. *(The job posts below it from `@ishita_here_` and the YouTube India banner are unrelated.)*
+
+### Forum Ventures (`Pre-Seed Fund` vs. `Accelerator`) — Verified 2026 Terms
+
+* **Pre-Seed Fund (`[forumvc.com/pre-seed-fund](https://forumvc.com/pre-seed-fund)`):**
+  * Invests **$250K–$1M USD** in early-stage B2B SaaS and AI companies on **terms negotiated by stage and traction** (unlike the fixed 7.5% accelerator SAFE).
+  * Rolling deadline via their site; includes in-house consulting across sales, marketing, engineering, and finance, plus customer introductions to **300+ Fortune 500/1000 companies**.
+  * Portfolio skews heavily toward **North America** (US/Canada), though they also selectively back UK/global B2B AI and security startups (e.g., *Herd Security*, Seed, May 2026).
+* **Accelerator Track (`[forumvc.com/accelerator](https://forumvc.com/accelerator)`):**
+  * **$100K USD for 7.5% equity** on a standard post-money SAFE (~$1.33M implied cap), plus $700K+ in partner perks.
+  * Remote-friendly across North America with optional hubs in **NYC, SF, and Toronto**; pairs each team with a dedicated Managing Director for GTM execution.
+
+### Status & Action for Interdict
+* **Keep in Wave 2 (`3.5★` — Pitch the Pre-Seed Fund Track Only):** Skip the **Accelerator (`$100K` for `7.5%`)** and **Foundry (`25–40%`)** dilution tracks completely—you already have `arXiv:2612.22030`, an 18K+ line BYOC Sentinel/Defender XDR engine, and **Orange Cyberdefense** PoC scoping.
+* **Use as a US Enterprise GTM Co-Investor (Post-Delaware C-Corp):** Once your **US Delaware C-Corp** is incorporated, submit specifically to the **Pre-Seed Fund** (`$250K–$1M`) for their **300+ F500/F1000 buyer intros**—keep it queued behind your **Wave-1 pure-play cyber leads** (`Boldstart`, `Paladin`, `YL Ventures`, `Work-Bench`, `Rain Capital`, `Decibel`, `Glasswing`, `Amplify`) and immediate **Dec 18–Jan 11** deadlines (**Mozilla Fellowship** today at `1:29 PM IST`, **AppWorks AW#34 `Dec 27`**, **YZi Labs `Dec 28–29`**, **Dubai Create AI Agents Championship `Dec 31`**, **NLnet `Jan 3`**, and **Conviction Embed / Afore FIR `Jan 11`**).
+
+---
+
+## Turn 283 (2026-12-18 09:55:53 UTC)
+
+### User
+
+Foundry (25–40% studio dilution) do they dilute this much?
+
+### Gemini
+
+Yes—that **25–40% range is typical for AI venture studios**, though Forum Ventures does not publicly publish the exact equity percentage for **The Foundry / AI Venture Studio** (`$250K` investment at formation). Their public page only specifies that if they invest, *"you keep majority equity and board"*—which by definition allows a studio stake of anywhere up to ~49%.
+
+Across venture studios in 2026, here is how the equity breakdown typically maps to what you bring to the table:
+
+* **20–25% equity:** Startup already has a validated market and some technical team, mainly using the studio for execution speed.
+* **25–35% equity:** The typical sweet spot for most AI ventures, where the studio contributes product architecture and MVP buildout.
+* **35–40% equity:** Earlier-stage AI ideas where the studio does the heavy lifting on ideation, engineering, data/ML infrastructure, and go-to-market.
+
+### Why That Math Doesn't Work for Interdict
+Venture studios like **The Foundry (`$250K` + dedicated build team)** are priced for pre-idea founders who need a co-building team from day zero. Because you already have three technical co-founders, a working 18,000+ line codebase, `arXiv:2612.22030`, and **Orange Cyberdefense** PoC scoping, giving up 25–40% for `$250K` would mean paying co-founder-level dilution for a pre-seed check you can raise elsewhere at a fraction of that cost.
+
+If you ever engage **Forum Ventures**, stick strictly to their **Pre-Seed Fund (`$250K–$1M`)** on negotiated terms—not **The Foundry** studio track and not the fixed **7.5% for `$100K` Accelerator**.
+
+---
+
+## Turn 284 (2026-12-18 09:57:02 UTC)
+
+### User
+
+I am tech product and what aould be valuation I just need gtm support nothing more from them
+
+### Gemini
+
+Because you already have a working product (an 18,000+ line BYOC engine, `arXiv:2612.22030`, and **Orange Cyberdefense** PoC scoping) and only need **enterprise GTM / buyer introductions**, you should **never take a studio or fixed-cap accelerator deal**.
+
+Here is what your realistic **2026 pre-seed valuation range** looks like right now, and how **Forum Ventures' Pre-Seed Fund** specifically fits:
+
+### 1. Realistic Valuation / SAFE Cap for Interdict Right Now
+* **Standard Pre-Seed AI/Cyber Range (Pre-Revenue, Working Product + Research + Design-Partner Scoping):** Typically **$6M–$12M post-money SAFE cap** (roughly **7%–15% total round dilution** if raising $750K–$1.5M), depending on whether a US lead investor prices it or you use an uncapped MFN SAFE.
+* **With a Signed Paid Pilot / Early ARR:** Typically pushes toward **$10M–$18M+ post-money cap** once you convert **Orange Cyberdefense** or 1–2 Fortune 1000 design partners into paying contracts.
+* **What to Reject:** Anything below **$5M** (like fixed `$1.3M–$1.8M` accelerator caps or `25–40%` studio takes) is severely underpricing what you have already built.
+
+### 2. Why Forum Ventures Doesn't Need to Be Your First Call for GTM-Only
+* **Forum Ventures (`Pre-Seed Fund`)** writes up to **$1M** in negotiated pre-seed equity checks and gives access to **300+ F500/F1000 company intros**, in-house sales/marketing consulting, and follow-on VC intros. Exact valuation/equity terms are **negotiated case-by-case**.
+* **If all you want is GTM / CISO access without giving up equity**, use your **0% equity GTM channels first**:
+  * **CISO Network — Design Partner Program:** `0%` equity, direct listing in front of **6,500+ sitting CISOs**.
+  * **Microsoft for Startups Founders Hub / CrowdStrike-AWS-NVIDIA Cyber Accelerator:** `0%` equity cloud credits and direct enterprise co-sell routes.
+  * **Pure-Play Cyber Leads (if raising capital for GTM):** **Boldstart**, **Paladin**, **YL Ventures**, **Rain Capital**, **Work-Bench**, **Ballistic**, **Decibel**, **Glasswing**, and **Amplify** will typically price you higher *and* give you far denser CISO/MSSP distribution than a generalist B2B SaaS fund.
+
+### How to Anchor Valuation If You Pitch Forum's Pre-Seed Fund
+If you still want Forum Ventures on the cap table strictly for their **300+ F500/F1000 intros**, tell them up front:
+* You are **not** applying to The Foundry studio or the `$100K` / `7.5%` accelerator.
+* You are raising a **Pre-Seed round on a standard post-money SAFE (targeting an uncapped MFN or ~$8M–$12M cap)** and only taking checks from funds that can deliver **2–3 warm Fortune 1000 CISO / MSSP design-partner intros within 60 days**.
+
+---
+
+## Turn 285 (2026-12-18 09:59:20 UTC)
+
+### User
+
+do you think really 8M worth I guess 5M-10M
+
+### Gemini
+
+Yes—**$5M–$10M** is actually the exact realistic band, and **$8M** sits right in the middle of it. It's not an inflated number at all given current 2026 market data:
+
+* **Carta's 2026 Pre-Seed Benchmarks:** The median post-money SAFE cap for rounds between **$250K and $1M** is roughly **$10M** (and **$7.5M** even for rounds under $250K), while typical overall pre-seed post-money caps cluster in the **$6M–$10M** range.
+* **Dilution Math:** If you raise **$500K at a $10M cap**, that's **5% dilution**; raising **$500K at an $8M cap** is **6.25% dilution**. At a **$5M cap**, a $500K check costs you **10%**—which is high when you already have a working 18K+ line engine, `arXiv:2612.22030`, and Orange Cyberdefense scoping.
+
+So your gut check of **$5M–$10M** is spot on as the market floor-to-ceiling:
+* **Take $5M–$7M** only if it's a fast, low-friction check that unlocks **real paying design partners** immediately (and you're staying under your **10–12%** round dilution cap).
+* **Anchor at $8M–$10M** (or **uncapped MFN**) with US institutional leads and AI/cyber specialists—because you're selling a working BYOC security engine plus published research, not an idea on a slide deck.
+
+---
+
+## Turn 286 (2026-12-18 11:02:50 UTC)
+
+### User
+
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5T0tv8_eD303Vx8D4fOlhkG_nSzfbF7HyjZ5Cy2NV4jkZn1ZbO1NW6wF8SmYz9r6JK5ylQBsTYi0hlzZcHQdIr3QAPWE4Pjiq4gPrfLIJ7IlwSQPrfkeLPasWc60_a_XQlHA_gVYaL0Tf-2ioU_ER_xVJlmDqRv2uL9Bvvvpv1uPB5ibPv)
+
+### Gemini
+
+**Galileo Ventures (`@galileovc` / `galileo.ventures`)** is a **Wave 2 (Secondary / Conditional Watchlist) target (`Fit: ★★★☆☆ (3/5) | Odds: ★★☆☆☆ (2/5)`)** — it is a credible Fund II pre-seed investor with strong follow-on pull (backed *Relevance AI* and *Andromeda Robotics*), *but* its **Australia-first mandate** (with **~40% of Fund II earmarked for Victoria-based founders**) and lack of specialized cybersecurity/CISO portfolio focus keep it well behind your Wave-1 cyber leads. *(Note: the **MongoDB for Startups** ad at the bottom of your screenshot is already in your **Wave-1** Strategic Enterprise & Cloud GTM list.)*
+
+### Galileo Ventures (`Fund II`) — Verified Terms & Fit Check
+
+* **Fund & Check Size:** Targeting a $30M Fund II (announced a $15M first close in August 2026), writing **A$200K–A$500K** (~$135K–$335K USD) first checks at pre-seed and scaling up to **A$1M** at seed.
+* **Sectors & Traction Signal:** Backs AI-native teams, enterprise software, robotics, and deep tech. Fund I backed 25+ companies and pulled in $200M+ in co-investment from investors including a16z, Bessemer Venture Partners, and Insight Partners.
+* **Geographic Mandate (`Key Catch`):** Headquartered in **Sydney and Melbourne** with an active **San Francisco** arm for US expansion. Its cornerstone LP is **Innovation Victoria**, which earmarks roughly **40% of Fund II** for Victorian-based founders—so the fund primarily targets **Australia-first and US-expanding** teams rather than India-based startups without an Australian or SF presence.
+* **Application Process:** Open rolling applications with no warm intro required; promises partner review and direct feedback within **7 days**.
+
+### Action for Interdict
+* **Log in Wave 2 (Secondary / Conditional Watchlist — `3★`):** Don't prioritize Galileo ahead of your **Wave-1 pure-play cyber leads** (`Boldstart`, `Paladin`, `YL Ventures`, `Work-Bench`, `Rain Capital`, `Ballistic`, `Decibel`, `Glasswing`, `Amplify`) or India-to-US/global bridges (`Nexus`, `Accel Atoms`, `Surge`, `z21 Ventures`).
+* **Conditional Pitch Only (Once US Entity Is Live):** Because it requires no warm intro and responds within 7 days, it is an easy low-friction submission later if you establish a **US San Francisco / Delaware C-Corp** presence and want a smaller ~$135K–$335K USD co-investor alongside a lead—just keep your focus on your immediate **Dec 18–Jan 11** deadlines (**Mozilla Fellowship**, **AppWorks AW#34**, **YZi Labs**, **Dubai Create AI Agents Championship**, **NLnet**, and **Conviction Embed / Afore FIR**).
+
+---
+
+## Turn 287 (2026-12-18 15:08:20 UTC)
+
+### User
+
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5zw1BU8wOudlWqtZETrrS5wfMZJg8zkGQrIgzvIQFCgpdNSzqO3lwnqOMS4yse5QylfNrw5OazaVx2wPTCKVh5ohbY4jx2QyFA3MGg6byns5lhvHtUyqLY6R-tDJIc1d40mj5kLCsNDi-U0cN1usWMaP4qJmvq8WBt0q9k5PxzUwrzBHQ)
+
+### Gemini
+
+This is the same **Right Side Capital Management (`@RightSideCapVC` / `rightsidecapital.com`)** post from earlier—it stays locked in your **Vetted Exclusions Log (`Fit: ★☆☆☆☆ (1/5) | Odds: ★☆☆☆☆ (1/5)`)**.
+
+As verified on RSCM's official submission rules, applying triggers **three automatic disqualifiers** against Interdict right now:
+* **Hard India / South Asia Ban:** Explicitly rejects companies based in India, South Asia, or Southeast Asia *"even if the corporate entity is domiciled in the US"* and *"even if the company intends to move its operations"* to an eligible jurisdiction.
+* **No Pre-Revenue:** Automatically declines idea, prototype, or pre-revenue MVP companies—typically requiring **$5K–$30K+ MRR** from paying customers.
+* **Low Valuation Ceiling & Full-Time Rule:** Soft cap of **$3M** (hard max **$6M**), round size capped at **$1M** (soft limit **$500K**), and requires **at least one full-time founder** already working on the business.
+
+Keep skipping `[rightsidecapital.com/submit](https://rightsidecapital.com/submit)`—even with a **US Delaware C-Corp**, it won't clear their geographic or revenue screens.
+
+---
+
+## Turn 288 (2026-12-18 17:14:41 UTC)
+
+### User
+
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6R6xWL1_a78i2HKbXg4xBg0lRD5UG0wzpaOb7t-KqI80pwGRmeIDSNboEdLpM1SxwmZcC_vsHPhk99F1UhPvs_IWyetjCX6hRnR4axmduKLkXxkr8uQ4m6gjf0-fN2FRoFjSFSXhZZ5mcEcfdluUQkZ9voewo1IE-RP4QkGCkB59CRQukt)
+
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T75cAmBMCvfwlfMq9yz_7ttMi2JrKO-RHe8wyj2jJVfP_ZXgguF2b7pVQrPouXmShOP4TpXkx_Oo0IaOMghcfq73DCCtlUUOeAwcqdr_X2Rc_d8axsRNwJr66iwaLBPa6MBUAvwRvxs8i_bXjjv0w8Q0i6iQCwHjkowEbUTuRmdiAYD4hk)
+
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6aThkQw341naWITNv0qYfB1wRGqzyXPKJKKERR_-SzxlFO68NvFaae16M445fTpQHuBm7HJLJZ1FurA0JEPYLQipSG7qTptePKByc4ED26BPxi0drXt7l4vMRynq1MpX9fkB3AaqgDAKN2ePeqQsDSYg4qGqlBaEzx7Uciwc7V7nWTfCJ2)
+
+### Gemini
+
+Out of these three screenshots, **Neo Residency (Winter 2027)** is the only one that moves the needle on capital—and it’s **already in your Wave-1 queue** (just with a live Winter 2027 update). **Future AGI** is a small **Wave-1/2 non-dilutive credits perk** for agent evaluation, and **Galileo Ventures** is the same post we already logged in **Wave 2**.
+
+Here is the clean breakdown for Interdict:
+
+| Program | Category & Wave | Verified Terms (Dec 2026) | Fit / Odds (★/5) | Action |
+| :--- | :--- | :--- | :--- | :--- |
+| **Neo Residency (`Winter 2027`)** | **1. Fellowships / 3. VC — Wave 1** *(Update)* | **$750K uncapped** (up to 5% participation rights in next equity round) + fund profit share + **$450K+ Azure/AWS/OpenAI credits** + 3 mo SF workspace & 2-wk Texas bootcamp | Fit: ★★★★★ (5/5) / Odds: ★★☆☆☆ (2.5/5) | **Apply now if open to SF for 3 months** — these are among the cleanest uncapped terms in the market for a 3-co-founder technical team with `arXiv:2612.22030`. |
+| **Future AGI Startup Program (`@FutureAGI_`)** | **5. Strategic Cloud & GTM Channels — Wave 2** *(New)* | **$6,000** in platform credits + **6 months** of Business/Pro access (`$0/seat`) + private engineering Slack & weekly founder office hours; **0% equity** | Fit: ★★★☆☆ (3/5) / Odds: ★★★★☆ (4/5) | **Optional Dev/Eval Perk:** Useful only if you want free agent observability, tracing, and eval infrastructure alongside your **1,400+ tests**—apply at `[futureagi.com/startups](https://futureagi.com/startups)` once convenient. |
+| **Galileo Ventures (`@galileovc`)** | **3. VC Funds — Wave 2** *(Duplicate)* | **A$200K–A$500K** first checks (up to A$1M seed), **7-day partner review**, no warm intro needed | Fit: ★★★☆☆ (3/5) / Odds: ★★☆☆☆ (2/5) | **No change — keep in Wave 2:** Australia-first Fund II mandate with Sydney/Melbourne/SF presence rather than enterprise CISO/MSSP distribution. |
+
+### Quick Notes on What to Do Next
+* **Neo Residency (`Winter 2027`) is the real update here:** Previously, your master directory listed Neo as opening in Spring 2027 (~May cutoff), so **Winter 2027 being open right now** for up to **20 teams** is worth acting on immediately if you and your co-founders are ready for a 3-month SF residency + 2-week Texas bootcamp.
+* **Future AGI (`@FutureAGI_`)** is worth 5 minutes only as a **0%-equity engineering tool perk**—eligibility requires being pre-Series A, under 25 employees, and launching to customers within 3 months. It does not provide cash or CISO/MSSP buyers.
+* *(The Scapia credit card post and Telugu parents post at the bottom of the screenshots are unrelated.)*
 
 ---
