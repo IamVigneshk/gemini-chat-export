@@ -1,6 +1,6 @@
 # Cognitive SOC (Interdict) — Master Global Funding, Fellowships, Grants & GTM Directory
 
-> **Total Deduplicated Programs:** **236** (`Wave 1`: **70** · `Wave 2`: **110** · `Vetted Exclusions`: **56**)
+> **Total Deduplicated Programs:** **254** (`Wave 1`: **79** · `Wave 2`: **115** · `Vetted Exclusions`: **60**)
 > **Structure:** Category (`Fellowships` · `Grants` · `VCs & Accelerators` · `Personal Ventures & Studios` · `Strategic GTM`) → **GTM Tier** (`Heavy GTM` vs. `Good GTM / Capital`) → **Wave** (`Wave 1` · `Wave 2` · `Vetted Exclusions`).
 
 ---
@@ -34,10 +34,11 @@
 
 ### Good GTM / Capital
 
-#### Wave 1 (Active / Priority Now) (7)
+#### Wave 1 (Active / Priority Now) (8)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **FOUNDER.org Fellowship 2027 (`founder.org/apply`)** | Global / Hybrid | Fellowship / Pre-Seed | 2027 Cohort | **Wave 1 (`4★`).** Built for young technical founders / recent grads in AI & Software. |
 | **@spc (South Park Commons)** | — | Up to `$1M` (`$400K` for `7%` + `$600K` follow-on) | — | — |
 | **Human Capital Fellowship** | Global / Remote | **$150,000** Non-Dilutive (3-co-founder team) | **Rolling / Active** | Pure non-dilutive runway for technical founding teams globally. |
 | **O’Shaughnessy Fellowship** | — | **$100,000 cash** direct to you / **0% (Equity-Free)** | Rolling review (Annual deadline mid-April) | **100% unrestricted $100K.** Great fit for independent R&D (like your custom embedding model and append-only StreamLog-RAG), though global acceptance rates are tight (~10–20 fellows/year). |
@@ -59,10 +60,11 @@
 | **Research Grants (Emergent Ventures, OSV, Basis)** | — | — | — | **0. Ideation / Research** · Whitepaper, algorithms, lab tests · $10K – $100K · **0% (Equity-Free)** |
 | **Soma Fellowship** | US (SF) / Global | $100K uncapped SAFE | — | 3–4 batches/year · Fast-moving Silicon Valley angel/seed syndicate · Rapid capital injection before institutional seed |
 
-#### Vetted Exclusions (Skip) (7)
+#### Vetted Exclusions (Skip) (8)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Center for Financial Inclusion (CFI) — AI Research Fellowship** | Global / Remote | Policy/Academic Consultancy | 2027–2028 Open Call | **Skip (`1★`)** — Policy/academic financial inclusion research, not commercial cyber. |
 | **Harvard Berkman Klein Center Fellowship (2027–2028)** | Academic / Hybrid | Academic / Policy Fellowship | 2027–2028 Open Call (`brk.mn/2728apply`) | **Skip** — Academic/policy research track, not commercial B2B cybersecurity. |
 | **Hatz AI Fellowship (`hatz.ai/fellowship`)** | — | — | — | **Skip (`1★`)** — Does not fit Interdict's enterprise Cognitive SOC / CISO GTM profile. |
 | **Citadel EQR PhD Fellowship (`@Citadel`)** | — | — | Up to **$150K**; closes **Dec 31, 2026** | **Skip (Ineligible)** — US PhD students only |
@@ -111,10 +113,11 @@
 
 ### Good GTM / Capital
 
-#### Wave 1 (Active / Priority Now) (5)
+#### Wave 1 (Active / Priority Now) (6)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **16VC Founder Grants 2027** | Global | Non-dilutive Founder Grant | 2027 Cycle | **Wave 1** — Clean founder grant track for early AI/technical builders. |
 | **Nebius AI** | Global / Cloud | GPU Compute Credits (0% Equity) | Rolling | High-throughput GPU cluster credits for custom security embedding model training. |
 | **AI Grant (Nat Friedman & Daniel Gross)** | 100% Online / Remote (+ SF Summit) | **$250,000** Direct Cash (Uncapped MFN SAFE) + **$600K+** GPU/API perks | **2–3 Batches / Year**<br>Main reviews: Nov, **Mar**, Jul | Frontier AI builder backing + elite GPU compute for custom embedding training. |
 | **Emergent Ventures** | — | **$10,000 – $100,000** / **0% (Equity-Free)** | **Continuous Rolling** (Fast 1–2 page application) | **Fastest non-dilutive cash.** Tyler Cowen has a strong track record of backing ambitious Indian builders and novel technical architectures quickly via a 1–2 page application. |
@@ -135,12 +138,11 @@
 | **Venture Launch (Realist Lab / Tech)** | Hybrid / 100% Virtual | **0% Equity** | **Rolling** | $0 – $10k grants / network · **No** (Must self-fund living) |
 | **WTFund (Nikhil Kamath)** | — | **Up to ₹20 Lakh (~$24K)** non-dilutive grant (`0%` equity) | — | **Conditional:** Requires an **Indian Pvt Ltd / LLP** with DPIIT Startup India registration—do **not** incorporate in India if you want a clean Delaware C-Corp without a flip. |
 
-#### Vetted Exclusions (Skip) (7)
+#### Vetted Exclusions (Skip) (6)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
-| **Harvard Berkman Klein Center Fellowship (2027–2028)** | Academic / Hybrid | Academic / Policy Fellowship | 2027–2028 Open Call (`brk.mn/2728apply`) | **Skip** — Academic/policy research track, not commercial B2B cybersecurity. |
-| **Hatz AI Fellowship (`hatz.ai/fellowship`)** | — | — | — | **Skip (`1★`)** — Does not fit Interdict's enterprise Cognitive SOC / CISO GTM profile. |
+| **VentuRISE'27 — Global Startup Challenge** | Bengaluru (Offline) | Pitch Competition | 2027 Cycle | **Skip (`1★`)** — Generalist pitch challenge misaligned with enterprise CISO/MSSP GTM. |
 | **1517 Fund — Medici Project (`1517fund.com/medici`, SF)** | — | **$1,000** equity-free micro-grant | — | **Exclude** — since you completed your B.Tech at VIT-AP rather than dropping out, you fall outside Medici's dropout/student mandate. |
 | **Amber Grant** | — | — | Nov 30 monthly grant[cite: 31] | **Skip (Ineligible)** |
 | **IHS AI & Workforce Grant (`@TheIHS`)** | — | — | Up to **$20K**; closes **Dec 15, 2026** | **Skip (Ineligible)** — Faculty-only economics/policy grant |
@@ -153,10 +155,11 @@
 
 ### Heavy GTM
 
-#### Wave 1 (Active / Priority Now) (35)
+#### Wave 1 (Active / Priority Now) (36)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Rally Ventures** | US / Global | Pre-Seed / Seed Cyber VC | Rolling | **Wave 1 Standout.** Proven cybersecurity & SOC operations track record (**Arctic Wolf**, **Abstract Security**, **Bugcrowd**). |
 | **SVCI (Silicon Valley CISO Investments)** | US / Virtual CISO Syndicate | **$350K+** syndicate co-investment (0 board seats) | Rolling (post-lead check) | **Fit `5/5` \| Odds `3.5/5`.** 70+ active Fortune 500 CISOs co-investing alongside lead & converting into design partners. |
 | **CISO Ventures / Whiteboard Venture Partners** | US / Virtual | Pre-Seed / Seed CISO syndicate | Rolling | Active CISO operator syndicate for enterprise security validation & pilot intros. |
 | **Cyber Mentor Fund / Strategic Cyber Ventures** | US / Global | Pre-Seed / Seed cyber fund | Rolling | Pure-play cybersecurity early-stage fund + operator mentor network. |
@@ -270,10 +273,15 @@
 
 ### Good GTM / Capital
 
-#### Wave 1 (Active / Priority Now) (7)
+#### Wave 1 (Active / Priority Now) (12)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Notation Capital (`notation.vc`)** | US / NYC (Welcomes Cold Outreach) | Pre-Seed (`hello@notation.vc`) | Rolling | **Wave 1 (`4★`).** Day-zero software pre-seed fund with high founder transparency. |
+| **BoxGroup** | US / NYC & SF | Pre-Seed / Seed | Rolling | **Wave 1/2** — High-signal early-stage co-investor in developer & AI infra. |
+| **Founder Collective** | US | Seed / Pre-Seed | Rolling | **Wave 1/2** — Founder-friendly seed fund backing technical teams. |
+| **Incisive Ventures** | US / Remote | Pre-Seed (`$250K–$500K`) | Rolling | **Wave 1/2** — Fast pre-seed B2B software & AI infrastructure checks. |
+| **Unusual Academy** | US / Virtual | Pre-Seed / GTM Bootcamp | Cohort | **Wave 1/2** — Enterprise GTM & product-market-fit coaching by Unusual Ventures. |
 | **@AntlerGlobal** | — | `$500K–$1M` (varies by hub; typically `~8–10%` equity) | — | Antler India / US runs structured cohorts, but equity dilution per dollar is steeper than your Wave-1 institutional leads. |
 | **Accel Atoms — AI Cohort (`@AccelAtoms`)** | — | Up to **$2M** (equity or convertible note; often co-invested with Google's AI Futures Fund) + **$5M+ in perks** (GCP, Gemini/DeepMind, AWS, OpenAI credits)[cite: 36] | — | **Top Priority** — Submit right alongside Surge by Peak XV & Afore Capital FIR |
 | **Contrary Capital / E1 Ventures** | — | — | — | **Strong pre-seed VCs.** E1 specifically hunts deep-tech/AI architectures, and Contrary backs technical founders pre-revenue. Much more accessible than mega-funds without warm intros. |
@@ -282,10 +290,15 @@
 | **Union Labs (`@UnionLabs`)** | — | **Pre-Seed**; **$500K–$2.5M** first checks[cite: 38] | — | — |
 | **YC W27** | — | — | On-time replies by Dec 11; late apps still read[cite: 31] | **Already Applied** |
 
-#### Wave 2 (Secondary / Conditional / Next Cycle) (20)
+#### Wave 2 (Secondary / Conditional / Next Cycle) (25)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Harlem Capital Partners (`harlem.capital/pitch`)** | US | **$1M–$2.5M** Pre-Seed / Seed | Rolling | **Wave 2 (`3★`).** Backs enterprise/security infra, but competitive & US-skewed. |
+| **Xfund (`xfund.com/pitch`)** | US | **$120M** Fund (Pre-Seed / Seed) | Rolling | **Wave 2 (`3★`).** Institutional backing (NEA, Breyer); conditional secondary target. |
+| **Village Global Velocity** | US / Global | Pre-Seed / Seed | Rolling | **Wave 2** — Strong LP/operator network; conditional on equity/program terms. |
+| **Cowboy Ventures** | US | Seed / Pre-Seed | Rolling | **Wave 2** — Generalist enterprise & software seed fund. |
+| **Treeo VC** | US | Pre-Seed / Seed | Rolling | **Wave 1/2** — Immigrant-founder friendly fund backing AI/data infra. |
 | **Galileo Ventures (`galileo.ventures`)** | Australia / APAC & Global | Pre-Seed / Seed | Rolling | **Wave 2 (`3★` Watchlist)** — Conditional secondary pre-seed check. |
 | **R-Squared Ventures (`r2vc.com`)** | US / Global | Pre-Seed / Seed | Rolling | **Wave 2 (`3★` Conditional)** — Secondary/conditional venture target. |
 | **Substance (`substance.fund`)** | California / US (Delaware C-Corp req.) | **$300,000** at fixed **$5M post-money SAFE cap** (`6%` dilution) + 12-mo 1:1 GTM | **Rolling** (Decisions in days) | **Secondary (`3★`).** Lists Cybersecurity, Deep Tech & Infra; fast decisions, but $5M fixed cap is steep vs. uncapped Wave-1 leads given 18K+ LOC + Orange Cyberdefense PoC. |
@@ -307,10 +320,12 @@
 | **Speciale Invest** | Bengaluru | **$100,000–$500,000** | **Rolling** | Bengaluru deep-tech specialist backing novel ML/systems IP pre-revenue. |
 | **Y Combinator / a16z** | — | Pre-Seed **$500K–$1M** | — | — |
 
-#### Vetted Exclusions (Skip) (18)
+#### Vetted Exclusions (Skip) (20)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **C10 Labs — NYC AI Nexus (Spring 2027)** | NYC (Mandatory weekly in-person) | **$0 guaranteed cash** (charges 1–2% advisory shares) | Spring 2027 | **Skip (`1★`)** — Charges equity for $0 cash + mandatory NYC presence. |
+| **QSTP Accelerate** | Doha, Qatar | **$0 guaranteed cash** (establishment/in-kind only) | Rolling | **Skip** — No cash capital to fund growth; poor trade vs. cash + CISO GTM. |
 | **LvlUp Ventures (`@Lvlupvc`)** | — | Micro-VC / Ecosystem | — | **Skip (`2★`)** — Lacks enterprise CISO/MSSP distribution & thesis alignment. |
 | **Right Side Capital Management (`@RightSideCapVC`)** | US | High-volume micro-checks | Rolling | **Skip** — Quantitative/algorithmic micro-VC terms misaligned with enterprise cyber round. |
 | **7-Fund Thread (`Starfire`, `Creandum`, `Plural`, `Redalpine`, `Vine Ventures`, `Proximal`, `Ascend`)** | — | Mix of European (`Creandum`, `Plural`, `Redalpine`), US/Israel (`Vine`), drug-discovery (`Proximal`), and Seattle pre-seed (`Ascend` — $250K–$750K)[cite: 46]. | — | **Skip** |
@@ -336,10 +351,11 @@
 
 ### Heavy GTM
 
-#### Wave 1 (Active / Priority Now) (5)
+#### Wave 1 (Active / Priority Now) (6)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **16VC Founder Grants 2027** | Global | Non-dilutive Founder Grant | 2027 Cycle | **Wave 1** — Clean founder grant track for early AI/technical builders. |
 | **DataTribe** | Hybrid (Maryland / Remote) | **$500,000–$2,000,000** Lead Seed (~15%–20%) | **Annual Challenge (Aug 20–Sep 20)** + **Rolling Studio** | Commercializing intelligence-grade cyber defense & US CISO access. |
 | **Hub71 (Abu Dhabi)** | — | — | — | **Great for enterprise/sovereign pilots.** UAE enterprises and government entities strictly require in-tenant/data-sovereign deployments—your BYOC model solves their #1 procurement blocker. |
 | **Pear VC (`$500K–$2M`)[cite: 40]** | — | — | — | **Apply Now** (Already in pipeline) |
@@ -377,10 +393,11 @@
 
 ### Heavy GTM
 
-#### Wave 1 (Active / Priority Now) (5)
+#### Wave 1 (Active / Priority Now) (6)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **16VC Founder Grants 2027** | Global | Non-dilutive Founder Grant | 2027 Cycle | **Wave 1** — Clean founder grant track for early AI/technical builders. |
 | **Nebius AI** | Global / Cloud | GPU Compute Credits (0% Equity) | Rolling | High-throughput GPU cluster credits for custom security embedding model training. |
 | **Collide Capital — Catalyst (`collidecap.com/catalyst`)** | — | **$250,000** on a standard SAFE + compute & cloud credits + design-partner intros | **8-week mostly remote cohort** (Feb 16 – Apr 20, 2027; closing gathering in NYC); **5 startups per cohort**; closes **January 22, 2027** (rolling review) | **Strong new Wave-1 addition.** Welcomes pre-incorporation founding teams globally with strong domain expertise turning an AI capability into enterprise software—and runs mostly remotely, avoiding immediate US visa blockers. |
 | **Greylock Edge (`greylock.com/edge`)** | **Flexible capital** (uncapped SAFE, priced seed, or `$0` if you don't need capital yet) + **`$500K+` in cloud/AI credits**; ~3-month bespoke company-building sprint (rolling intake) | **Equity negotiable / SAFE** ($500k+) | Rolling / 2 cohorts per year | **Strong Wave-1 addition.** Greylock backs major enterprise security leaders (Palo Alto Networks, Cribl, Abnormal Security, Obsidian) and explicitly lists cybersecurity and AI infrastructure as core Edge focus areas—giving you direct Fortun |
@@ -403,10 +420,11 @@
 
 ### Good GTM / Capital
 
-#### Wave 1 (Active / Priority Now) (3)
+#### Wave 1 (Active / Priority Now) (4)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Daytona Startup Grid (`daytona.io/startups`)** | 100% Virtual / Global | **0% Equity** · **$10K** upfront (up to **$100K** credits) | Rolling | **Wave 1 (`3.5★`).** Isolated AI agent sandboxes with BYOC support. |
 | **AWS Activate** | 100% Virtual / Global | 0% Equity · Up to $100K AWS Credits | Rolling | Cloud & GPU training credits for BYOC multi-cloud support. |
 | **GitHub for Startups & Auth0 for Startups** | 100% Virtual / Global | 0% Equity · 1 Yr Free Enterprise Stack | Rolling | Free enterprise dev, CI/CD, and auth tooling for B2B security MVPs. |
 | **NVIDIA Inception** | 100% Virtual / Global | 0% Equity · GPU & SDK Perks | Rolling | GPU compute & technical support for training Interdict's custom security embedding model. |
