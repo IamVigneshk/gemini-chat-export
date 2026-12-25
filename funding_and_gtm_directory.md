@@ -1,6 +1,6 @@
 # Cognitive SOC (Interdict) — Master Global Funding, Fellowships, Grants & GTM Directory
 
-> **Total Deduplicated Programs:** **254** (`Wave 1`: **79** · `Wave 2`: **115** · `Vetted Exclusions`: **60**)
+> **Total Deduplicated Programs:** **268** (`Wave 1`: **86** · `Wave 2`: **120** · `Vetted Exclusions`: **62**)
 > **Structure:** Category (`Fellowships` · `Grants` · `VCs & Accelerators` · `Personal Ventures & Studios` · `Strategic GTM`) → **GTM Tier** (`Heavy GTM` vs. `Good GTM / Capital`) → **Wave** (`Wave 1` · `Wave 2` · `Vetted Exclusions`).
 
 ---
@@ -60,10 +60,11 @@
 | **Research Grants (Emergent Ventures, OSV, Basis)** | — | — | — | **0. Ideation / Research** · Whitepaper, algorithms, lab tests · $10K – $100K · **0% (Equity-Free)** |
 | **Soma Fellowship** | US (SF) / Global | $100K uncapped SAFE | — | 3–4 batches/year · Fast-moving Silicon Valley angel/seed syndicate · Rapid capital injection before institutional seed |
 
-#### Vetted Exclusions (Skip) (8)
+#### Vetted Exclusions (Skip) (9)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Cambridge Digital Minds Fellowship 2027** | Academic / Cambridge | Academic Research Fellowship | 2027 Cycle | **Skip** — Academic fellowship, not commercial B2B SOC. |
 | **Center for Financial Inclusion (CFI) — AI Research Fellowship** | Global / Remote | Policy/Academic Consultancy | 2027–2028 Open Call | **Skip (`1★`)** — Policy/academic financial inclusion research, not commercial cyber. |
 | **Harvard Berkman Klein Center Fellowship (2027–2028)** | Academic / Hybrid | Academic / Policy Fellowship | 2027–2028 Open Call (`brk.mn/2728apply`) | **Skip** — Academic/policy research track, not commercial B2B cybersecurity. |
 | **Hatz AI Fellowship (`hatz.ai/fellowship`)** | — | — | — | **Skip (`1★`)** — Does not fit Interdict's enterprise Cognitive SOC / CISO GTM profile. |
@@ -79,10 +80,11 @@
 
 ### Heavy GTM
 
-#### Wave 1 (Active / Priority Now) (2)
+#### Wave 1 (Active / Priority Now) (3)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **OpenAI Cybersecurity Grant Program** | Global / Remote | **0% Equity** · Non-dilutive AI Security Grant & API Credits | Rolling | **Wave 1** — Dedicated non-dilutive grant for defensive AI cybersecurity projects. |
 | **CrowdStrike, AWS & NVIDIA Cyber Accelerator** | 100% Online / Virtual | **0% Equity** · **$25,000–$100,000** non-dilutive awards + **$250K** AWS/NVIDIA credits | **1 Batch / Year**<br>• Cutoff: **Jan 15 – Jan 31** (Runs Mar–May) | Direct technical integration with CrowdStrike Falcon & NVIDIA Inception. |
 | **Dubai Create AI Agents Championship** | Competition / Global | Non-dilutive prize pool & Dubai enterprise visibility | **Dec 31, 2026** | High-signal showcase for Cognitive SOC agentic architecture & MENA enterprise intros. |
 
@@ -113,10 +115,11 @@
 
 ### Good GTM / Capital
 
-#### Wave 1 (Active / Priority Now) (6)
+#### Wave 1 (Active / Priority Now) (7)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Macrogrants** | Global / Remote | **0% Equity** · Fast Non-Dilutive Micro-Grant | Rolling | **Wave 1** — Fast-turnaround non-dilutive research/builder grant. |
 | **16VC Founder Grants 2027** | Global | Non-dilutive Founder Grant | 2027 Cycle | **Wave 1** — Clean founder grant track for early AI/technical builders. |
 | **Nebius AI** | Global / Cloud | GPU Compute Credits (0% Equity) | Rolling | High-throughput GPU cluster credits for custom security embedding model training. |
 | **AI Grant (Nat Friedman & Daniel Gross)** | 100% Online / Remote (+ SF Summit) | **$250,000** Direct Cash (Uncapped MFN SAFE) + **$600K+** GPU/API perks | **2–3 Batches / Year**<br>Main reviews: Nov, **Mar**, Jul | Frontier AI builder backing + elite GPU compute for custom embedding training. |
@@ -155,10 +158,14 @@
 
 ### Heavy GTM
 
-#### Wave 1 (Active / Priority Now) (36)
+#### Wave 1 (Active / Priority Now) (40)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Decibel Partners** | US / Global (Cisco-backed) | Pre-Seed / Seed Enterprise & Cyber VC | Rolling | **Wave 1** — Deep enterprise infrastructure & cybersecurity VC with strong CISO/Cisco distribution. |
+| **Amplify Partners** | US | Pre-Seed / Seed | Rolling | **Wave 1** — Premier developer, data, and AI security infrastructure fund. |
+| **Heavybit** | US / Remote | Pre-Seed / Seed | Rolling | **Wave 1** — Specialist in developer & security infrastructure GTM. |
+| **Glasswing Ventures** | US (Boston) | Pre-Seed / Seed | Rolling | **Wave 1** — Frontier AI & enterprise cybersecurity specialist VC. |
 | **Rally Ventures** | US / Global | Pre-Seed / Seed Cyber VC | Rolling | **Wave 1 Standout.** Proven cybersecurity & SOC operations track record (**Arctic Wolf**, **Abstract Security**, **Bugcrowd**). |
 | **SVCI (Silicon Valley CISO Investments)** | US / Virtual CISO Syndicate | **$350K+** syndicate co-investment (0 board seats) | Rolling (post-lead check) | **Fit `5/5` \| Odds `3.5/5`.** 70+ active Fortune 500 CISOs co-investing alongside lead & converting into design partners. |
 | **CISO Ventures / Whiteboard Venture Partners** | US / Virtual | Pre-Seed / Seed CISO syndicate | Rolling | Active CISO operator syndicate for enterprise security validation & pilot intros. |
@@ -273,10 +280,11 @@
 
 ### Good GTM / Capital
 
-#### Wave 1 (Active / Priority Now) (12)
+#### Wave 1 (Active / Priority Now) (13)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Hackyard House Bengaluru** | Bengaluru, India | Builder Residency / Pre-Seed | Cohort | **Wave 1** — Local Bengaluru technical builder house (zero US relocation needed). |
 | **Notation Capital (`notation.vc`)** | US / NYC (Welcomes Cold Outreach) | Pre-Seed (`hello@notation.vc`) | Rolling | **Wave 1 (`4★`).** Day-zero software pre-seed fund with high founder transparency. |
 | **BoxGroup** | US / NYC & SF | Pre-Seed / Seed | Rolling | **Wave 1/2** — High-signal early-stage co-investor in developer & AI infra. |
 | **Founder Collective** | US | Seed / Pre-Seed | Rolling | **Wave 1/2** — Founder-friendly seed fund backing technical teams. |
@@ -290,10 +298,13 @@
 | **Union Labs (`@UnionLabs`)** | — | **Pre-Seed**; **$500K–$2.5M** first checks[cite: 38] | — | — |
 | **YC W27** | — | — | On-time replies by Dec 11; late apps still read[cite: 31] | **Already Applied** |
 
-#### Wave 2 (Secondary / Conditional / Next Cycle) (25)
+#### Wave 2 (Secondary / Conditional / Next Cycle) (28)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Hustle Fund** | US / Global | **$50,000** initial Pre-Seed SAFE | Rolling | **Wave 2** — High-velocity pre-seed check (applied). |
+| **SV Angel** | US | Seed / Pre-Seed Co-Investor | Rolling | **Wave 2** — Iconic SF seed co-investor once lead momentum is in place. |
+| **Character Capital** | US | Pre-Seed / Seed | Rolling | **Wave 2** — Early-stage design-sprint & AI infrastructure fund. |
 | **Harlem Capital Partners (`harlem.capital/pitch`)** | US | **$1M–$2.5M** Pre-Seed / Seed | Rolling | **Wave 2 (`3★`).** Backs enterprise/security infra, but competitive & US-skewed. |
 | **Xfund (`xfund.com/pitch`)** | US | **$120M** Fund (Pre-Seed / Seed) | Rolling | **Wave 2 (`3★`).** Institutional backing (NEA, Breyer); conditional secondary target. |
 | **Village Global Velocity** | US / Global | Pre-Seed / Seed | Rolling | **Wave 2** — Strong LP/operator network; conditional on equity/program terms. |
@@ -320,10 +331,11 @@
 | **Speciale Invest** | Bengaluru | **$100,000–$500,000** | **Rolling** | Bengaluru deep-tech specialist backing novel ML/systems IP pre-revenue. |
 | **Y Combinator / a16z** | — | Pre-Seed **$500K–$1M** | — | — |
 
-#### Vetted Exclusions (Skip) (20)
+#### Vetted Exclusions (Skip) (21)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Brickyard** | Chattanooga, TN (Mandatory relocation) | Pre-Seed | Rolling | **Skip** — Requires full-time physical relocation to Tennessee. |
 | **C10 Labs — NYC AI Nexus (Spring 2027)** | NYC (Mandatory weekly in-person) | **$0 guaranteed cash** (charges 1–2% advisory shares) | Spring 2027 | **Skip (`1★`)** — Charges equity for $0 cash + mandatory NYC presence. |
 | **QSTP Accelerate** | Doha, Qatar | **$0 guaranteed cash** (establishment/in-kind only) | Rolling | **Skip** — No cash capital to fund growth; poor trade vs. cash + CISO GTM. |
 | **LvlUp Ventures (`@Lvlupvc`)** | — | Micro-VC / Ecosystem | — | **Skip (`2★`)** — Lacks enterprise CISO/MSSP distribution & thesis alignment. |
@@ -351,10 +363,11 @@
 
 ### Heavy GTM
 
-#### Wave 1 (Active / Priority Now) (6)
+#### Wave 1 (Active / Priority Now) (7)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Macrogrants** | Global / Remote | **0% Equity** · Fast Non-Dilutive Micro-Grant | Rolling | **Wave 1** — Fast-turnaround non-dilutive research/builder grant. |
 | **16VC Founder Grants 2027** | Global | Non-dilutive Founder Grant | 2027 Cycle | **Wave 1** — Clean founder grant track for early AI/technical builders. |
 | **DataTribe** | Hybrid (Maryland / Remote) | **$500,000–$2,000,000** Lead Seed (~15%–20%) | **Annual Challenge (Aug 20–Sep 20)** + **Rolling Studio** | Commercializing intelligence-grade cyber defense & US CISO access. |
 | **Hub71 (Abu Dhabi)** | — | — | — | **Great for enterprise/sovereign pilots.** UAE enterprises and government entities strictly require in-tenant/data-sovereign deployments—your BYOC model solves their #1 procurement blocker. |
@@ -393,10 +406,11 @@
 
 ### Heavy GTM
 
-#### Wave 1 (Active / Priority Now) (6)
+#### Wave 1 (Active / Priority Now) (7)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Macrogrants** | Global / Remote | **0% Equity** · Fast Non-Dilutive Micro-Grant | Rolling | **Wave 1** — Fast-turnaround non-dilutive research/builder grant. |
 | **16VC Founder Grants 2027** | Global | Non-dilutive Founder Grant | 2027 Cycle | **Wave 1** — Clean founder grant track for early AI/technical builders. |
 | **Nebius AI** | Global / Cloud | GPU Compute Credits (0% Equity) | Rolling | High-throughput GPU cluster credits for custom security embedding model training. |
 | **Collide Capital — Catalyst (`collidecap.com/catalyst`)** | — | **$250,000** on a standard SAFE + compute & cloud credits + design-partner intros | **8-week mostly remote cohort** (Feb 16 – Apr 20, 2027; closing gathering in NYC); **5 startups per cohort**; closes **January 22, 2027** (rolling review) | **Strong new Wave-1 addition.** Welcomes pre-incorporation founding teams globally with strong domain expertise turning an AI capability into enterprise software—and runs mostly remotely, avoiding immediate US visa blockers. |
@@ -420,10 +434,13 @@
 
 ### Good GTM / Capital
 
-#### Wave 1 (Active / Priority Now) (4)
+#### Wave 1 (Active / Priority Now) (7)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Cloudflare for Startups** | 100% Virtual / Global | **0% Equity** · Cloud & Edge Security Credits | Rolling | **Wave 1** — Non-dilutive edge/security infrastructure credits. |
+| **MongoDB for Startups** | 100% Virtual / Global | **0% Equity** · Database & Atlas Credits | Rolling | **Wave 1** — Non-dilutive database/vector-search infrastructure credits. |
+| **Super Protocol** | 100% Virtual / Global | **0% Equity** · Confidential Compute Perks | Rolling | **Wave 1** — Confidential AI compute credits for privacy-preserving workloads. |
 | **Daytona Startup Grid (`daytona.io/startups`)** | 100% Virtual / Global | **0% Equity** · **$10K** upfront (up to **$100K** credits) | Rolling | **Wave 1 (`3.5★`).** Isolated AI agent sandboxes with BYOC support. |
 | **AWS Activate** | 100% Virtual / Global | 0% Equity · Up to $100K AWS Credits | Rolling | Cloud & GPU training credits for BYOC multi-cloud support. |
 | **GitHub for Startups & Auth0 for Startups** | 100% Virtual / Global | 0% Equity · 1 Yr Free Enterprise Stack | Rolling | Free enterprise dev, CI/CD, and auth tooling for B2B security MVPs. |
