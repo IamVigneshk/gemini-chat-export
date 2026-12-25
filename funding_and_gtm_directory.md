@@ -1,6 +1,6 @@
 # Cognitive SOC (Interdict) — Master Global Funding, Fellowships, Grants & GTM Directory
 
-> **Total Deduplicated Programs:** **302** (`Wave 1`: **101** · `Wave 2`: **137** · `Vetted Exclusions`: **64**)
+> **Total Deduplicated Programs:** **306** (`Wave 1`: **101** · `Wave 2`: **141** · `Vetted Exclusions`: **64**)
 > **Structure:** Category (`Fellowships` · `Grants` · `VCs & Accelerators` · `Personal Ventures & Studios` · `Strategic GTM`) → **GTM Tier** (`Heavy GTM` vs. `Good GTM / Capital`) → **Wave** (`Wave 1` · `Wave 2` · `Vetted Exclusions`).
 
 ---
@@ -305,10 +305,14 @@
 | **Union Labs (`@UnionLabs`)** | — | **Pre-Seed**; **$500K–$2.5M** first checks[cite: 38] | — | — |
 | **YC W27** | — | — | On-time replies by Dec 11; late apps still read[cite: 31] | **Already Applied** |
 
-#### Wave 2 (Secondary / Conditional / Next Cycle) (46)
+#### Wave 2 (Secondary / Conditional / Next Cycle) (50)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Begin Capital** | UK / EU | Pre-Seed / Seed | Rolling | **Wave 2** — Early-stage European/UK software & infra VC. |
+| **Initialized Capital** | US (SF) | Pre-Seed / Seed | Rolling | **Wave 2** — High-signal US seed fund (Garry Tan / Brett Gibson). |
+| **Elad Gil** | US (SF) | Angel / Solo GP Seed | Rolling | **Wave 2** — Iconic AI & enterprise security angel/solo GP (warm intro preferred). |
+| **AWS Amplify Your Ideas Hackathon** | Global / Virtual | **0% Equity** · Hackathon Prizes & AWS Credits | Cohort / Event | **Wave 2** — Optional AWS hackathon track. |
 | **Radical Ventures** | US / Canada | Seed / Series A AI VC | Rolling | **Wave 2** — Premier AI-native VC (better for Seed+ once enterprise traction scales). |
 | **Outlander VC** | US | Pre-Seed / Seed | Rolling | **Wave 2** — Generalist early-stage technical VC. |
 | **Staircase Ventures** | Canada / North America | Seed Enterprise B2B | Rolling | **Wave 2** — Enterprise B2B SaaS seed fund. |
