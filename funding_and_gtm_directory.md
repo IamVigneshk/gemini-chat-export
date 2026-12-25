@@ -1,6 +1,6 @@
 # Cognitive SOC (Interdict) — Master Global Funding, Fellowships, Grants & GTM Directory
 
-> **Total Deduplicated Programs:** **326** (`Wave 1`: **102** · `Wave 2`: **156** · `Vetted Exclusions`: **68**)
+> **Total Deduplicated Programs:** **327** (`Wave 1`: **102** · `Wave 2`: **157** · `Vetted Exclusions`: **68**)
 > **Structure:** Category (`Fellowships` · `Grants` · `VCs & Accelerators` · `Personal Ventures & Studios` · `Strategic GTM`) → **GTM Tier** (`Heavy GTM` vs. `Good GTM / Capital`) → **Wave** (`Wave 1` · `Wave 2` · `Vetted Exclusions`).
 
 ---
@@ -313,10 +313,11 @@
 | **Union Labs (`@UnionLabs`)** | — | **Pre-Seed**; **$500K–$2.5M** first checks[cite: 38] | — | — |
 | **YC W27** | — | — | On-time replies by Dec 11; late apps still read[cite: 31] | **Already Applied** |
 
-#### Wave 2 (Secondary / Conditional / Next Cycle) (58)
+#### Wave 2 (Secondary / Conditional / Next Cycle) (59)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Discipulus Ventures (`discipulusventures.com`)** | In-Person 2-wk residency (El Segundo, CA) | **$305,000 USD** investment | Cohort / Rolling | **Wave 2 (Conditional)** — Defense, industrial & national security; accepts international/pre-incorp founders, but requires 2 wks in-person in CA. |
 | **ellipsis Ventures (`ellipsis-venture.com`)** | EU / Global | Pre-Seed / Seed AI VC | Rolling | **Wave 2 (`4★` technical fit)** — Founded by ex-Google Assistant co-creator & ex-Apple/ETH AI researcher. |
 | **Venture Launch (Realist Lab, `venturelaunch.xyz`)** | US / Hybrid | Pre-Seed / Aspire & Empower tracks | Rolling | **Wave 2** — Early-stage founder launch program. |
 | **Point Nine Capital (`pointnine.com`)** | EU (Berlin) / Global | Seed B2B SaaS & Enterprise | Rolling | **Wave 2** — Premier European B2B SaaS & infrastructure seed fund. |
