@@ -1,6 +1,6 @@
 # Cognitive SOC (Interdict) — Master Global Funding, Fellowships, Grants & GTM Directory
 
-> **Total Deduplicated Programs:** **296** (`Wave 1`: **93** · `Wave 2`: **139** · `Vetted Exclusions`: **64**)
+> **Total Deduplicated Programs:** **302** (`Wave 1`: **101** · `Wave 2`: **137** · `Vetted Exclusions`: **64**)
 > **Structure:** Category (`Fellowships` · `Grants` · `VCs & Accelerators` · `Personal Ventures & Studios` · `Strategic GTM`) → **GTM Tier** (`Heavy GTM` vs. `Good GTM / Capital`) → **Wave** (`Wave 1` · `Wave 2` · `Vetted Exclusions`).
 
 ---
