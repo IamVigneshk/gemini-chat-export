@@ -1,6 +1,6 @@
 # Cognitive SOC (Interdict) — Master Global Funding, Fellowships, Grants & GTM Directory
 
-> **Total Deduplicated Programs:** **306** (`Wave 1`: **101** · `Wave 2`: **141** · `Vetted Exclusions`: **64**)
+> **Total Deduplicated Programs:** **321** (`Wave 1`: **101** · `Wave 2`: **152** · `Vetted Exclusions`: **68**)
 > **Structure:** Category (`Fellowships` · `Grants` · `VCs & Accelerators` · `Personal Ventures & Studios` · `Strategic GTM`) → **GTM Tier** (`Heavy GTM` vs. `Good GTM / Capital`) → **Wave** (`Wave 1` · `Wave 2` · `Vetted Exclusions`).
 
 ---
@@ -48,10 +48,12 @@
 | **South Park Commons India (`southparkcommons.com/india`, Bengaluru)** | — | **6-month Member Residency** (`$0` / `0%` equity) OR **Founder Fellowship** (`$400K` for `7%` SAFE + `$600K` guaranteed next round, or `$1M–$10M` India track) | — | **Best local Bengaluru move.** You can apply for the zero-equity **Member Residency** right now in Bengaluru while keeping your day job, then tap SPC's `$1M` Fellowship or SF partner network once your arXiv LOTL preprint is live. |
 | **The Basis Fellowship** | — | **$50,000 cash grant** / **0% (Equity-Free)** | **Continuous Rolling** (No fixed cutoffs) | **High technical alignment.** Evaluates deep systems/ML engineering directly. Having an existing manuscript and working architecture puts you ahead of pure idea-stage applicants. |
 
-#### Wave 2 (Secondary / Conditional / Next Cycle) (9)
+#### Wave 2 (Secondary / Conditional / Next Cycle) (11)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Astera Institute Residency (`astera.org/residency`)** | US / Hybrid | Research / Deep-Tech Residency | Cohort | **Wave 2** — Scientific & frontier AI engineering residency. |
+| **Forethought Founders Fellowship (`forethought.org`)** | Global / Remote | Fellowship | Cohort | **Wave 2** — Frontier AI / technical founder fellowship. |
 | **Halluminate Research Fellowship** | Global / Remote | Research Fellowship | Cohort | **Wave 2** — AI evaluation/research fellowship. |
 | **Llama Beta Fellowship (`llamabeta.com`)** | Hybrid (Palo Alto / Silicon Valley dinners + global pre-incorp) | **$200,000 for 3%** standard post-money SAFE (~$6.67M implied cap) + up to $1.8M conditional follow-on | **12-week cohort** (20 AI teams; rolling) | **Secondary (`3★`).** Clean 3% SAFE & global eligibility, but Bay Area in-person dinner/hackathon gravity & generalist AI agent focus lack F500 CISO/MSSP distribution. |
 | **HF0 (Hacker Fellowship Zero)** | **In-Person / Residential** (SF) | **$500,000 – $1,000,000** / ~5%–7% equity | 2–3/yr: Mid-Nov & Mid-June | Residential Builder House · **Yes (+ Free SF live-in house)** · MVP / High-Velocity Agent Tooling |
@@ -129,10 +131,13 @@
 | **MeitY TIDE 2.0 / IndiaAI Mission** | India (Incubator-linked) | 0% Equity · EiR & Prototype Grants | Rolling / Cohort Cycles | Non-dilutive prototype & commercialization grants for AI & cyber systems in India. |
 | **NLnet Foundation (NGI)** | 100% Remote (EU Horizon alignment) | **0% Equity** · Milestone-based cost-recovery grants | **Bi-monthly (Odd Months)**<br>• Next cutoff: **Jan 3, 2027** | Research-heavy security/telemetry tooling (requires EU dimension for NGI funds). |
 
-#### Wave 2 (Secondary / Conditional / Next Cycle) (9)
+#### Wave 2 (Secondary / Conditional / Next Cycle) (12)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **UK Government Grants / Innovate UK (`find-government-grants.service.gov.uk`)** | UK (UK Entity req.) | **0% Equity** · Non-dilutive UK R&D Grants | Periodic / Rolling | **Wave 2 (Conditional)** — Requires UK-registered entity & UK-based R&D. |
+| **US Federal Grants Portal (`grants.gov` / `sam.gov`)** | US (Delaware C-Corp + SAM req.) | **0% Equity** · Federal/SBIR R&D Grants | Periodic | **Wave 2 (Conditional)** — Requires US entity + SAM.gov registration prior to SBIR/federal apps. |
+| **UNICEF Venture Fund (`unicefventurefund.org`)** | Global | **0% Equity** · Up to **$100K** Open-Source Tech Grant | Rolling / Cycles | **Wave 2** — Open-source frontier tech in emerging markets. |
 | **`emergent.vc` / `mercatus.org` — Emergent Ventures** | — | — | — | **Drafted together in chat** (we wrote your 1–2 page proposal/essay responses) · **No** — text proposal submission only |
 | **AWS Generative AI Accelerator** | Virtual / Global | **0% Equity** · Up to **$1,000,000** AWS Compute Credits | **1–2 Batches / Year**<br>• Cutoff: Jul 10 – Jul 25 | Underwriting high-throughput GPU fine-tuning & AWS co-selling. |
 | **Dec 2026 Open-Submissions Tracker (`YC`, `a16z Speedrun`, `500 Global`, `Antler`, `HF0`, `PearX`, `Z Fellows`, `Founders Inc`, `ODF`, `Alchemist`)** | — | Highlights programs still accepting rolling/late submissions in Dec 2026[cite: 42]. | — | **Confirms your core pipeline is active** — No new additions needed. |
@@ -143,10 +148,12 @@
 | **Venture Launch (Realist Lab / Tech)** | Hybrid / 100% Virtual | **0% Equity** | **Rolling** | $0 – $10k grants / network · **No** (Must self-fund living) |
 | **WTFund (Nikhil Kamath)** | — | **Up to ₹20 Lakh (~$24K)** non-dilutive grant (`0%` equity) | — | **Conditional:** Requires an **Indian Pvt Ltd / LLP** with DPIIT Startup India registration—do **not** incorporate in India if you want a clean Delaware C-Corp without a flip. |
 
-#### Vetted Exclusions (Skip) (8)
+#### Vetted Exclusions (Skip) (10)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Australian Government Grants (`grants.gov.au`)** | Australia (AU Entity req.) | Non-dilutive AU Grants | Rolling | **Skip (Ineligible)** — Strictly requires Australian entity. |
+| **NGO / Social-Impact / Ag / Health Grant Batch (T291: `Echoing Green`, `New America`, `Global Citizen`, `Gates/Rockefeller`, `NIH/NIFA`, `World Bank/UNDP/USAID`)** | Global / US | Non-profit / Impact / Ag / Health Grants | Various | **Skip (Ineligible / Thesis Mismatch)** — Non-profit, social-impact, agriculture, or medical grants outside commercial B2B cybersecurity. |
 | **Web3 / Crypto Grant Batch (`Circle`, `Prezenti`, `Starknet`, `ChainGPT`, `Team1`, `Zcash Grants`)** | Global / Web3 | `$5K–$100K` token/ecosystem grants | Rolling | **Skip** — Web3/blockchain-locked grants misaligned with enterprise SOC. |
 | **Venice Incentive Fund (`Voyage 1`)** | Web3 / Crypto | Token/ecosystem grant | Cohort | **Skip** — Crypto/Web3-ecosystem locked. |
 | **VentuRISE'27 — Global Startup Challenge** | Bengaluru (Offline) | Pitch Competition | 2027 Cycle | **Skip (`1★`)** — Generalist pitch challenge misaligned with enterprise CISO/MSSP GTM. |
@@ -305,10 +312,16 @@
 | **Union Labs (`@UnionLabs`)** | — | **Pre-Seed**; **$500K–$2.5M** first checks[cite: 38] | — | — |
 | **YC W27** | — | — | On-time replies by Dec 11; late apps still read[cite: 31] | **Already Applied** |
 
-#### Wave 2 (Secondary / Conditional / Next Cycle) (50)
+#### Wave 2 (Secondary / Conditional / Next Cycle) (56)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Point Nine Capital (`pointnine.com`)** | EU (Berlin) / Global | Seed B2B SaaS & Enterprise | Rolling | **Wave 2** — Premier European B2B SaaS & infrastructure seed fund. |
+| **Connect Ventures (`connectventures.co`)** | UK / EU | Seed Product-Led Software | Rolling | **Wave 2** — UK/EU product-led B2B & developer software seed fund. |
+| **Haystack (`haystack.vc`)** | US (SF) | Pre-Seed | Rolling | **Wave 2** — High-signal SF pre-seed fund. |
+| **Mischief (`mischief.vc`)** | US (SF) | Pre-Seed | Rolling | **Wave 2** — Early-stage technical founder pre-seed fund. |
+| **Moxxie Ventures (`moxxie.vc`)** | US (SF) | Pre-Seed / Seed | Rolling | **Wave 2** — Early-stage enterprise & AI software fund. |
+| **Motivate VC (`motivate.vc`)** | US | Pre-Seed | Rolling | **Wave 2** — US B2B software pre-seed fund. |
 | **Begin Capital** | UK / EU | Pre-Seed / Seed | Rolling | **Wave 2** — Early-stage European/UK software & infra VC. |
 | **Initialized Capital** | US (SF) | Pre-Seed / Seed | Rolling | **Wave 2** — High-signal US seed fund (Garry Tan / Brett Gibson). |
 | **Elad Gil** | US (SF) | Angel / Solo GP Seed | Rolling | **Wave 2** — Iconic AI & enterprise security angel/solo GP (warm intro preferred). |
@@ -360,10 +373,12 @@
 | **Speciale Invest** | Bengaluru | **$100,000–$500,000** | **Rolling** | Bengaluru deep-tech specialist backing novel ML/systems IP pre-revenue. |
 | **Y Combinator / a16z** | — | Pre-Seed **$500K–$1M** | — | — |
 
-#### Vetted Exclusions (Skip) (21)
+#### Vetted Exclusions (Skip) (23)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **43North (`43north.org`)** | Buffalo, NY (Mandatory 1-yr relocation) | $1M Competition | Closed / Annual | **Skip** — Closed + requires 1-year physical relocation to Buffalo, NY. |
+| **HAX (`hax.co` / SOSV)** | Newark, NJ / Shenzhen (Hardware) | Pre-Seed Hardware | Rolling | **Skip** — Hardware/robotics accelerator, not cloud/enterprise SOC software. |
 | **Brickyard** | Chattanooga, TN (Mandatory relocation) | Pre-Seed | Rolling | **Skip** — Requires full-time physical relocation to Tennessee. |
 | **C10 Labs — NYC AI Nexus (Spring 2027)** | NYC (Mandatory weekly in-person) | **$0 guaranteed cash** (charges 1–2% advisory shares) | Spring 2027 | **Skip (`1★`)** — Charges equity for $0 cash + mandatory NYC presence. |
 | **QSTP Accelerate** | Doha, Qatar | **$0 guaranteed cash** (establishment/in-kind only) | Rolling | **Skip** — No cash capital to fund growth; poor trade vs. cash + CISO GTM. |
