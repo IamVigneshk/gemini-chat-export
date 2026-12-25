@@ -1,6 +1,6 @@
 # Cognitive SOC (Interdict) — Master Global Funding, Fellowships, Grants & GTM Directory
 
-> **Total Deduplicated Programs:** **321** (`Wave 1`: **101** · `Wave 2`: **152** · `Vetted Exclusions`: **68**)
+> **Total Deduplicated Programs:** **326** (`Wave 1`: **102** · `Wave 2`: **156** · `Vetted Exclusions`: **68**)
 > **Structure:** Category (`Fellowships` · `Grants` · `VCs & Accelerators` · `Personal Ventures & Studios` · `Strategic GTM`) → **GTM Tier** (`Heavy GTM` vs. `Good GTM / Capital`) → **Wave** (`Wave 1` · `Wave 2` · `Vetted Exclusions`).
 
 ---
@@ -119,10 +119,11 @@
 
 ### Good GTM / Capital
 
-#### Wave 1 (Active / Priority Now) (7)
+#### Wave 1 (Active / Priority Now) (8)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **CISO Network — Design Partner Program (`cisonetwork.com/for-founders`)** | US / Global Virtual | Enterprise Design-Partner GTM Engine | Rolling | **Wave 1 (`#1` GTM Engine)** — Built specifically to match early-stage security founders with enterprise CISOs. |
 | **Macrogrants** | Global / Remote | **0% Equity** · Fast Non-Dilutive Micro-Grant | Rolling | **Wave 1** — Fast-turnaround non-dilutive research/builder grant. |
 | **16VC Founder Grants 2027** | Global | Non-dilutive Founder Grant | 2027 Cycle | **Wave 1** — Clean founder grant track for early AI/technical builders. |
 | **Nebius AI** | Global / Cloud | GPU Compute Credits (0% Equity) | Rolling | High-throughput GPU cluster credits for custom security embedding model training. |
@@ -312,10 +313,12 @@
 | **Union Labs (`@UnionLabs`)** | — | **Pre-Seed**; **$500K–$2.5M** first checks[cite: 38] | — | — |
 | **YC W27** | — | — | On-time replies by Dec 11; late apps still read[cite: 31] | **Already Applied** |
 
-#### Wave 2 (Secondary / Conditional / Next Cycle) (56)
+#### Wave 2 (Secondary / Conditional / Next Cycle) (58)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **ellipsis Ventures (`ellipsis-venture.com`)** | EU / Global | Pre-Seed / Seed AI VC | Rolling | **Wave 2 (`4★` technical fit)** — Founded by ex-Google Assistant co-creator & ex-Apple/ETH AI researcher. |
+| **Venture Launch (Realist Lab, `venturelaunch.xyz`)** | US / Hybrid | Pre-Seed / Aspire & Empower tracks | Rolling | **Wave 2** — Early-stage founder launch program. |
 | **Point Nine Capital (`pointnine.com`)** | EU (Berlin) / Global | Seed B2B SaaS & Enterprise | Rolling | **Wave 2** — Premier European B2B SaaS & infrastructure seed fund. |
 | **Connect Ventures (`connectventures.co`)** | UK / EU | Seed Product-Led Software | Rolling | **Wave 2** — UK/EU product-led B2B & developer software seed fund. |
 | **Haystack (`haystack.vc`)** | US (SF) | Pre-Seed | Rolling | **Wave 2** — High-signal SF pre-seed fund. |
@@ -407,10 +410,11 @@
 
 ### Heavy GTM
 
-#### Wave 1 (Active / Priority Now) (7)
+#### Wave 1 (Active / Priority Now) (8)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **CISO Network — Design Partner Program (`cisonetwork.com/for-founders`)** | US / Global Virtual | Enterprise Design-Partner GTM Engine | Rolling | **Wave 1 (`#1` GTM Engine)** — Built specifically to match early-stage security founders with enterprise CISOs. |
 | **Macrogrants** | Global / Remote | **0% Equity** · Fast Non-Dilutive Micro-Grant | Rolling | **Wave 1** — Fast-turnaround non-dilutive research/builder grant. |
 | **16VC Founder Grants 2027** | Global | Non-dilutive Founder Grant | 2027 Cycle | **Wave 1** — Clean founder grant track for early AI/technical builders. |
 | **DataTribe** | Hybrid (Maryland / Remote) | **$500,000–$2,000,000** Lead Seed (~15%–20%) | **Annual Challenge (Aug 20–Sep 20)** + **Rolling Studio** | Commercializing intelligence-grade cyber defense & US CISO access. |
@@ -419,10 +423,11 @@
 | **Startup Qatar (QDB)** | — | — | — | **Strong practical path.** Qatar is aggressively deploying sovereign capital into AI and cybersecurity infrastructure and actively recruits international founders to establish regional operations. Less crowded than Silicon Valley pools. |
 | **Team8 Cyber Platform** | Hybrid / Bespoke Studio (TLV / NY) | **$1,000,000–$2,500,000+** (~15%–20% venture creation) | **Continuous Rolling** (4–6 ventures/yr) | Fortune 100 CISO design partners; data-sovereign enterprise SOC. |
 
-#### Wave 2 (Secondary / Conditional / Next Cycle) (5)
+#### Wave 2 (Secondary / Conditional / Next Cycle) (6)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **886 Studios — 886 Launchpad (`886studios.com/launchpad`)** | Taipei, Taiwan / APAC | Studio / Launchpad | Cohort | **Wave 2 (`2★`)** — Conditional secondary APAC studio option. |
 | **Hub71 Access Program** | In-Person (Abu Dhabi, ADGM) | **AED 250K (~$68K)** SAFE + AED 250K subsidies (+ top-up) | **2 Batches / Year**<br>• Batch 1: **Feb 15 – Feb 28** | Direct access to Mubadala, ADQ, and sovereign UAE enterprise procurement. |
 | **Sanabil 500 MENA** | Hybrid (Riyadh + Remote) | **$100,000** (7.0% equity) | **2 Batches / Year**<br>• Batch 1: **Feb 20 – Mar 10** | Direct entry into Saudi enterprise market, Aramco, and PIF. |
 | **Startup Qatar Investment Program (QDB)** | Hybrid / Qatar Entity | Up to **$1.1M (START)** / **$5.5M (GROW)** | **Continuous Rolling** | Sovereign cloud integration & Gulf energy sector pilots. |
@@ -450,10 +455,11 @@
 
 ### Heavy GTM
 
-#### Wave 1 (Active / Priority Now) (7)
+#### Wave 1 (Active / Priority Now) (8)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **CISO Network — Design Partner Program (`cisonetwork.com/for-founders`)** | US / Global Virtual | Enterprise Design-Partner GTM Engine | Rolling | **Wave 1 (`#1` GTM Engine)** — Built specifically to match early-stage security founders with enterprise CISOs. |
 | **Macrogrants** | Global / Remote | **0% Equity** · Fast Non-Dilutive Micro-Grant | Rolling | **Wave 1** — Fast-turnaround non-dilutive research/builder grant. |
 | **16VC Founder Grants 2027** | Global | Non-dilutive Founder Grant | 2027 Cycle | **Wave 1** — Clean founder grant track for early AI/technical builders. |
 | **Nebius AI** | Global / Cloud | GPU Compute Credits (0% Equity) | Rolling | High-throughput GPU cluster credits for custom security embedding model training. |
@@ -462,10 +468,11 @@
 | **Microsoft for Startups Founders Hub** | 100% Virtual / Global | 0% Equity · Up to $150K Azure Credits | Rolling | Azure Container Apps, Sentinel & Defender XDR dev-test credits + co-sell path. |
 | **Neon Fund (`neon.fund`, MG Road, Bengaluru)** | — | **$100K – $500K** initial pre-seed/seed check (Note: the snippet's `$300K–$1.5M` range is slightly inflated) | — | **Strong Bengaluru-to-US enterprise cyber fit.** Ideal co-lead or syndicate check alongside US leads like Boldstart, Paladin, or Conviction Embed. |
 
-#### Wave 2 (Secondary / Conditional / Next Cycle) (2)
+#### Wave 2 (Secondary / Conditional / Next Cycle) (3)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **Future AGI Startup Program (`@FutureAGI_`)** | 100% Virtual / Global | **0% Equity** · **$6,000** platform credits + 6-mo Pro access | Rolling | **Wave 2** — AI evaluation/observability credits. |
 | **Google for Startups Cyber** | **Hybrid / Remote** (EU / US hubs) | **0% (Equity-Free)** (GCP credits + technical access) | 1–2/yr; Early March & Early Sept | — |
 | **Microsoft Pegasus / Foundry** | — | **$0 Cash** ($350k Azure Compute) / **0% (Equity-Free)** | Continuous Rolling Intake | Enterprise Cloud Scale Track · **No (Compute & co-sell credits)** · Working in-tenant MVP / Enterprise POC |
 
