@@ -1,6 +1,6 @@
 # Cognitive SOC (Interdict) — Master Global Funding, Fellowships, Grants & GTM Directory
 
-> **Total Deduplicated Programs:** **327** (`Wave 1`: **102** · `Wave 2`: **157** · `Vetted Exclusions`: **68**)
+> **Total Deduplicated Programs:** **334** (`Wave 1`: **102** · `Wave 2`: **163** · `Vetted Exclusions`: **69**)
 > **Structure:** Category (`Fellowships` · `Grants` · `VCs & Accelerators` · `Personal Ventures & Studios` · `Strategic GTM`) → **GTM Tier** (`Heavy GTM` vs. `Good GTM / Capital`) → **Wave** (`Wave 1` · `Wave 2` · `Vetted Exclusions`).
 
 ---
@@ -313,10 +313,16 @@
 | **Union Labs (`@UnionLabs`)** | — | **Pre-Seed**; **$500K–$2.5M** first checks[cite: 38] | — | — |
 | **YC W27** | — | — | On-time replies by Dec 11; late apps still read[cite: 31] | **Already Applied** |
 
-#### Wave 2 (Secondary / Conditional / Next Cycle) (59)
+#### Wave 2 (Secondary / Conditional / Next Cycle) (65)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **CRV (`crv.com`)** | US | **~$3M–$4.5M+** Seed | Rolling | **Wave 2 (`4★` Seed Watchlist)** — Enterprise/AI data infra; pitch after Orange Cyberdefense conversion. |
+| **NFX (`nfx.com`)** | US / Global | **~$250K** Pre-Seed / **$500K–$5M** Seed | Rolling (FAST track) | **Wave 2 (`3★` Conditional)** — Requires defensible network effects (Dual-RAG cross-tenant threat-intel). |
+| **Active Capital** | US (San Antonio) | Pre-Seed / Seed B2B SaaS | Rolling | **Wave 2** — Operator-led B2B SaaS & cloud infrastructure fund. |
+| **General Catalyst** | US / Global | Seed to Growth | Rolling (Warm intro) | **Wave 2** — Generalist mega-fund; best post-Delaware C-Corp & pilot traction. |
+| **First Round Capital** | US (SF / NYC) | Seed | Rolling (Warm intro) | **Wave 2** — Tier-1 institutional seed fund; requires warm intro & US entity. |
+| **Founders Fund** | US (SF) | Seed to Growth | Rolling (Warm intro) | **Wave 2** — Defense & frontier infra mega-fund; requires warm intro & traction. |
 | **Discipulus Ventures (`discipulusventures.com`)** | In-Person 2-wk residency (El Segundo, CA) | **$305,000 USD** investment | Cohort / Rolling | **Wave 2 (Conditional)** — Defense, industrial & national security; accepts international/pre-incorp founders, but requires 2 wks in-person in CA. |
 | **ellipsis Ventures (`ellipsis-venture.com`)** | EU / Global | Pre-Seed / Seed AI VC | Rolling | **Wave 2 (`4★` technical fit)** — Founded by ex-Google Assistant co-creator & ex-Apple/ETH AI researcher. |
 | **Venture Launch (Realist Lab, `venturelaunch.xyz`)** | US / Hybrid | Pre-Seed / Aspire & Empower tracks | Rolling | **Wave 2** — Early-stage founder launch program. |
@@ -377,10 +383,11 @@
 | **Speciale Invest** | Bengaluru | **$100,000–$500,000** | **Rolling** | Bengaluru deep-tech specialist backing novel ML/systems IP pre-revenue. |
 | **Y Combinator / a16z** | — | Pre-Seed **$500K–$1M** | — | — |
 
-#### Vetted Exclusions (Skip) (23)
+#### Vetted Exclusions (Skip) (24)
 
 | Program | Format / Hub | Direct Cash & Equity / Terms | Batches & Cutoff Dates | Core Focus & Interdict Fit |
 | :--- | :--- | :--- | :--- | :--- |
+| **NextView Ventures (`nextview.vc`)** | Boston / NYC | **$100K–$2M** Pre-Seed / Seed | Rolling | **Skip (`2★`)** — Strictly US & Canada everyday-life/B2B SaaS; no cyber/MSSP buyer network. |
 | **43North (`43north.org`)** | Buffalo, NY (Mandatory 1-yr relocation) | $1M Competition | Closed / Annual | **Skip** — Closed + requires 1-year physical relocation to Buffalo, NY. |
 | **HAX (`hax.co` / SOSV)** | Newark, NJ / Shenzhen (Hardware) | Pre-Seed Hardware | Rolling | **Skip** — Hardware/robotics accelerator, not cloud/enterprise SOC software. |
 | **Brickyard** | Chattanooga, TN (Mandatory relocation) | Pre-Seed | Rolling | **Skip** — Requires full-time physical relocation to Tennessee. |
