@@ -1,7 +1,7 @@
 # Gemini Chat Export
 
-- **Source:** https://gemini.google.com/share/0c580974e89e847f9aadf63ea3871d61?skid=55cf9247-bf2d-4b04-8585-36309b7bf50b
-- **Total Turns:** 317
+- **Source:** https://gemini.google.com/share/c0653f23e88f681ebd9e24d80c960504?skid=68b960cf-14a1-4625-97eb-d85e502939ac
+- **Total Turns:** 318
 
 ---
 
@@ -1172,7 +1172,7 @@ Here is a complete, plain-English breakdown of every phase a tech venture goes t
 
 So how many are credits and how many are direct cash
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T62P60k3lAosRA-WNGe-IgNY8Ad1SG8-pnwoLrde5x-iRpT5rdjwSipwD31Z85KbmKx73Oo6RmayoHkIbZv8vb1e2Xy_XJjPSkWvDM9rT6UBEdKzw-eptBZZH1vPWo4VqMKCFmyTEeFoaVG0ZGBBzYcyJSOjqHWXQPTRSIDNFR0MYcrmHln)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5911fjIMSU829M4xVNWF2ucAxT5XySt9JDORnoetd9dRgBuR2MbyLq2ci8tnv75zxOVKL92g4w-3j9ezfB9r9duZ-62_SWdgqaPGzyuorRfSrrcW0BfhtEvKgvQDXaFk7CgRCqt_ANqJqli0v3QTfFZhtE3GloTXdjdPwnCGs5jwL6SA2m)
 
 ### Gemini
 
@@ -1470,7 +1470,7 @@ No—while both award non-dilutive, equity-free cash (€5,000–€50,000 for N
 
 How aboout these ?
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7Awut2WV3QW73WNiVGDoeE8Mdln9I0VCp96vTLlxsxrTcPW9TfKJmxV0yAqSD4YYc9HAnHbUgIWhlXRAKzZBxg8wR5mjftt6L4SONdIASRsDpa_t8uMQm6RXqxlhmdg4r7znqd3RiS0TlhUc9BnSUzCHlC2Xd0pAajZpXGIiVFiX_46u-c)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4A9i13GG6I3S5QOcKyAIQ8CenSbnigeIATb4SkXXC77IKLhCHu-vsu61G77INLXcvVrAJfD_ltKmG4fv2RD08mRaNKhxDEf2-POr4qGOljUg1nBu5MXts8xRvfQKPpQILnWe5Mw7p2odgIvnRaHZv9roAq8d4TcRRKZ76N8QHeVad_uvM)
 
 ### Gemini
 
@@ -2145,7 +2145,7 @@ Make sure your **3-minute Loom video** is recorded and linked before you submit 
 
 How about this
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T50oTvCbn8kIolDjzNrdyG1OQrmCW6mIHpKvHaNoqfyHlqwhkN6GBQafEZ180tpAOoOlq8-4Xs0K0BUQH02YOFPHRq4Er5lv3Fpa8wzjXON1RV76PORVmde0Hdr7IB2kd2BE70f8QgWKKXuGdYDTLJB2QUEV5pOAQ8F9_ZLHengn6HXnNMv)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5wbxT2blURFjIWzMFMzZusRmzF8udlJmEmr0i2H2jWww3V42SdM9Z1E4j5BE7kKJW7WYcYEoMSYT5PQqpphKoqq8jAlqHO5CnQSlMkcGkDQsuaDZFd2FhfWGX6FuTplejUya8r-TGmmP058OsIr8aY5iabsVmwmf_bRPWdxru8uRBVnYvS)
 
 ### Gemini
 
@@ -2395,7 +2395,7 @@ SVV, UK and Ireland 👇
 
 How about this ?
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4f9a84tehnadlX7KG2c7qydb_DdV-y6jbYCGOqae8hzfGCDXLHllTCCY7x81eniJCWiQpT-_gGFANUzNiQcCddoV9KtvO3rmoEy4ZTi74DxIwo9qMuHoTc9YIdOx0PHpZOR6f_r3oFeJJQJcT1Dh47m01E4XPbk6tQS6uR6BWQ7tOEMpc)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6RAj-aRwQljDE2m6fL1YbFDtVcS49Xvw6t-nHntl54WICOA-96R_vX3c0SQxmulIWMT0rT3o-wI840tcNhRGJl1JF2sFQFATdrnrroenm_STxy4xTx8mU-nnXcG6MMYBl4WH8hoKfTLjtrApdfI4Dzj93jQzkzrBMKnff5iVwSQANDu65V)
 
 ### Gemini
 
@@ -2911,7 +2911,7 @@ Vestbee?
 
 ?
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7btsL5JQUG3y3JOimumpcUnq6lFWdgRe_8q87q6pw85AFTTxGJ1vQKCRgO8Bo9JQYuoULpMDHhpxRtpjlSzofW5xoqPINJy6luXg2Nji55BCx89VZzt1tj-sJtq0Tu1ykE4vUblVWk2D_4Pw2RJgIKhweX2BuCEZuNNeeMdQ7H1u0kS0Me)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T68SjgnKXUipr0EWpMJdeStpn2b7svMW5dSFLNvekYXBYO8aeDgxbkXVdUg25LZNXsbu79HPHW8MAX6HKYQrb26DQfUzAeQP-52eJK4aRzkypKYr6Wz6b2Dja3Jq7SiYGJubjexcqvOt2NsoMJjWRutUF8S0JG-Pqcfar-6HK2Cnp37r10)
 
 ### Gemini
 
@@ -2975,9 +2975,9 @@ Here are the exact rules for the **Newlab Founder Fellowship (2027 Cohort, Dec 1
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4oRHF7AqCXH8leEJJsj-_PeLqU0HK3MzsZZr43S07n7BSuLYup9h82WK4fUJiSeU4XiluWlNBUI4Vp_IsaKpRJqSTdkn8qonicr-ptP2OUtvQ1VFm0lh09RRq1r312uG1irsKw5ELAcBBAPowJyvHWPTlkXSEbwuL3einZpspTyBfWyqWo)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7kKRXaaUTL3Yfg-VXPZ_34KVrx-12T7RSL3d3ai8TQq3IhyvP8ROiFR9q7R5QlIlotbgYiu7Ua8STtoY27NLuUbPevHqkWoraR9sBxc7iv9cgxmcNVKGNAyyef1B2h71A4skLs7QBacs0R1na60mUwOo3cnphraTubjLK9L0k5Eh_jj-Cx)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7Ex5G3eEIPXI-wmgaxiGNbASNbhmHM84vw2cqrKon11W7-0Yp6uX-miEKTpvh470VqBjJWXow6lfl3xXT63Wo3OgpJid3hmmoSLJaNPtRcKML1RIDBJkNv5tUM1dtlX9Paq5Oknzh-PxsV7UYMwXoRMl9JsvKcre-kLgDTp6RxV4aMCqI_)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5Ui59HvIdOfuEf-5Dcrhzkj9duqVN4mjNQgCg4qlE18xoCEEg2hcO9XX9EgDAEr199f4vsS3wopo501Z-5VuSkFR5RFCKNrzKWzEfrBVHo4Om77ZLs4YgvHlt6WfgN97J_rTBZAW9kNCbznozyADMik-ANNHl7cyiVAro3fWTwdILz50cS)
 
 ### Gemini
 
@@ -3018,7 +3018,7 @@ If you want **Ascend**, **Vine Ventures**, and **Beta Boom** added into Section 
 
 ??
 
-[Attachment: •••••••••.17.10 AM.png](https://lh3.googleusercontent.com/gg/AATV_T5QyNqY3to4zNjQ_Q9jc1P-Oo0Dj5K1YGvWJj6Id-G2sqhlSmwagofq-ZTqy_1YH8nGGf9bvfHGxaYcD5GQCsnd8mMpLL6XKBB7vDbAIPJYYRBu2jja1x6D-4eV3SbC7Ki8gH4WDxu7wsSjEPSQ80ucduH40yPr2snIvmPHGdzoxx988jj-)
+[Attachment: •••••••••.17.10 AM.png](https://lh3.googleusercontent.com/gg/AATV_T7-PnMol6I2RdaxYt0LXrQ2dYIhZGuRZtBBKiiJOoaNStPmJpEfaVziGVhg9NQnLJmnajqITT5E7ipxFoHn6r_g29TOuCmK_iTC3D1WXviTLIuVUmiJhi3WX1gq-Tpa4voN3utyw82GFQhbtTUcfvfWfC7Hn_C9231imnLETQtiLa5-wnnz)
 
 ### Gemini
 
@@ -3064,7 +3064,7 @@ Allaince ?
 
 ?
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5KPWXgQSmwXGcFS7buFrUIxwNdoWqsGu7F9PkN3vMAaN94PWtGVB2Fr0FrsALRbHuxuq_E5D5EAZy3Mhs-vY2HnaZrbJKZcmkuvQLKwot1AZFyYEjIgpGrMzolmXp4zvlBYIsOxLvxFO2HzaNBAt0GI-UpQoZEm0cHoulRAcJl38UgnFAD)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6kDtFSc-iisAusVvorRIGZe2B1_ij1a2PgCkkILW5sLfjpixWGWTpsl5TFNZS_kkCXXDLGdMAAs3kgEuKMRXoVWb7y-IUXFM-RrPyZlSVAz9iAjnE8jxOz4c4a1DLilA9nNSsDmzvCr6EnkPv8jUqBGnjAr_hxLpgRXn5RKLPhP_ZHMoVl)
 
 ### Gemini
 
@@ -3218,7 +3218,7 @@ I have updated your consolidated directory by adding **Surge by Peak XV**, **Asc
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T40E7M7VxscNjw6TM8kUPddfuQUK-fh2HPG3LAM18yJKjfUlMBuo7kGvvT9EILGZxs0xmjHfbmAwxGinVn22cMp5853NWag9wUlQxtKOP0W0yNwzzQuoWZVsg2tLCfEpeyL-PqHo-7f4GU4FgA_5WU6IhD-UtIsx5PeKNiiNLqLxCnkmLQ)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6sLd3MB3m1XXs739z3UpPkI6QtsAntuZKU55C5LPMWaI-SDBV0U0R4a_-9q1dSASo8ishSE-mLZrM96BW_DwuzpQcTKxOfL1YV-6l7pq4kFyLr1361jnihBb2yp3qKnYxRKMcLnTiFIiE4-kCLXGvu-K1OACvZJq3H37lbgjMicdUU9Spu)
 
 ### Gemini
 
@@ -3238,9 +3238,9 @@ None of these belong in your startup directory—stay focused on **Afore Capital
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7aPvX-4HtkIhlzr9_46mWyGqLCUdwRAPwkSQ3xzd1Dkz1HZhxqj0UcdZivPCtaE8xcVy_s2alsBOksRbJmDHgXaB6qp9Y8gSo5TB5M7facLei0mKUmxroaTg2r2lTLcxCig6MRcjHsA7nJTAunZAfpH_vVDCckMNOCRVOk4ScNxbEklMs)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7Dk2JlUNPIIEIwZ9ZXGvAqscFBp4sdMp4N2a8qsHCHAncrByweuTdO-B-3o74GesqO2ouMnF8PEv6SK_mw9c_xVzwVYsv5U7dJ3h2oeThVt3-XmsfbDeGS1KKs4ZcRw1kJOi-HLAzQ16vkcMC2YsXda9WDWdfzgSyWwfWSyZn1RUiYn3Ps)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T45wq2p4yzR303YDs1JwuX5P8JUtgKCPhVvVLoGymqCa-hpNpH7VHJkhecD8jC_jvJVp56SAPt946Iv9ml7UcZIbzRr5M9tlVtL2VASAX3QFDMZOnRffvdfAgurpasH_dXLrKJJFvKu7GBnjRxb9GFfsYfVfcHa--KBGPpvBuD1rOI9d4vS)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4lP-iThaGQTYttPOXsrRmAfSmhy_nQubbP7wTI4aofsRp7t9e3lrvqcI-5LjjrDvkEuiMawD-OF0OvPMlmT07xCjEsF0uJLdN_rrg58FAG_Rl1WyqYLTGyNrsFOegeRI2SNGX4GqWkexYw-WFs8qiBHmlNHfXgUKkCB9klE2dxv5AST1HB)
 
 ### Gemini
 
@@ -3260,9 +3260,9 @@ Neither **Accel Atoms** nor **16vc** was in your directory PDF yet. Should I add
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4I0S4h7NRcbvmWg_-ArrkdYrKyV8m8TvrqjEJy3PcdUQ3Pd8H3QgduK2RSCUCCf8bysJLuJilns4Lg9nwAR9sdiMtZQxUfUY1x2bIhDFFvN36wA4uRKJP35AQ9fYPlV-RYKxoRviYZBYYfWHE1A2dh0MZ9pg6voHu7Tz0E0pCjdaxVbM6_)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7oSfBRZRq4dg-yOvlt-Vs-0Anmjv_JIdvOOMpv3gZiY4AwkUUdmFZ2mCLgSJcj9zlzDNG8K6f8PoWOGeVWg5bccH2Gd4vE6UbMppcvuTJSwLtsy9to3bFJ-yRH2zg-37foywyCH6rxooBt7Bc3zYR11A0QbEyoxxeSsZInawtLWbuUeHjw)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4XT4UbFIYSbVfnm6Ca2lniT0ZqdWRdFgkjweEWugj76iRj0EXpSRu-Ymr-Ce0HkdGivfmbh-1FLnFM5Cxds5x7ZayzL9zunYf9X0vR-y2UcqQz1uObSn8CFfqPMWxTqXSNHWTqTmzU9LdHS71jNZegQA1ORCpX6y7dzm_wktKKcdRL0y36)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5gJMnuh9T_oFVMs7heAXD898xTLsRYJFTmUY60T5MXlk_9Rl0qw4P0i-v5ztAyyElLUE3-Z2wqvqEnV8NyPWFGVKejMjLzch-wSumhn6x6Dnd4n7cUnVpNwJS6oX474_VlsXPyl8mtp5MMOHneWg1FVwip-q-ca6Wt4OK69rp2hgLsQg8v)
 
 ### Gemini
 
@@ -3428,7 +3428,7 @@ That framing proves you understand enterprise distribution leverage while keepin
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6K6MjzVy3htGK9ilClUIer-9JCirpBzlHEL2Qix5yOPQUaZxpb_zLmTeV0_4LXukjT-RsxMW3zQeS5NZ5ojDB62c2Czg56jSfypBkigBAG_tXLraBzgdUt51JA7uR5J-dcD9oUI66Lhk0zcTiwCOnBOdGOhJyDbSHJXYaC4WkzoTpK62k)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4ZAbE7OPtF3c9faVOdA9-ADhw2FLOFnbNgwiz85-g0st84Cayj04HfZaK7VD-iFFGtWQnEUoJlKHj7rB50OOMy40kaL8Ex4mgNqXeXNpwgr6fLkKbCOf7M0Frrf2n42wIJSYJGvv-G5ZFSRdhJsu74iPi8tIbPoduyB8a0kp5k4GqW5jsp)
 
 ### Gemini
 
@@ -3538,7 +3538,7 @@ Just checking if you want me to generate the updated PDF with those **11 new eli
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4fN1A3Betleo9ULvjqBgoJE4GzBLs2KftpAlar3BR674GrQBQEcompdS3CrsCq9hFYKHfJsXzjoczxPt0Gf2ZM1Z4E44obhL2dS1epDUJerlCBN5p0FY5vWBBewKG4xmUsvnHIdsmHnohlbSL2P5ybT-cQDA1cL7J-VqCVPw7QNlm57dao)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7ZRGiuoZNcCNpmQHVwN65vSVhoBo5F_XcIu2fEDk-4w-wHEig85z6z145mttueDk2pljX8diy1J9OqVZEzVE0WXP1sYLEjAyF4p8OMS22bxwce0UULZ5v1MwXIKKoGcSHpE4Rwq-0eJuKiXlyu3Nv9O0uKkBFTO9mi_8oDuBmNTx68dGl2)
 
 ### Gemini
 
@@ -3565,7 +3565,7 @@ Just checking if you want me to generate the updated PDF with those **11 new eli
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T66bfLqLGPF-RU0N_nUJAkQUCkXwTw-tRxVFtjHlJh8hfM9U-vCLPUxxJCp_9rdcAuRBaCLiHC9xTHoKBOMqTcphOGC3y9fpGwPr0Mx2uoCaNoRCmcHg-oRLcHf_ta2MYRIdpXo3e1_rsoAa17Y5u8DctmoT2yIcC_pjphgP9-NTv7HJgde)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4sB_aqcfvu3dS5vA8g-ZwV0-o41rD_oqkRWLY4cOhRTk3n1LWenUDFAzaKPqRYj4cJU8NA5cNUnTXKOAUm1y9PVoMkrQWn65neuEVWslOywCJsE3bvUTxoE34MczbJPM-WYggFBJ1MTgmcq74PQoCcmOUCvL4_AzgHHw6jwBnQtepW0iTf)
 
 ### Gemini
 
@@ -3589,7 +3589,7 @@ Just checking if you want me to generate the updated PDF with those **11 new eli
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4OLt_kU0W2stgKHLLIVoF5nb1rCuzcmRjUAXNrFkEuueyeNl5RMuzdloZx3-gQyBCq2_M7VjzP5BYN9HNb2znAi7ngK08xdimyx8hlCw9x-WN1nS75r74XP-o1I5XyuaDCjsLZOttqqf1aXjBmj0g4F0DmAnZHzwcq4u-qfduv6O1gLU0)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5Rss7dubE__axVJ0hPqCR-_CpqAnZygUPZxC1vWLpLwkcg8B04nX1cEPMHAMDwgWdxWjNlFKo98jsxqu0S354LUHLi4Ec6ob0QfaO8iQlovxeU-vdSJqRR0FTFG9A7LaJINF9LTndVxlxuThGR5sWYUCDNRF56wBaEMpU8MSo7ab7vdBY)
 
 ### Gemini
 
@@ -3607,7 +3607,7 @@ For full details on the game-engine eligibility rules, you can watch the [$50K f
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7GkdqJj4akUpz1Ue5i21scjT5okRNlK-RotRTYWD2H3-9CNn7npdyrVLBc858uLFdti9n89l99QUyJxS2GoeurWiGW5z_EAZV5mn2cf1scei1rZNbM4tKF5g-6emOXPrcsSLIOlpYasr7NbRnjhQEvpfr6FmHJb2Um2Rm28hHMmQXAV37N)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7wNwQZ2MxHk1DswndCgIq-mvSdcNPqIxY8vXgd2PrdBiMXS5eM0WqUpC5QOvtNeyOvcO3vy9TvFzoYj6zbHEp5J007uNjvw5Wwe3WFRYL1T16xdY0Nzjf7HvcrVc44EWOG5SEercAMFojqtaGFkDAjinEeMzJSaK2tX6CAGNv2of7Hi82Q)
 
 ### Gemini
 
@@ -3816,25 +3816,25 @@ Want to start drafting the **Together AI Studio** or **Greylock Edge** pitch not
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4vc9_nW3K9bB4OKu_BSGmLlZQH6A88W52uZ1fa9h4VUFUL1bQDA7UaayqknGqTFD0mXhez2eKCGSdd9ECJKQw4EOcY80u-fOVOnznxmqZtxTFiGX_KWU0S1zWDmNIoH2djFYO7NR4lpgPuFEsQ4fJYZgeE79Bk3rRSeUjt5busqud174PV)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6PXKDpTJPzpdUkvY1WSKxRu041ZZsjnmQvKNhfxgqiLgtI5-HvHVb30AZ4FsixmKkYzAIdm2LaPgwkwkvz0mTRSkuMTHOGj3SuCzkSWKLoSnzrOFtM-TrP-IPk2bIpE09jL2lIdg4DcfQjtUh33OLYk2dGq-4bs95LcY1DftARx3Ref1sZ)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T77547sw6yz3FsAzrAkkXtuCy8MlKQ_KLF-KsN9hLvkiCIkujf49Vf6vTF1QmtXtIEhwxhZAMGhPbboReleaAuM98Y4_Qlat9Xj3J-kNKPP9c26uTwnRKkDmXRAu8gZjPNmiOC2i1_n1ChFc7drXlGpeMGbGJy2Pf1oXJDDQj5eiuH-plc)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5mQTQUZ_7h3IXdvl1TBTAJilxW6LHA5GQpLm16LIct3Bz5IK9Ds99T7Ofm6HZvacU064yJCrAKK7MKA9Y3mLzDrL2NfXj1Tgp6sdxIGFgZ3hg6-TxkZUj4GpwGNdDL6Sy2UVFb7jxDzbj7w3d4X8zmlfLzKewc29iWfUtM8Hdu4tq4bp59)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4RVdmKQxkPzdNy9O5QjOXnkOA_n2VAYBvKVthLgfbQusC9Z_vUwJSa7vnwqTmahR8PpWOE8J43yyNLX4cELpoAvBQR1Zlt-fTp-25390OnyASHIBULuFXOhIlMXLM2YTeJv6vZDngYrl1KcSd0VP6ztySkUKDNJtzHYjmYG6Fxd-w2HGv-)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5Gq30XE6xBclYSTDZCQVQu_aNKVod-8NCyIfOBfKG6U-Y0Pibk9e6EO9mon4stAR0f2sr9Hj8kR4xKKO7yh3wGXQP3fxNvLreibL7nu9bksNxa6J47u46-SBfy9UBsXazqSlJq8F-zC874TSfh2FndumiMFLWMDI_VdDtXsijfFOkUZb-_)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4wSH8-PSrddUHBVD5hwUvuej3Jv8V9ynvDfiAv7AjOUpQMMtYhtqjuMmHX8hDb_qCefMJMehZrPKBbm6WH1F9jmUdLoMfP5lfk8_Z6iYW4slqoNxk0rMRiLCcJ6Jf9Pnrc6xcqlgxTBCWZFvRBB3JemSBawoleLEp-08LB0c4I7UbM5vSQ)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4aykk35YWNgUWo10H8_dnQW5_6VXH1ba-yp5DMkHf7gGk2Riypa5WP2IkQqe0vZbnD6OWhbUw4PeEFQh3f_CdZFqNiFgaJ4dycmXVvYAnqnh7KWKmuZgQN8_tiEI2gC4kD4I7Swuk5PYMvIyA04OT5Hxdo5oPS0A39su09talHzDHbAQnl)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6cOqNmdqHscS_ta_PiPlReiTZ3BWUNqcvOEK5Tj0qyHLD9hnH5hgKfBIxr_LarDRzmnLAYZioq20czAU-v6c1LBfHe-Pdw-tWrgIrZPyT-5zqN8yXBSHlpuLnwV4Gguzrjko4BNIyvMXJPnR_pMPw1sxAmqeIit70IaBDCkttG0lGpWYtG)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4cigL9K6sTeSLY0h94xBsAqORG2tgz1LP0zOUpP-7vMctUBBBcTK2HrfOERUBnI177bQwUozMC6gb7ivBzr-j4nYmrzdYpanQxKXpbndwr_3V20NjUWLC3Q18XJriswWUhnnJ1n_5cgWB39rklnBmCuvCpGYkj9X2UqDFEpsA18FPIUt8H)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6EBUzXd8l_E_WWjPICOAa3CC8Af6OJrDBGayLQ6G69_D_zrXw5dWJMZ67j46d2Q0sQmkF1o0_pJ9lCUijooyBN_G6RN0dBatIHi7JQhioqwVm71kj-rh1CN0LEX_mTN2QLykfKJph0QoZgghVu8bctEz2S-z8vjhDD2nw0mLxkyumKm3kg)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4vMWhYaFbGvQp9HtojhAjbPRO5QQrLa7a4IQqJvlO2VtlbkZk102E6vLEvADBWvFzbmZQN8e2N60vvvOgVt99tuh8_NYT1wxkHdSPK-3aPwCtoJP4jbIO8dAQX-dn60Ywowrn7KaZUDwOgFcM0PcJJdsOQojJAnlD5KXmNN0QTCtv5uygD)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5Hjt7YcRVrzBrJfy23JKWb6lWpa6aTV8TIT1ze4vrdg0HRFWT77T8sq6UgoRS-URip78LD3A-oNIbsto5OvvkGSQAC0fnc-twydG-Y78AD4nm7aitgdCAuZg8izfImUKYu8QEvQVJmBCfszpzS6onWG2MNpasfziVlOwH9QHokEck4qzuv)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6KyAgzTPXz6kUPbpOr5T_wOyMlyJMqtZMbflq8DJox4P9V7cJEi5VJeXGWL1wjsdcNmtHGq_Bywv0ghmTuslzYsbmZ9HNcfP8z2mnLRbzq-7brAYw1y2J0luiYze4b2rwDuxlorUT6KMhljHaB4uMRcrZq2HjPKs9qCaCNZRsMP954tzRr)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4W2pYKaMG_zMmyfRLg4mNYBoJVHWYqF3JTMK59o3lLPHwfM_jfqc8l4VuvBoKXaRVAf2JKg4XjNDpUyPy_S1mL2pi3wQGh93LEptsDPo1ohJMVmPUupaSOEyz5hIPGsjd90u1tT937IGkCcKNgh3JHH7mAP3tWpTlPe14Ajaz36y5ee3zQ)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5CDnkY_QBgLCS8DlsJAjqU8nxhtw5s2qic5vNJb5zWq99eQ5dJx8OQMxXiWKw-AvsF1PiDXFhJtngi7hZ9khXMTSSMOcc9BIB1wTajp3Kb0WJQ6NAMc703j5ka-7pvH_nDda4w4HdknUvCluIJ0hqgKIpd_6RByj6zjpaaEHoIIcvTI9IS)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T65gyKyvrRzI3UFCi8N4IR187_1ZOsTlix592svxi0sMpDZKuH1y4rFSeBdvfyuWb9LRQEf5fVWzDUa9-jv4z_zTK6zbBPtcezowFcLcr5JyyNSlmL6CcPvMeZKlQIKqI0lQJEQuPKhYAc5C1LLC-BDZ1n3hrmVbi7Agu5lWK66-EOwrs9J)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7BwhUU9ByFMrcLr4HKAbhmZbwETCjfBk8pZ2vZIjwFoXp0Eztsf4oRyPcutoWwjV-mhiWNMTdJLaYuLtrBJEMCv1ga0hKON-YofUZ5sbEht1Ia_OR8hqjH3QEK8cgrq3OAWuEmQrW2wBIUVCLR-Qy_wuAdkGMFDeNg1vIfMu769ywKmGU6)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T492e7ybCWkxpb3esX6q9dGL85JgFI97PleznhGPde8oIz4JVfHFjqO8UeQXN88jqPvwXXpFgQLGVqUEKc1Eeo8wrgaVMynCNx4-zE22X3kQb1FAY_m-Oc0T4eivtFZuPUGC0R6RH3pbKta9CFtxTcdbYW1aQQGbQFsLGLE5VQ_Y1TLLAKZ)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6BxOmHZHzt2f-BkyOCYlVl_qoy7h1RGvCdRG60CUj4cDna9hMPwgxdQyUdIVnLf4ZWL_4KJqgjw6w4W_qkU18q6lJzcmtLXdup_Xl7jniMgnxm6vGAoAfj56GKrPknyoMDO-Sn3aKcyWpdhUsHrdBNtZcl6yiic6yZIA8Fxx1gjm1loK3x)
 
 ### Gemini
 
@@ -3874,25 +3874,25 @@ Out of the **10 screenshots** you just shared, **only 2 items** are worth consid
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T52bb1qxXPxXqN4YQfVINEXHTLYp9tstMgIcvn4L2C2K9scCgwQFZvDEhwel0QFybJx-1B7wpyhjOgK9EXQ0OfOZoro8M4Cm1G3unfRKtvq6gLMwP1UaFJnoifYzSY3SegUJeMpaLFN4LrzTITkvSOUdVssBYcf8rkgur-i0AzzofSu9zGC)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6-gjdjhbgD_OrOUavhcSCpyF0p5J4c6Y6ri0rtQfOEZSY4qCe5exHOGf8tGHVEShXxCm0aD3n14lFFDV9yXgPu99ZIQJgsqDVQ3MWcYDCOYrzdcs4nv2dBsmgo68NFzxzi2jNe3Zksh3L70lS-K_EtZxk2Yf4Gfd8jEDSZtFMNVlOkLgkT)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5nLVaoAHbg2lJm5tUQLxhCTgAg4j4vi9hJXxzJrexS-gh7O4M_rKGLubKAtnJjk8rZiCQZ7WtgNEjeiXFlFV44odbvFDRYjSZguGpMOUiU8b35ow8sBk0fjbCaadT1mlvf8B66coWykYAcMKQDr8ueOgBZJZUSQezo8U18zW-48GFkGig)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4C9WJty_NkLUzZTg2xhGOE0L6ESq_yMgP4YFsasBRiL7Rxy_Erck3uicwypxsdKzaiHI-IxxxzuNDL6P-Uz0slhKEa12hqP8oW2Hn0V5PRmNoo9W0qTLuIsAG_ThwXGoQMQkJfPNaorS7U3AiQ7NoGhwbpolt9Y5TXMtRKxcAWCu4qHa0f)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6El4ycJ91bHG-3CIeOFGig4MGi3Au1uyXKPUpJSX1lXJugelncindftrRIFU5Yjplzynvdjg--hXrWE5fHBPMRzevf4C3k_E-7e7Lvhcuw93mG0SYcFsw1w5rvyuaqHLJkJg4hQOPHPYa-q9a4NE-kgFHbZ4gZUA4pM9otLfgQBZ1ibeXS)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5YgTPQqhFCYTw1HN-wXBQfBif0Du9bJxFr86r0zImiJGMQCQu3I3TWzsyb_1fQFxwMt4kPE2Z32X95El1nqP3k3ckM3bABFxGJSmE2LQCkD_T9CyN3c6X44_kPlpG0iXkvx4taRrGDDDTWtLZ04crwfrFYFFnRpMTZIP-UR__ZJXMkqhU1)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5LTK_86_opI38vZLn9GXjlWVZc49MxqNUg4S_ZJ2y4ePpXcKNsOvTROFBKXzrRPZSTcxgXjrvXs-BCXk9X4Jv1fRX-hqBGGXQEGN0RqxD3EQHQb7f5yfKE0dGLEbxbVbo6Y02ryLuyPZZ5PVChmNgSLG3-KFxlDmGbZy8De1CEkeDoIKbO)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5PBv1GU9cJf5Ef56RyMf1zEec50gzW9Bw8tSU57pMDwYh8hfkCtdY__bGzEgEr3I3pTx6nkJaYyMc8um_BGUd-ASyY-5q7dtRNbkt5E1qeEjZIxqA_sDjH4Y85JCA8JCJqlHAMhLW-03CYaT94EZVUWvGQ4WxpHPB8UxXcW7aEiwYQKfK9)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T76EsznmVI8py2fcSz1HcIvOtGqkw_ZIktljTMFAD6n6jgjmiXkS5cB_-FIQ9WGmhbXokmSx1AZm44kmfUR__6K8V70U0Bg6DeJZcQDrPLW_r95JowjI8dAlf2xJfwa31UciMY_dLhau6bm3gBhZkPESuUCXJ_AXiPzlQ0hdXFc9tTznkY)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7q-d93v9P_Wi1wZHjzbyU9rGbmydRc50vaFyTUPF5QnYBuNcyKDc0D3qmSUb6fMdsZxBsFXE35-nyzt73l6CvEBBE-YT9Axu0PTvlxpCwXqwfk4wrBA0ChCQ5zaiMCTGfGVux_MZlbpFLnz5tmpZuC3rj4h5AFuG0n7-IUEdUz9f8fXMo0)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4IQAfsZ2srcOb-fFFgTXzPApVCOYVZIbSq85IaD5XWiPw-IutTy_KEZPAsSSK-JlZwFQSJPg4OwkKU4xxCkwxEYTFdq-rygFmTg6Kdq-hCEaOTeiNhSdvhzTCObF6CyLILuKH9EEEaeQRQHeg5tGEOliL3KWUdGANdYHq6BXZQ79WMOQpZ)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T63ckeBbyZSnFmLn2XxLJ0QihLMUOYGUxyBLWW9r3fOcV1XOZAbXULsvVm6QZVLXL2oAxsOf6kPmDRL1WvKEd1lttg3MV3SEAHQss4IStADx5i9zhQdjqAqjAeh9JH8ofzTO0cpKXKxTbypQ1-5A2t6S5yup15cJyWI9Dx-On1lgMONOfYK)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6RNjL-5RLWh4E4xepVBn8LGm7pKksZTiI0-nw05eXY9Z7rEckqObUCI9VJNxMkhoen1l6_tgTZv7-kBdOQxY3rz11UDlLLRqbYSh2XB3IVNjHg49xkaWq6KApz0faYP6WObjceQeUQHOecgRmzFi3opQmVnbcEC9J2r3jbUsXi7vnbJmI)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5ppS6Cec-s9bchlLtS0mD1IAZDKmsAwRJ89x2Z13njCYrnUgHz9RYmgXM7VLTgHZ75_KuskU6snVHgEXkd7jRaibBc2JRDHIBc84Lp-OFuXTag3wctjRMShXJv9kUiLCIMZ84Qy0g6qqiNSkWr4ahUElVUvM09Bp8pV6ZlwmEhqcVlFD4g)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5GG-R0z2_8FX-mG68jNqV-ecQ1cXgmooS8SJA_BFSADrHVn9_6Eq-cBWLd-9hgnkeYwi0N0B5exAeVRwZQvxbhVn6i0dN0cehIGKQBRUrOH_L6dwgc7wq5liNV6vdGKMrBoWAmlomavhnj3Q6-U7nwNVEdtomWLm83GTwjJEBqqamTAG0)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4_9Q8NJutOFYU04GgMkfznqKU2qpG6nvXrlAv8ilkSihh8bRBjmGw1W6pHaIWdFhFNMiWhCZlY4QAO8sstzYcRXRTq_rUtGeUB9tWIjUxqhf4gn6AKMRcwuJadH5TQ2vk2UoSGL5ZWCIG6D-64MvDgwb7pOQBSBuMnRzhuA5GqcNFFgOtP)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5QeRngQtlEzBIgC4mZ_ZW1f0cx-T_zrYYOGU28PvZSgQrSRcn9C8D9OF5qzoMWbi0ywybqwDTJoXgPcLuOqkoArYxzrhUhFaDL-f6cdRc8HAYBnKE5setObLhFiBdRfcAkeY6bHG0ERGSowwaM2T9GRH1XAzYZt44bmL32ZLFTo-hDOH6v)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4p2BDcEdXk99qz17n6aW46_JlzydrGcfMcuKLFlre-N8sj6VAwT80pux-pmGvT4JaweKACHYfeKmISYm2nbzm-nd5edAR49RC59vhs6pJ3z8uHSnb4DFfFpFmmPt_q6JRB9kzQTpIP67nLAApAyp7svyKt4eHMWiRhDv0HUR7TdKQ_Z-eu)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7mAf-OkdvIsoZUm0arCRyxnEHWpegUxt6UYk4RyDnQFQoCh_bmDArSAYukGUgSt3ZwCmlwX6NDrtONC_b_b-qchccSPktSOl_te12588YhtsLsfLBowGpoHBxE69r_0sMyTJonMmLjzvt1TiVNPVWWhuV2kGEwcZaV8BKIbLbQ2E1u7EY)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4i_jzQ-FmN9lglozwy4C1uhtYXfNNRDegKcmhMhrKXXEIsledyiBFP5uKSsD_MxGekV9Hg65SkL7sSDZhbk19iUkd7D-Qx9dMkcLnWsRigtXZYeNhZaCsazxpdhUeKYhRjGmrdQ_1iNigxduAx5lOmyI8ygqKBonJDMqd-cKUAt05PYuPy)
 
 ### Gemini
 
@@ -3927,25 +3927,25 @@ None of these replace or outrank your core GTM and funding pipeline (**Afore Cap
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5ocgD_Jgr4aZuwnc1UtAqljRpFqtQ-ZiPHGLC1Er-FllcrMiodJoCfNw0UgjUUMKkiA3i4pYEQfaroeVBAiRkK-h4pAXUKMJkZByKXJcRVAOXTKTHiwYS0JTrVG422i7IsY6PfANQKCQ8m4C6JxJg2L2kwerXsoai1y0QVxAzhbNBbUaQ6)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6ImlMUuyATBqg9uWEqnG5lEjLMRZKHTRrVhQeTuHEz8Y8Thb8qOxQ109407C1v95cZHyYxZ-9vT4ChfQgcNjczMb5b-kDMhBjb8fRDFan1898Bn517kOjZx53bcmw0-AA8ki7M67nvwlI6AGIpUqjjFNTyLRlwmlTW0N8VPUpn7K9P4wKK)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6MRoLcmXK9_bTB3bMKDJCgRutXPD1py1IpNsi4vJ7UwryIBF5z5kRcmvH7orR6NsGncrGwMtKS1-LAcOphQv47hwTx3h-xZoxKNUF323YEoXc8LlMWN_2oJvEmsiOaucAmfTz40l8oi3BzmVybHMy7FWbqQlTIhDIwORDA0i6fPkyr4E2_)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5BwQnHvA4xvOoTXj9LwT-AdDK7JLDFmZWEnAncOIOyROJONjIvpzY20Kp8mH3VVF7wq42wUxiEg37g-lVr2HLFZMq7QMxlgdHcMO-_zD5JNkdzA-zd12Wu_Qzfu3uToiHGCYlYneV8fLNJc6n1DU4AV4IzKrA3bbOyCscsVCB7)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4RBdXhjwOVn8vb20vvxfmYgut1RXibOyFLKqxYEFVmZ7Rqj-lo8adTims7nqX1otNUlmPEBxBEhyNdCcr1n2jcjeQ0R27KxrYg2SX0dnHAmu6GD85ZMHp6uZlZ31fhfCcvzL4cLUyOXVdTpC70vrG9VsaJDMIlMA8ABRd0cfeReIuAb0no)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6gj-JWaXgq3CpLFOW8Ew3Y35CMirvGSY1cO5yyX1OHruJpReQnmkavCv0GTMJvExOal9iee1oHvgEuNAfBLPqQnYsDcBVx22TukbNulrPQS3ObmYkmwDYEBJ1IJhGnR5EV78bZ9uopGwP1dNuJGsGExJyWcZiuo5qbSjc3_yY60QpOZMl_)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4OuGI5A6rTw1HfOXMkuO_mW6D6HDSgH7o9Pzzlfj0uoKNnBqOMLxRfQ9lXGJbwOi-hYSNmWbg-owIEUan3979Xp17OyKKriOmbi5e_syaUAfhEFpkWR1W5_OcQ7XPNZdNzY08a1d_ZtgeeYPOIqKZarV7OhIrQFkASP18xdAz5hLw8-o4)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T51tMzO9oSZfKd_QiUvL068RQEnxAczY0x28-wFue-sXnbAW7NIadi092NGJFJ-lXgVlG8nCw7YiyM81biaW-Ke7hn3bNs3112RAbgfGFl4PM7rKL1NvjE9rF1ucYxjnAoph4oSbeyHKW_uCDSqj5bA7dROPXvy-VZi4fKN_Fwb4ug6VT53)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5XKBgfM4i-4Nu_bZ73NBT49-yp7KUnkgceWnaLcHpZrMPy3utk9GXXvmXTKMdJhDC7zW89-cQomJ3s63z0AFvJjWQobM8MULpivrpz2-tYoImSd9T2BRQ-txFYMjpW6M9YlPwuux0VeRc9J8VU8OdskfeUvO4-eLQ6viLpYD-C9OT5RPE)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T65La6R7SrLKVzHgJfZMyL8j1BJZ4YgMWg9xwi7TZgLDrMztTKZsFT9D4nXmtS-CKPMammRfxcSjdPOgt5LSuqa5Zkb8Xcxg_MaDZJpgqk8G-Asizmz9rYMhIDW6ryqIJKSuDJEMPJWY-pj9bbykbrpXW3vMMZC1pvNXXJ5LUpaXzzK45HE)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6dyjRpPIgT_9ucvYePJXKYjKL0j2FevwbvPSYGfrDZz_N5u1aMGUOPUdKaEqHyUOYdDb93nJACHneT60PmHPeru0EKjtIRM6xqs_azW_ec4Q3Ykq_wr71x-ZtBiBOa9gnlUVIHBcbBHvBGzyA_1EB_gcYedunkltetvErhSEuDvUxzm79Y)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7LH8Vj_tUEhjKPJ1dmhuyqYfylBjKjtNYUSVg9w1WIB47EpV_lYA2UNPZBnGvtKMfDzk7tCID9MUPOzx34te9FIbOOODm2c6mSpvdgBDOm7hLB1ya1wCBK-DFulnoUOoivCLQuuFGQMitIbd0aYQxQu3vYfuZYUaxf5wVE5LAaEJ9ywUCa)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T685nbNQEKPkCgfz39vVyEYUnb9clZP2npEdg7Q0xN4qOpRTNjS5nlrDmJ8zSGZ1EQJTxCVsDEwBDAqzyUN6MQKCHGNZApHWi4E1BLOuGd7L9WBkhCqSjk5ZC8WlHNAdh11Hbbq_2hupGp6PsPBppnlupD9WNbW6zG8y8zL-OKJRd1zFUU)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4SN746NEBtbWcAiBwnGgIfk-vqkPPchXyML7xXQxew9Ke_mkN0-qVdEJnQW8rFas685ABCVzTpSfmGgqSwVEbnRQnrTcF4JZDgiE--5U0zxd09VSK0lM8H5lTqoZxuuNPv25xs8i_UaPUfv5HODL2P1XncCUc6-QH5_rzxL6QSbMIXOo6B)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5Hqe50-h5hmUZpMnJK2md7MgufhyDYRlNcguWvALtgdI-DWn37V5fic7mXgFAf4z43eEFmGr2AXPQQtJ_zCg-8MJigeu-hh1Pxlxaj7RsB1urQA9Qk3kwBFXmk5mszQCkKgLOPfC3bsMAZSkstWFWcHtMF4vZrbGK-goFPAiRNLgHOwKef)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5AOJ_4110W9kmruqIIRNjDdUHrO1fcyG3y3NWcLhUu1KKPGVQ3YhcJ0TH8tKWBj0UZqnnvbcSxT00nHovEa7dNHDvV5LqPY6yDOX5wd6GBlK5x66TvLBMsId9Uj2Zul1nMaOPwxtofQCXvYKt5zQcYLQMUfHYcsLzNkbF_ppj2GKJUaIs)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4i-ntqhCTopIANpsrA7MvkFvYOq6HX-Kxul09XUjlrE79Om-0eviayW9NnC3wEWDbA0aK4d_9vDY-BWPhFwr8NKoggZ1xBcncy8o4BNPN1-ihbXrxfPvk29WuiLhoyaf91i7axWoi1Qtd3NU3mjsHj8ryp4kh24qJTJIlheZ_77r1xVfCN)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4UK1KG0b3glF21jpNqBL4jogMvenuRLKZGLUzGG58iUUy6gpXBcK_CF1YgNgIXRqwcAnwYOxI8u9oNvnNKsC98Xhcvi-PglfYADUi2znO0aWOVbnUeBEzRrqckSZTvkszdx_F4fswXy9J1RmSsqvrkWoZo_akAXlYIUtHYrBoByOm5mPJI)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7WLhBcykgQHe0mcpDf8gwXTeofU6kSwXs8D9kJwsfCwbVxC2PsAMSKWID4puosHF3IGUqX7xt0Iw2lMdfbrrwqdwyzPLxVSVhl7sIc3dhffdKC5mtd56rO4Rh-CtFV7JK7R0jEIdA2jsSo2hpxb_TUuC4kjrje-UND9jT598SyViw_fGb9)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4T7ghBXnTKg7HlAhXJ_JlKQS9tAYNsDObx9DDzR2aDVSzj7oyAHr6Kf0rxdEzDHl9e4KH1a2lJg03xudb4xGn1JvqqtMf3s2FK8nu_ea3gmnw2lfnN6qIOV3aFCUkkc4lzDl9TYWchI1vpwpq_hOQi88QiXb6Ye8QMU4wYHV4JGs6zlZ_3)
 
 ### Gemini
 
@@ -3981,21 +3981,21 @@ The only actionable additions from this batch are **8VC** and **Silent Ventures*
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T68s2oxqgBV8TTQ2h6o5ViP3DTVmsxruSMwmUENAFJCwkPX6nVidc7uvCKneP0JpdiWV3cDv0q3IhGVJX2_xOca8--mjjy4v4kq7LJbZVsQqDH7WQO5JDTCdOWzTRpIBufPO8JBBWAfcLlyGGtJ1g3mkzMuTGuGXgC_nrfnn4vQeRWXk8E)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4fnGkUeIpbPpQHbjAX_q6G9ksEE_yEV1WD3Ujw6xTE99G1ugGbqzlm219trDX97OdljTjxktDU2fDn9FyYT3VIQbXzAQ7F0kd1vr40gvgrcfbCsgJSN8CoEEwCJSmuImXFsuJceD2llc9dqyaAMWSm0lvnp6R2hmkIQrOKdN6bHDvaBKY)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6mU0X6VOItaMcQmDMgC7TgqNJhRFY5VAxBi_z_YGoZGuUWkMj1uIX4dwjSeMkJ2BvHyTiTbDyz8WNtEV4ZWb4jFkg73pcWMuSBSh_WwRoopo0eS5vBxje1ZEx5B-Qld0yz7E4ARjKD6WBeEg7gY3vAfACgSYNAitBtw605SDQpAWp_ibdQ)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4o3rADlk5tVelr8dIKCCEggXiz4RHJ22itHKKceqH72rK_yBOoQhww8IZqexS3UYDlMfB_i-Lzlm-6uJrWjzqEVoio1JiRBhYBX6sQteFIjkJmLWR5Z8_v1mDquWXdBa_F8b980Mf1DogClCrUm7is74crjP9Kqpyqdw9yugYBwbC7D1QO)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7zCVaQA6ZXoqoVn-4tqEr1OZU8glwnDFUZbvfw13pqFcOR33LyLIlyg-q6wnh_GrPUCk9FaZl8CEeOlP8Zq93qrcIvSV1paAxi6mAe9MQmk_PWBKrngbS3OP7Do6-Ot_m6m1nJZD0tMUUuWRQlZTk3ApLPJAcflnFWuRg8Z8CE0p0mzuBL)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4oTvZO_uP_kfy5yjfLj6xv3ZV5ezsRY4XpqCvFSIq1C7hjp-84F7qlKrk8umOlDOHGmrk-W5WVrjNYjHgikhTxlSXuQ4FX07A2CGiyt2yGUUnRQnRRsNhR8wiNY3Asber39eAgaeaL08jQSr-KrFyJ0522z59l_rjp1y8cO2tRTgeTliuv)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6dOtiOjc6Mdy8hen3elbNMHWFwNUjNSGrIToZXKxnFGiav2qpau0gXnin6l24VWY0Z4Ai884xFaiYFAmS6PHMzkVthF4_6D08MxawGv5w9nLlcPSbfomIWnDHJh4_qnxBgABaM-ktKsAteGBPGMe17HPTD_ff5EcAzG2ENzTBzkJcsa70J)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6P77xbb8bHN5vtji-MaeNJOLC6rMZZtWQdgS8ClC-JmGdVOWMuSqCYr6DVGlQh_mLhoxvcQ2hvJhnELc3kXfROB5W2sBCVTmzTl4skmd19-W13Gl72cwbyrmF2bflhJdYRhj17aoyKBnBYwKYjGTGg9ydKldpNNtavzA0qAW56gEufVFMH)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6ELbU-yNmxJ-Amg6jXnrChGuO6b8NITtoM9MVsx8LOB39PpSQ650p8B3KT6tc09brD1RRONjp-oMU3fdKZp9rTXJkuFarRIdx05Fx776_v_ideWgK0HZWJ2esx-Dz2l5xDRGnpiMF_NISxlcwXBIJW72isNQURyOcGUvYJRsqUEFvbaL4)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4_Wz5kJOgy29BWcn8XMAYuzK2LJKITPK2bf2sKjNuNA-6qUeqNgHs9cgMj-SzMymZI-X-a62M4lVCK-daxrGYl7B_Lib7GWJsi3Csc6cUCTCc4jStq6R1_Yvt0AOn7i4wKsW2U8n_OaNqfjEyZl4Kx76oyAF4cruw6wZ4eWqy3c9Jp1q0)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6p-PkGNspzoWOCDhA-zYBgkp61Z-vwve-CyFzWVSCOwPXLhsByNHe3eOwGWVXu4ObZP8KRhzBVUoh2p1Y-tcwWVExgJWWf0-rUIPGxQCzrqH0eu5GkFa5JDvSzSnm23o4oubXh16-0mv6u_0iRbbOW4mCCj10eqneSAPuvYuZPvziLdlU)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4PskE0QP6Ce8QXsP0wHHEjhL_oA8DXM_IgaZfHN07Ia9nnDZ7Xjbtsto5OBK8s42zOcQHRYX2tzZGlk8aSCEk0yhqMQgQGhThA8_5Cz4X-4oHThvxv3mq4YvVzn6de4lFF8T_d0RBS3XYRA-f4lRRHeXaIF7w-_EEYZVa-C9CT4s58CI0)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4bJgGgQQZzsKFWn1Wum4C5f9VLZXeURVo0hZ5NQqBs5YZR9cNX0dBio7e4pr0D28qHDaBObOsjwAVTs4INYqKf_0UuB1c9dWr6oGQLNVJLvHryPIFjaDIvkfHbFqrIg5eUX-AvZ1qQ4PmbJhC_ARUC5P_ge8fbKqPwwZOTaYg1lnBAnPg)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T70HYah9zfkxWrZLcxPVYndf4f63c1TOPjs-f6J4_0oHBtvgKRnKDeW2adgZRSHIWvIIpncD8Gps-d46RWUu-lFiCKrij-DmOmUkJx9Flv2seLSwfANYyXj4PLU7wqmADhG8epP1l9AVtKWkwnaaKoi9Jahes7t632DhejMZDNFwj94tsV_)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7sGBPWsH0G63iF6zRceGjUjXd2npWGuwppxojhOg-8YzdIwGkZyvB0Xnhi6RqiDMz9p4vMA27jiEf8d5qLam01M1quh264BhWWe25ieUl62HUIqk96cFxT-FqjrC6ZuTWIhcnQSUPWIaPtQPz16h4UWcgyp2cx2F46MUJ9JRcWfC0s5uyL)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7ksWGmX6G5stcD88QhKjAyyXOr2uLJfI4YDLINBRHoXHlPUn2y5xsPx8A0BeiTFqaGWu69yvSvvaSeTusDxBrcaHWTxt3ONk3aWKN346ZmHDQUzlzWAO6dqxVDJliWdHwImHLTkPCnggP0koT27idJzbiN1BCLOwNa_bnsf2jHiNncRDI)
 
 ### Gemini
 
@@ -4034,7 +4034,7 @@ Add **CISO Network — Design Partner Program (`[cisonetwork.com/for-founders](h
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4Vi2yxtQb1qkuRLg2bN_yC3Cq6xmTDFytVMfykRxqAl8xhQ8TqoHmK2E64PT2joHr_e8zbC14SanP1gjnpEXdV6QGHq38JIqqKlTottHUEkAt_EwbM6l5QFO6bb7Eax6s1NkXmiCPFQFQ1Fw34O_bLvm_iiwlsS-TC-1imZM8tmS7GtiU)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6As1QYKJ3G0fTHd6csDKqbAsn-PLnqyPXWy3MpDUVo3aceAaVmN2G2Yb88ScATQtvkYxC_X61ou828v4aDk6c91QyUMCEYf222R2rnay8IOzxYJiFCbwiGOSnIqaYu1GvisMxMNRhW6eh5KAqGrvSykAIMCwcDtGtooYMmbm3rU64RsgUN)
 
 ### Gemini
 
@@ -4189,7 +4189,7 @@ What do you mean by dual use?
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5m4oSPRt7y6VGuj9wEfFjX9kt47IL4jsq6fNInwX9qfU9WF8savO2P6rTsEG0TGCcHPLYdxPDEOJtS9vv0hfqY1dJSm86n2ibMtC0q4W3VTM5_i5WiwqxfkFqgWaxzFUjpWO74mT3m6O_wt_pMUky9Zl2cvbGqKVM_CZ9iOlgMWAZrRXRh)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T50NZtB5THF8bOfabtwuKaFSh2E0bpBarDUe2qrr8Oz7qYM4F8ktiXWopmpcL9dFEA714nP4-2qHidQxXQB_4fwhWhPEsKZFO4lfQS954AOxtqJCuNZZqM2BDAfS9HyGCOG52aUQ9kmMpjt6IHYnQljid8U04M47r5ZPrD4l8NsjSmXFylc)
 
 ### Gemini
 
@@ -4232,7 +4232,7 @@ That was **Macrogrants** (`macrogrants.com` — run by former OpenAI researcher 
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6jnq3rXV3ztqnNM05pOX9NRMQ1jFd1s8ve6dWn1rBmD52pPQgXrktkuWWrHmbJXRHuaZTJyBmvoubs6lHTUaqljemvuTNiPK2Wmbf4fdgjXXO2MjjRUmbG5y2QhOk_F0fryFD8Q2nq7BD9gWa8sh0IjuTTTYI6L2XC5yrHTvR-_vWb7-Cz)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7YJKAB_4YpsPGaAGyWo1_1OSWevsRDGPurrVXoqvVeMN-7-wqJ-rdW586CssN6HyWbVk1-dJ4i0P6n0xXqzcqJZYANsbEbQBXXgnTV6tY7WyeSsr1Ibx2Pj_Zm8fkAdi7BOyOtKqsENhcmpQjLB7JNM0-8h3FyGdQiOVsJZ7fmMhc49f4)
 
 ### Gemini
 
@@ -4273,7 +4273,7 @@ Would you like me to generate the updated master directory PDF now?
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6greaOKJchIpBPC96qh3PQveCMBVJFTDpXuUpTL6sI1qPavt712YdebEtD20mFDftDJSTRRpYnxIWsFr-AkyU6JCTbQ0g0n41RDxqgwoY6N_D41TnxsRZJ7awSn9vKCzeS-9Qtlbj_RrA_7BLljq9iizv4LbvxAsRBE3f2WYCLFqVF35Rv)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5XcuYV88RKlIOBg7zP5KGSS5Dp9HA1S4AZVuZKjn0oe8SKQAwd9IuSmDbo1_1PigDwLCH2OiWT2qJ_BvzyZZljgeVGY32Gq9cagIToTVsTqbY1yR6swrZvAjGKd0xcLsScMTzMjmuqkTc-7JKykGdyefRqTb2R_ANHqbCI23IXhKjVgrMq)
 
 ### Gemini
 
@@ -4604,7 +4604,7 @@ Created the new Google Drive folder, moved all 7 existing accelerator directory 
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7CryFTwKv_qtydooS9TuCqKf5lvx_E639rY7ayrrQTEqrL9yb-3T4wvlFXxLLaYtFdFigLjz5kyVncioXBBBVJmq006JhE_xh9SWDvQ_eOT3E2z5EmpY2PXvhd7u-RH5Sv7oPs2LK7ANCbiJ_jRIYvBI_lZIl8D3oZkuu_NyMVJM8oZEU)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T59HMV_Dh8KUnrrzpi8-CexczvEwb1Tw6OFqP7HwgDnpnkBT5XkvMazH3ey7ZrPZUVLh7T-nk4CgSIbyMRgAnemTI3xumuBayNBprPwpn2BGPFKc9iFieEs0Wfb8-yBGd4P4Gh76PIU7CYgH3Pcklqx8OVVCr4B-WAVssDeQKHiAFKTCDX9)
 
 ### Gemini
 
@@ -4629,7 +4629,7 @@ Want me to append **Point Nine Capital** into your consolidated Google Doc (`Int
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4mDCmrHw_V_WUJigUzV1k5fX4hgdkTKdRtB3jvObMquYW18uZUW8KzsOarDzepvD3MWZA9861DxAS1QikqVltQeNY1vAeTw7YAL3KVUpCNWkIRe9aIAiug1mC2Iyq8R7s-cTYzK0iEAHXhf81n5tR1yfpuYewhYp21w7sEn4oVQnQONHeT)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4us6g8RuGX4klolzO1fxiwl8hFSDXgwaHnXregQY0Z4tlvpekFuq3PGbozFBpTqmeEu0lKoiX15ZmLl_R8zRbS6z9a-OcxCAIZCKVlh20KvKQAZrmxhVvnvKD1piU6RKPpRInWVSWTD-2DkSGRzS2M0npAQmJVWK0CVTEoPacVWXllZgRk)
 
 ### Gemini
 
@@ -4654,7 +4654,7 @@ Would you like me to add both **Point Nine Capital** and **Haystack** into your 
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6ZKu1InqoBOb9_e4EOQgYJq4zhIg-7T6gmFPYbH-VgElZeT6s9yy1AuEbcyE43KyPWoyTQL08fPPIs2Z9P1Lohghvzm9N58I6a3xje8UmpJN1MjbELZgBtEbAxa-6eJLizKLN1_9gsRA7LypP7qAB0tHYOXtM-peKADtOxYtaJGxO4l2yT)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6aKy4IpieDqwKDmk58-QtwAtToFw_MW3O28Fm4XGMIv75zMKpK9Mn0OYPYOU2N3-fSopuQUjDdvdylKURCSOgO89CIXorAjw6qQc6g8tUCAUtLGjBt8dJE6oqLZiOsRMrK4IvJkBgrVViAzK9SWTrb1KPaOlABnRsGdqrbeQh9bMCKXi8)
 
 ### Gemini
 
@@ -4680,7 +4680,7 @@ Would you like me to append **Point Nine Capital**, **Haystack**, and **Characte
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5oaMOJCqBEY5afwjXwQ0D74C70pHvVABLj276AwGpheoeng9IUqboIxG88iwVuQbWGYYdW5d6A3vNybz78P-gYoV40zkp_lrz3ugmHUQDJvM29x3gFWQYsCvTgV7ZgVA14JmyZZJ1wRiOc2zeZ8_EoqD-MP0c_lHAtNUfgjtMt_cRceT1v)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4_Zt0JAKJHPPQOa6ClEAYKGEq_Qs-t6DsMxBmVhF0AT_NxenAFE7A_vDuzVhuWH6_Ot9DNq3Bim8dYL-mBKnDJviGWxhHQ7XGoNXGfeMi9Z_lt7TFI-E3XXHiqjgysmoYRh62KowX86qwbVg6N6eC0plTgYwnO_iX1LH7-yBK3W1Dt_dnX)
 
 ### Gemini
 
@@ -4704,7 +4704,7 @@ Would you like me to append **Point Nine Capital**, **Haystack**, and **Characte
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6PmRA5LK93ojCQM-RDt5xkvOC6CVVtgco83suOTikNVlZ9ri1xHf1Wh2cbkdTcLZz24biS2uz64evXnLQxFXkdrYydLmLsvZ2dHZsln26OK7uiwC1ik48xZPz0-L6RCjIpRtGogYOdd9KvfGEQkEleq22NpFP7-xXt2KUZhhKJswafDTQ)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6mVGNi8psqubELbzYe4klM5WrIeZ0Tu6DdFn2S_KWrW1X1eJQt8nnH1bahVRKwQ1lgIwnpSSBQ-OVfOjOsB1LhVVyVMhXA9qwlSSooRf_8ZME2zm-5Vqugkr1Ah8NcJBHovOyJumzrk4N175si2ttCtVy5kpMVb3zpLR2rKaX6TG00M453)
 
 ### Gemini
 
@@ -4722,7 +4722,7 @@ Would you like me to update your consolidated Google Doc (`Interdict Master VC &
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T57KWR5gYxLxs6CUW4I2mnLWIsD0Xz_5e6KrD55eg21CjIfLlQfQ9FCALVepSJezc90nMgSdbssbgDnGYiVqkIRN2JWpu8t5fC_HbnSi1Bq9mOnaTLrbo8EKXz3t1XYQvKpcq_5rqn4shoKdFseb_1ilPf8MwEmXMqcLSYx5gpq5T26Uys)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4DFeXuW4hpSLEwiLd8mt_QZlygAxs5UtUwRZkwhNQvZYZRnRaoOHlOCtuGxqjN7s3jCSCEkIVzJxABWdk9S7wIE9VR-uxdu7HmzAQfw6TCeHOjOjvwOY2lGPQCLfb1vmejvFO4TAprky_RGiSGAYMRsJ4RHeUZHe8JyszBSn9ZwN_ebkZp)
 
 ### Gemini
 
@@ -4747,7 +4747,7 @@ Would you like me to batch-update your consolidated Google Doc (`Interdict Maste
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7h4RphWS0_43BgAlTnhc0FDQjiIGQ3_IP5VVzeJtRm91Z2ps4PfTnt1E11LNVqHz6Rii_Hj8Sxrw_oPSiHc-xpY9NqUKFRdY6IcDY3xED9CMSlWG01DORoBedt3RPpt-FmcIIFNyrj5G1JlvnhH-hRIYEfn-1pJA8-59nrwr9bbrv9UzTw)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7MpAIWQ7oFD78mM9Bl2u_-5Gc3nsrCz06S9nXLdw5JVnu0pO5vQ8XHJR989ynYsQiA2eHU8g1pxil4iEO6CwC1aJ5Yr9OZ89UG37cONuAKRPnz4pLM0KApTaQ1QiaUdBlkPBcn7jFfAaIsyS7q6Dgi2sJNsd17_nkpqi3RpbqmjUWUStO9)
 
 ### Gemini
 
@@ -4773,7 +4773,7 @@ Would you like me to update your consolidated Google Doc (`Interdict Master VC &
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6PgvnJNC-S375rPMsqnTHrTib5DbpDtCZTsOJq5rHDCghTsdE8ZbR_XJnhQLZ0-uI8YzyxDCujMuljIYOD40cwvfoqvGkIUkSJ04V1xBzlkvdtNUCw6sWZAiK-mLxk0jqup7AGKLX6DQGteVZzVKsRx4nMmOG4sWQXjwsuFDgCJogcf080)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5hY0ZTCeziWezJtu-8iqBFf0KSVCIGDy4jISJVVOcmJX7i9WoqNqCBCYYiFnXXrSwy9LOTtCnV8MQIz1HUg2Mjmp_2dbwIrGYZ6QzyDMWA65qfYj4yju7qryz7LMbA8husciDvDcEdA2qb8I9beHfHWfU481jziGS7pYVfmdKPSbjTNEUZ)
 
 ### Gemini
 
@@ -4800,7 +4800,7 @@ Would you like me to batch-update your consolidated Google Doc (`Interdict Maste
 
 ?
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5ouFMizAejuYMmcJM8Sv8UWrf4QwvxhvNFmVeBss6CZ3LHo_RUP9VoPg-KDJVVQ7pgZShUYn6oFn3wSyGxPXdAA1c6GZJWoZ9sFLwSX3iKMegtaWTUwV8UixaYpDzNNu3u9yf7QqoC752_GaB9gCpzVldQe4Q9zUyQXdl19vO-xit21AfS)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T42uny2hIo73SWOPLdUqCCwx5AwTslTHjCw23m8qHm0SG6NXdH6XASYSak_JRj7186fBKmbY7klGPQKIU5QqNIpiO7LXzAfBLEzC1Z77K5LUUJPcyqIVAqsK2qFho9kUGCqEYkE4QFRbFZ6gkmFLNMw_djXhV309XdZeUgE2wFbx3rbKzo)
 
 ### Gemini
 
@@ -4827,7 +4827,7 @@ Would you like me to batch-update your consolidated Google Doc (`Interdict Maste
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T41Dp62R8GPCOfSfElOhSDkuHRsOG3cH-j8nOMBjIkXihN5aGfMPfJEkHpzc7U6FiFn2tn7DFRGNiSlViA7zE7ZRdx1Vg6saV6Qj-JYNO-sC_g7Hcb2vosou_qCc9FEz_rwbk2dJgCycg0VBRoSvr6XlW_brKxvEJ4SGn_OlV2YVQ8fnTw)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T65cBQWmoywHQ2IR5vHHYiPIl5_IC90IDwnGYnfxgF_gdTl8_Oz7gb6YonsC7_wmIzJa8TgsZAJnq4UROfOEQxgLKLgmhR8zpyIxqCsCOyRNJBKOn3c-68GilQ9zAT0Kma70rqyrhIRaeEVVOcR4acjVw2rSAPyRYIWHZIGO5Vf29HJKgY)
 
 ### Gemini
 
@@ -4854,7 +4854,7 @@ Would you like me to batch-update your consolidated Google Doc (`Interdict Maste
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4UxdQ9Yztt-EY3CoLc2u1_eJpHe5i9pCpqLtc8m8jKIsOCRMmG11ut2z4CSgCNXQzoxss1asDsuKCDlq9r9KDwMWqVfAONyLhzz5LXkfW_Sa0puSP-N-nEGt6y7NwYsRTlmlH6ffqjjJj8f7LBYRWEkx-1muSyb95ixZWWt44MPp54MzI)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6Q2VTx66gDA2lfjaXL6mv6-HOG3KUQI4ZFSCEFcceX1DZCeO1vxpS7qisdKvZe4R8MwnMK8KjtuSaw7O1nyqFeGYrziln0MdusePz8eN6H-zI29zS2FIIsh0sgwXbksbK7_PQtu1AtIrAAC7jTIDlIPwyre4feteDTYlCUwifr34wLoewf)
 
 ### Gemini
 
@@ -4900,7 +4900,7 @@ However, here is the candid reality of how much leverage a **$10K 16VC micro-gra
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5bs57ZrUKDXq6iZeLocrr3lce73tr-nQEyCx5Qdy7SOuHpF866r4yjxehgEXns4PN6IfpBzntgHSHgcOb5lA5rL1GAf_J0Hf4GW_YSM-5qDRGTlNZSUdwZ1y0xb8YL-SdThf9AfLCJVITb8XTdSxE5FJkTpsKTQ7_qJnO_PmBMDoKiVhY)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6CjtO6C4vjJyHZzGPdXKpqzUyItNZ7Rai2sZb2begflNKm-dRCS8MjZ0Pv0mg3ftzT53x4c3fAoF6Tja1MkHDQ3ITjIDx-y21civbeyxc9APr8-NJBYax1wKoJ4SUNHyq-sRMk6orSmggYZC7E06ofU9bLIOQSOkwGGKXGWV3Gc2u0DBUF)
 
 ### Gemini
 
@@ -4924,7 +4924,7 @@ Whenever you're ready, say the word and I'll batch-update your consolidated Goog
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5yzkivU4P8Ku8u2bycWBQ16zCIMXth_NYaYnhEuX3Ox0hLZ4rQxUopv9O9Lqw5VJbaOOqFrBzTkUtLV4LCe5zKxF37PTL2e43VLaYkSGD0eSJ-xekbjfQMwEaTb9opuLChPD0Gkw_g9oBUm6aGICi1sVgb9A5-l82QsohXiLXjxzFMqChB)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6s5NgSjJTKK9Obc2VDpZeAt-z5sxmQPhqBwMz8Koh1bcPMocrzE6YRmMYGPzPdn0CH_MsN_AXt9xtGCHqkG4X9QNhoQ8xBFxET2gRqbiO78oKA4owDJE1utWFVwpCR3enXMqZVgqAIZ2VggnokBp1qKroBDml1TYUwAb2tqxL482O8XBHD)
 
 ### Gemini
 
@@ -4950,7 +4950,7 @@ Would you like me to batch-update your consolidated Google Doc (`Interdict Maste
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5x-Q5xT28AcEeW24HolRJr4cifkOco3IhCB8HrcsKeCyjq71Ngr7GbLoZIeh8lMqQHtgce4sLYi0lFxO6clO2UgbVMu63pd_c6gzQ1FK-R7DPQ-Q6ZJBldwXrc9cTE3WkBRCwEnWBBH_BFCYVEbty0voxMMzJ8XqSkAZtjcdvE_1HHiZM)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4n2LNWZIcb6NO51LH3uSqIXS4POomKcewfu3NrP5PKetsw8cimGFEHkbp7VD_HuLWaYARiNLE8KphTj8oa12ygvLdJ84mHIQGUGchRqpv1EJwFy-VxhE8PvoyLI-w3C3wOayPuIjabLVPcwIqgqLPyx1wcUzHktEpfxBwwyz1JHsfpaov7)
 
 ### Gemini
 
@@ -4974,7 +4974,7 @@ Ignore W-2 recruiting fellowships like Palantir's and keep your focus on actual 
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T53d29MZg6Se_vGPU-WR4TslTCIZxwn3qISrwsqDbpN3iiZ7EFH0LKJkEcROqihqAKY_nXPChb9J8o1QHNlQxeIeQlAE1mb_Il-bEU772-dyeOawZ_F3hMRlSae3-PdoSoYnexWdq2ZT2fQIXQg7sm2z7NJKkZhKhw-sZaydxhiMZY2l0g)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7_tIaqmDVTX9LiCCAT1EmEshQG-mGi7MXTHIF-rJttFrmWjRPhDuJojiKx8gQQ7lJUnHI8KsQqKpfzbdithdSi_kTDx0t7RBfETjuCESrOXDptUKZdvOAitte1c1Bt066J2xh0VOjlwdsfKMZM-toqk0Xvy_-OFlT_GoX2zFN8tiagX58k)
 
 ### Gemini
 
@@ -5002,7 +5002,7 @@ Whenever you're ready, say the word and I'll run one clean batch update on your 
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5t9DjpG2_CU517qr9BpZuTbympNHi0-NPEIbLrUMnvWevNzXP3a9_xL7G57YboSkAIjkZarN79Xxe-J9MaXY9M3kydwRKf5xETdhka9JAapDLUCZYDPccmVZBMIh-qiFTupGxwFIYXCmMAH1IgAx1gDylmZT8KdlCTXFcRQVI2_JBBsxnQ)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5R2aJdHzTh_o8ys2UXp_j-Y33SKe8hbS5XS79ltO9ziht_5hXzMUtaQ8_w7mW7JyYAJzgcTnjxzlDfyBDZevBUCU7UvAXN2sCNNzNColmv4-rc_McrsDcRg99HXCKi_QpJXgzyGHWkhVX0PXzMx8rHMH7TtNqNIiorHAUOGto0givH6OX8)
 
 ### Gemini
 
@@ -5029,7 +5029,7 @@ Whenever you're ready, say the word and I'll batch-update your consolidated Goog
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T70ePrilkDrGf1ZaZLSocvk9G9xgx7pos3sKirxS4__BUVWh_sURZTw1Xp07-UHnSy5lPgdKVs0mhCQze3xtyI4Vz441cFkfQDRzXPaKOFDzRbnwW0gefqQfnh0610Nhih79GIcSlIss_M1flwnEuuly7ULop0t2GuddB5xm1l8zLQUEVA)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7p3Lh3GDrGxLvVVQ6QlhXePP4Rm6NS5uZdM-9ZmupvUvaAUi0B2_zcXu_2CLJI1UuRIwiDJzwMXhtaLW8LlUyHOXcjXNFDs65MhH8chRJidPJ9_oz2LhcpK3vH6x41sJAjww_hEI_f5PabwhkvxwjnJsOwMMVZtKZM7QMfTuuTdI_J_lI)
 
 ### Gemini
 
@@ -5084,7 +5084,7 @@ Would you like me to batch-update your consolidated Google Doc (`Interdict Maste
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7rUcE1E8KG69JXQ7-lteul-dj40WYqwIP6YlZ60B5FcAcXMJU0ner6wq3g1nn3yJKFAX6JmR8j8_8MbvNcqJaxEryqoPgOise0V2sATVNFEawti3WsNujtnDPuPi0ZKAkiAiucOMoaUn6F8jPwyWlkoZQYIt5JJguPiqk6ezIJUeK38uAK)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T74kkXPIhnWykP0_ysnCa-k7A2JthUD2ZvkTwBxPJfEIRiRCBAACWfZw0tqlp5F-j95h97TuR0g3q1GKZ2KYIx3gnltz6tNP6QyvsMJE3RPjbZAtLwbe7fO27S7BjG7PEJ_c5-p6nZMaDKUg7zmRUFI_1VtdC9w3eME-pKdZAHg56nU7U5O)
 
 ### Gemini
 
@@ -5110,7 +5110,7 @@ Add **Solo Founders Program (`solofounders.com`)** to your **Exclusions Log** ri
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5Hid6C04bpW4M_-vpnqrZslZPJptmcUze1sc98wlMyI83BSk6cHNFfhiCk9L50NpDkW-aoL8siW94s9TR5BU9xAosogev0bELMP_cysdgSMrYnFv4eb5VzJA3NUKavAsEVJDASUw0WvLv4lyup5jzCT9kF6gprlIJacUFi6caaeKbeGig)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T51oX-YtfmpvKC97Em_bTW5X4yANFB2N-XyUPdMMJrfPGxfQhQGFwkbAVmQ5TolV-P4t-vrBx8gRfguePOIK8s-BjT4zY6U38GeSYqf2mXre_Ok4hoS6LYsBqR4lBw1y_ep7FSLv_O8C4HL1Mtuxoi9f5XaqBuK-E2ALXwpm7nsgwURajA)
 
 ### Gemini
 
@@ -5139,7 +5139,7 @@ Whenever you're ready, say the word and I'll batch-update your consolidated Goog
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7NgzhKZBSyy1eTRk-QbzJW_BFRL1KYBh75IS8X5I24jR4vttVUDexeKwAlt9UyzqmQYx2Lq7cfBSS1DoLlZkH6nS1RT0lHkRmMOc55QH4X5-LYLZufA8mDxCb7SFicQIavKjFlzCV77ck0tla_jbq8bAuPLxB3U46DqGnWlIeBmpoZmHs)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5qAJ1TJdYQKIWfKWuH2EdeV3O4h-cuutfT255HVGSFOuCf8JA3y89JlbguzFIc_k5Syx-NznsnQZmBrrQ2b6V5FSPQ86YdA06YOwBmi7KxqNmNypK1VcCZNgelKsQ6WBR6WUoMRkUwR2kLtJ9juIDsSAQtLo2skH1KolJ1-Mba2_s_TwE-)
 
 ### Gemini
 
@@ -5182,7 +5182,7 @@ http://googleusercontent.com/immersive_entry_chip/0
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6YN-ER1mrxNDNhok61bP8y_hFFypoEerK-vFVW-UCw2-vPo2eKSTuB9J4UJ6yRau__chD5-bprZLnzqWAaGrWJaWuzREN2M1n21MWgdNaUOcqihQwx-FEiUL3QO5lVxN9dfR6PisWfa8nj1geh7wBiUfQB3PgeQ5jlyZs5iRPGMurzG3FZ)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4iLkrj37RA8duBHRA5B-jHV1PUsoWF9JGxUknsP9nc5jVo90Kl6qb-rUdHyy7BfgG_Cbl8c5VO4ddtmZyB1ItyjRgi00KgiCdg1visZgFt1Ii-Rx7XFUIc8SwB-5yHQ5HpT33Z9z8TNkZXxVRvkwDMF-afzzV-0sXZm5N-VLlbmMjcun13)
 
 ### Gemini
 
@@ -5232,7 +5232,7 @@ http://googleusercontent.com/immersive_entry_chip/0
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7HWVOL5erldFAINNoE5m4t0mqz_KQha4Om_F5nJyrUvfufuN4cpV1dF2oLGP8y6Lj79zsIV1KlYh5WZSntVdXUJ0KA22yYy-ui4UUSKxWhwzyskGWcU-ViEYNuvfUEcyE9gxih4VmLkSBP8XIdePSIdm9nmq0EUfyPAoyckJVsCtBN36x5)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5mKz8cGmWhPR34RG2z7MzUE1t-o7PGXhA6xxzgfiGaKoeQFiWmPvL9xNf7Nbg8xIYvaC3ATcBcmmb8CuC7OpJ0Nrw4LtIv_dZA9YnXnE4wCKHcYS22R9KTEdhHdYNJ0FNu9PKTvrWICKsLoCB-obegABn_vkK8Av-oYJnTPk5e-w0B8wJ7)
 
 ### Gemini
 
@@ -5336,7 +5336,7 @@ If you are looking at a specific portal right now that says *"Upload up to 5 fil
 
 Why you told no for microgarnts?
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T66-dIoJlFsFWw2fkj3er0ZfkDh4F9Q-dpA8aUFGs4iNtZilAtxPXwuYBNGvvINd_wmEV056Dszih3CToJY4Ee045HmTaE3pUT3R77vLiIA_8nejBtpcNFlmsmC88ZYTiTiHbOT55Wg2HrVycHRCcA5gKb0ozIbARf4ExxOJ9fjMxCE0yk)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6AB4mbj6gTGQ_oOKPcgNf2kWYo0a1k8Qyn965fz7mcDJZcEGhBVqqXrZqiB6uuuNDebg99Q4pmV6KJxjLo9jNK3sqYZZHngrkWxvmnkoLnPLkryDd72MrIBYw0TGZ15sB500ZEc1eGaUdWXpIs30fIJnaBGHu3g8I5e1K7k6gvmzOvlyjY)
 
 ### Gemini
 
@@ -5365,9 +5365,9 @@ To clarify: I did not reject **Macrogrants** (the program in your screenshot)—
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5JoPS-ofOsWGVDMW_H1FyTFZMJlMqr1LqNT0q7yBfjdfM7W5l1aq-jFZp45POMf0Z6AJZ7frOMwgmwZsTRc0PlKmbkGMwUXz-Ay6cQoe3tqN1_TLM7sD_DOuWhogb2srBJF_gCjDUEEkODHuwDjd-MLOMiK8BoRhUwqoyok1ZjDfW5Z5R8)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T62kjZEn8JT-UneI4J580MdLb0VwkR7d777aZKJC-yc-G1M5YLkYUk_eFmL3DgL5rocLZcpZe4zob8eANDFIL2GV_chgzqEs562cEItsdvagggzkdQp7WM6R1wv_g08iNQzmxaIRYDdaPgZwzDSmEmv2xONt-1NOcLvrEosDJ_9sIPs2bk)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6K7r6SPe9OzC3inVELgZXQNe1Tfo56-g0tt6dPMDjNvrSr9SPZWyORKT4VzH5s5mTaOPLvBTZ6PNcrpnycAPVFOhNzIhngR65sjV3i4h8E-GsYF4xT4khAaNd-ROSC-9UoHYSNjFOKSQ-KjD0qRKrl4k1znbRq5L_V3vjmF0nyYoGZR1Q)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5afiymRWEuWGoaVxOUUW3udi12U4DHsZsymj-7ZegRAEjvGndaHP_d_2TOkjMk1575pds_jUidvUKLMfqRd7f9_EOYAae-b-uJ_PGAvgeeZgqwwRfCP3KbvuBEaFqVVnDJrhaJ0USgR_SJoCI3OIjRyUwys1ZZdhWJHtKO_eqt9oLlAwE)
 
 ### Gemini
 
@@ -5405,7 +5405,7 @@ Would you like me to update `global_accelerator_directory_updated.pdf` with **Me
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6-11qK6T99KSs2uM2Y0RJr1RQpluaRXXzTnt9mLSrznNuK1cqA6XtR2ad3Zh-vdcIdfqfIZU7KPBD9nPGc3T2pWp-SR-L9Bipm2MWnPadeC3ft7-ZdMd9ygbsWgq_ebyZKw-e-tvBK4MMhQ9z4lRD5XA_Z8IDGWTqL5MJpJYIqLzvP_X8)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5HZ7AcrdrYWwQsJOz_jOB49yeIm_maZAv74IuO8O7hV7FcypTmik6ZFuLQ11GJeKt_NZkb0P9Nsw0w79uRxIYC-Uu2VxsVdg5grXhA-5f0bYsGe-VMm_9hxLHLC6lCNZ5Ny0Waa5YQCm-MJD8uunySe2RY3rxCJm-RAkaSYCvzjnMXFXFl)
 
 ### Gemini
 
@@ -5433,7 +5433,7 @@ Would you like me to update `global_accelerator_directory_updated.pdf` to reflec
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5bCEbwf8-SJTg6iLYp2Z_TLh5uso38jth53ghprekP5eA1L6P-AhXSF5lY5uY78isgpYV_dXf_zVYMzC8sPyf7WBAQmkFUfPjGqzjgSZqs4CmmDzKcfYbTruodsF46y_-KTshZRG1yw-04hVWzEB944I83MCwuAaDgmg4AQJzG_E2xB-MW)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5NMwsGcvs7SOvy007Nc-YuLliQP5d-QAp4gR-tloUM24NZXw6CmH8CotN0zoBBCURP0WALJy-l-BEvS9ibt8ItutbHZ_7GmA3y_KBRr40PxALmPB8d2zIpdBrnS22UszEmwmxOrvDpk_Zv4Mx1IzFRCd9uzkTIOPJI7Y2ffGg7Iwv6JwI)
 
 ### Gemini
 
@@ -5466,7 +5466,7 @@ Would you like me to append **100X.VC** (as an India-entity optional tier) and l
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4P6xp2izMYZCegsfZcCF_GgtKU4v4Md_3sXQsReiR0q8E0IEeU8biSVKVSMCqQMbQp11CoARIgCGmNw60j7jsS1T0Kpwx2443aY0I8p3DaD8PrcEi7NvIk2_0x2F0aBSFHdrQm_dzxZflUSSpteFQLJPFjBBHtyCKWrPhEkiN9iH3Ik6F7)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T77KEI_smb4Xxq3T57VP4IdeWZWbGvjSUlnUSfEn1d7VEsvHDyMvo3WvFN557yoTMgqt9a4pYyx12sGdU3aABKQspQSS-dBHDlUnBrIuhGZtUy59928wF06LjS-WEvoY-PakY0C5LYf89--FO9ym9k95vKKsCB9eSJx7nN4n_O6jxg7sfQ)
 
 ### Gemini
 
@@ -5618,7 +5618,7 @@ Would you like a quick checklist of the easiest 2–3 O-1A evidence items (like 
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6NXJomhgZa7DruveTIQ0Gw6r3aiBWuuW873JHYc4GdBhe-AHgs8V-44UvHzwHRyWOjjYFOjbdtIjYlyDzOxpGTjyzQHEaV12N8tb3Wb3ozCQC9jjRBES6N6ztXkg9_e8qO2flDd5zODJwSFlrkVblu0cOGCyNvS9hZL1OQW_tojdfsAPY8)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7o_Hos1nRd7F9mO285XhJM3KlUA0NMwzF0tfBvNE8D4NBW_BeQ9aj8vsOlYMJtmwEGRxKnzDt5w7nkbqsQxL-CAJCbIyPij1xbZ1w9RlZvKdd8upQ2MHQB8M9EPuA6L0WDncRNhEHB6BnTA_O4alHl9I61nv2iiSSCuML5ZO4V64vQKyRk)
 
 ### Gemini
 
@@ -5646,7 +5646,7 @@ Even if you are ready to relocate to San Francisco, **none of the three programs
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7aHiBkBTHGInR_XykK1j-U1VpipMqvvZhmbLk3m6KoJKHXwP8sysuU6pYGSOBGP6JpIimLDCg5TNMywR6GbkplLMOuAojR2fNbSHiNolMA60XQPed0Cjl6VQ9YXLiQuvfT3jpc8bCzhkPGbnchl9lFEqB5ZtM6wVRFofH8r_DUeoweOVQ)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5ZSG97lXbZcJ_Ansya1_a90YClnltfc7cYOUECjMBEjo_Ngb7ZGQGgJiK3KOTW0Sfwjq9WtciS9keHBmmaKUltzm4_bPUFI0shdOrhay8PiMxKMpvhWnwVcyE0JJwbyqzAosLZMP0hrruvizBF2ifp7XHo8kdeYRh8qBWC8IOijkB5Fuk)
 
 ### Gemini
 
@@ -5675,7 +5675,7 @@ Would you like me to add the **OpenAI Cybersecurity Grant Program ($10M API Cred
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4VfbgX7LvcD1CmN1tIm0e9mYfS7V0VWNurYLs0Njjqby1uQYx8fdr95L6rm8oPSda1aiIxt9XDOOwyo65gA9irb5D80yZk5Hm57lQv7dYeu9HsN64WOQHmHPnSoTKcqji6c6YnLnOjgMzzGGOtBe4A7vmzz5pFkTXyUs2a-ueiDHVPBa8)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7Q1-oLsg1ljht_hKIwdnKfuwf4MuuNgr6S5APBfFiHugAMv_P7rrLJHXeZFTmNemUuPTbp5ehBIF7aoJF5dPw8BZcS7A8CUg9CrjNl310uS_leSzfwpZGo8HTen8_O4Q_LPd5cZy9trnH_C38FfSNc7qEQiQshT8arfJSTadSXtWKNI1ej)
 
 ### Gemini
 
@@ -5702,7 +5702,7 @@ Would you like me to add the **OpenAI Cybersecurity Grant Program ($10M API Cred
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5-RjVHHh00ZB_KHuQeG_HpqTYlrh7uJiI9vGDPasLvEn1JEWRhOntO2u5a-J9iZFw8mpn4PlzbSkJ9YO3psCfMFi1OiA7JGMhnSPZMMieFFSjgIxQqLbQEoNnlDE6gnDFddrVa1Eu7NdJGJTXjnhLhIY8FRxxmons3r6D-uslAypNxqr0Y)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5Op7Yv6kZ77-85TJZp-iFnKB4ksKtSx1aAG4Ha74e3M2FF8OFKl25uc2KLxgpbO-ljsoqgFl3xJIPR3P1vQSs2kFZoguIq3dGxg97aaoRykY2peALoANwvDpWoAVoHZyl4HD9GmtxF7r-e0wnuFhFmYQmOKbFeEsNxBZw_UYU2FwqToX4d)
 
 ### Gemini
 
@@ -5731,7 +5731,7 @@ Would you like me to add the **OpenAI Cybersecurity Grant Program ($10M API Cred
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5zyTnWCugB9MNA7d_2VMdl1zmLl4oAdr7NtWaDJxXs4Yk-Vb1T7RWEzeyRzglZwHbToYHyetvIBVS3jwjwNcpzuuhNfHb6R_H02ACxNeBG45MUTJooVEHzn4z8v3aIeEGimyAFFUlSUJ2gVprbW4rHAUW9rCy0-B_WM4s59HG17l-mr1RW)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5OoToh86gCbZrW4gVD-oifVsmMdlJW-K3_-1Xc3uqUd0_RQWTtBN2mg00a_BCjwipUPxjr6q1FoM3vvyQq2oQCc3KM4qjkyMnByr8Ds4qQ6xNLUgffkN7cWxRngelzVYDBDGYDsiwEB3JOa-dxNkVJfKIpqlTGNcOrqPWyGmn1JmmLjqQi)
 
 ### Gemini
 
@@ -5764,9 +5764,9 @@ Would you like me to add the **OpenAI Cybersecurity Grant Program ($10M API Cred
 
 Https://x.com/1752vc/status/2130398788129030258?a=LIWLn6ZnkRj7YczjETY&s=19
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6FZyG6EHH32Zhj7rIjnCtjGbAxfjle1kExAnsFwmXIVzcSTkMUXznwzlB2Y31UCqW62RKMllzrmLJ7fCLdgDNO9FG5tapthgNTGDv_RMGAPaI-BkqLI1NBjRU_10-svMz_y9PoFjM7xy1qH4tECxONhfx__hMX6Jza4E0Z332H15W9LgKA)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7Ay5ti7bF4M1Y0-uM3_WjUuzZgBAdtXWc79jZVC0jBoESS2441b0rqsimMecQ8k0px33v1D_Xjccw-vxIK5p8yahy9WNGPqCfq_BywIHJ1NvpJ4vW8tgNdmhfbp6Wt2fm_cqWsqTH-jJd0xMuYmOcmDMyK0p-zawZjFx1z7XvTQMKoMNxN)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7kf2eTKKl6UuDLNkdjEx6YOwVe7mRs7P7krIIXYrUH20yExkzr06pDz8p0so6XZRHooAmkti5Qtp_ljmVXUBtnj5019xL7w-DQDG-ASWXFfkAvvot9KIbIHe6EGrs79XDxnGQ3FzHU6bFAP2vyrVqGODIoE_VuBADz3x0U21-WZ7tlP9w)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6OlRVXPmT9N7vv8yZ4549gmuYQZYc1mPbVoZxYrZWG1r_9a-YFGK_5kPC5K8xdNEuGErxITLxB2kdSoG4U1UXT9H9odGqZs-m-gcB6S4_Ize6H2UL2329HtMsfvQWo58I4J42Za5v8L7DrYA9kTcZlq0dQml65q1UhMyhwpZCn9-xy6ncD)
 
 ### Gemini
 
@@ -5873,7 +5873,7 @@ Don't pay for the `1752.ai/fundraising` database promoted at the bottom—cold-b
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5GtNbPCNQY2LDMXWkM90_r1pW7ERn5e6dlGV7qrG8C1p5qFnZf1KQQuJ7BenJcTz3Hy6ytA5ES1cJHwBOnSoufGPfP51tNx7VKE77AZx73QbtBEXbKC0nmVCJenSq91JwVL9MhvqIdNTIcP4BIm9Z8owvnQKuUuIDVg3pND2FuDWrgW8g)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5zi1GC288EJ92ebjTFQRQ20dgHLTDzJmHIFNxZho3AWXtwJfIlciJaLa_ZxHo8tLTfIKInd9afFDXRZiBaq23Y6CaBcV1U0IRR47fo0_Hb_uEXOjpgYun7CQkhHIJ-OMsTNbnzUqWh6e3CtxTifrYR23x-OoXZiqgnG1JrGT19ZzIppDv5)
 
 ### Gemini
 
@@ -5963,7 +5963,7 @@ If you want to submit the **Mozilla Fellowship Letter of Intent** before **Decem
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6TqsqRKiOC6cOj4BmvWbRXqiY5DbjsY9FtHjm5nWFas4yNWGxJhXeglRVn7bnEKuwTOk44QULZkuQd5fh-1U5_GG8_kUDv6vOT-Dpzwk5B6DMkvAApU1hiQ6ahDjgRwpOsywlCBLNLsBXUmcc6Z451gl9o572DwjIk6dAJspSz6YTiimBS)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5VIphqz9OlzTNFfO8g1fCYFs9cSnqeGYKX9FlLTaT7YIPMK3qlKXI5PDi0uTVFMDgXUrKov2Yn3SI3reW-y4sHs4PDZBqYIkTdhUXqzJdqOIrfNoVzsdiiIDJcvXp9vJrxS9u3JKlWxVNvytA9pLGrghv5aU5Rfo0jR1shOQIgsbmRAtXa)
 
 ### Gemini
 
@@ -5990,7 +5990,7 @@ If you want to submit the **Mozilla Fellowship Letter of Intent** before **Decem
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5wiehDlYbba7tLBjpVo8r1sW-AeB4UrOlIyAlmlCKyKy8ecVuSaN4eocX0-O2UQ9JvATlIyU_vjmh-b9lcPh-KruXbBea0S-0dJ3hjv3RaR4IzOZBA5Ts4856WnUGvTk1bD7iWC6Mi_ulh7t6ZbjHWomei1cbBlgsQbqVBaMZZOu8Hj7M)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T44Y16mHLyRsmeYMZl4UyDX5lyYsD1DRygEwuyosMliY8XVl8CM5-WrlMxThWXbZ9WDdQs9yHNtKYwdwdvcEWC1xKKTLpsh-dzqJ3emfPx7Fr9K-zd5qejKkfaicTzGzIgcm2OYV5NkgFvTf31L202EELqRjpxTJF2KrkQW2f67yl_Ief5E)
 
 ### Gemini
 
@@ -6009,7 +6009,7 @@ That is the same program we just reviewed—**The Monastery by cyber•Fund (Bat
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4SNWitbs4f0VtHzqH3ZgMeJPXEGSzFkn4glYuICkAZEeBEXgIolpF-FO3m47Ok1AW42wl4NlH99VGXYYaHH3A5pbIr9JuYtBnBhNklF3AFJVQjpnA2OvELQ0kzIacVohMHwScbews_mj6iymyIqYh8M-m0KF2GfJE538kDQmLXPzlbv_U)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T49s-Vn4xnWniTCvTXymjQYhHYCOgD_li2GE3qRVEjAdJB2xf_wUNQEuPwLtPPIgF5E3oCcsZbFfLPuAW6JKtR1CSQFnFjR6juix3yWGOXj4AHt2-A0c4D1ktFE_T2jYVYAsPNgQqmPX8QJIx0X3ZMe2-EVa5sMW-Zqu3OYhkM1wv9QUpei)
 
 ### Gemini
 
@@ -6035,7 +6035,7 @@ That is the same program we just reviewed—**The Monastery by cyber•Fund (Bat
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5Q6jy_Bp2hxFxUuXQCS_JuRQEnqbKP6rrkD4lC_K835M-IlH_83jBrmrsk_oIO-t8P01mdTPWFCEK2g1JAWIkbQnheFqpk5abmo2DB11CPac3XWJ1nS9n1cg5W7lF_7erM8AMQRFwy9UINbd1MU4vhopB5eR9BX98It1bWjOK3GmAsWg8)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6i7saMNGWg9AW4pxqudiLdV3kIDVMgVhjjK55fl9AiEgM5YPmLkBowi-aeQdbejOS0EqtodoZ3v-rh3h-7PcJi4ivCRr1G9uxeZvVO8UjdSJgsGFjdBhPdLbpyWWIHAf97fIt0vcFfQW914dDZvQfEhuiBRcN-PKJYE9RdImY4xfWqMWg1)
 
 ### Gemini
 
@@ -6061,7 +6061,7 @@ Would you like me to draft crisp, high-signal answers for the Menlo Anthology Fu
 
 ?
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7nIf3SDXwfL5C_4_9YaIH2C-wtCpr3XIjJztiptbJu0hPn6ZqqDyL2CsCy13MEGAWpmA3UcIumPxDvbslGVcLprWsK4fculkpcWd_hn15dkUhq_1WrpBgbH-Wo7IlDNYR4mbPMH_iwYYhTyL1DD2_lh-tuOe5erT6A2lLQTZ1JfYoRnZ0j)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5ZPo633DSsb3Uab0ZJoMEQfBCGVlhecVdDMI8fGcV3o8OJJvbr2YjZBKk38-lExcIJXDzSbBS1PJ4smuzLMEe5F3jQgZMHd53LquzoiqR6hpFIc5Y55nrxsdPbSzLbvg6tteh4-XQF6YpSVEgMHDO8L4UYuSck0wIrFhd1sEYO74kBqIU2)
 
 ### Gemini
 
@@ -6089,7 +6089,7 @@ Would you like me to add **DeepScale.Ventures (*First Conviction* — $250K–$5
 
 ?
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4sJmoPImXWOcywRMf2ca4zhC-t7KeuisT1XtIH5xSGApeN_1WgqRMrk72FcIPS6hqAhuw_ugZtOp5n4BZ3SPYn3AU1hSozeALlIQO29GBCj7lAS8lhi4ie7ionoJwinO-ZyxoyAWDGG9qQu_hjMR4GpXO91fuHDZlzJbR2Q4AbfxzYugQk)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7c7dcx6fVGJjj-7dkTDgwPzFLXYNYA4aFphQnPa-nwMdNcpmxHAmfqQv9916We5eZSGqPLEPcA5ozAp-AfdAIdPne2heTHkoh1N70ps2VyqcLchORv8spFK4iMdwj6_ya9tPpKuW-KsRomfVHrA7NmWr_VYO9cezx64PKrLRWIDyyUz4A)
 
 ### Gemini
 
@@ -6116,7 +6116,7 @@ That screenshot shows **Z Fellows (`zfellows.com`)**, which we briefly touched o
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7Cfta8s7AWPKi4BK2bwWNJ1XdKFiHJC8gUCzGG6-iZGcU0SBhsHTPNbsJq3cRENlaO897A41qyX4pCgV672_l5Ss01zau-6rFv6AlPF7bILBoPhmgrm2rp99u6d6ugRKIcUfPfQBF4MusLug437n41oUs9M5_7aEicMeMIx4ZTLpO76bnr)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5polFYkj-o2SoXQPn41ecI4sPmqM32-1t1zi6EtWPIrNxGg0O8RyyEvFoVm1BBg3nT6B3MwQdnQ5EXcBEnqs9TRbS25Rc5iFYJxRJSqePNrD-NT-7hXPj76_evz4xwzGa25WIKYfh8-F5ruedHVXeM1zS6jxN1ufyun69yc0rAOlLsfM8u)
 
 ### Gemini
 
@@ -6141,7 +6141,7 @@ That screenshot shows **Z Fellows (`zfellows.com`)**, which we briefly touched o
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7LxFSlLlMmwySFTDMfKYWkuUib9E9CnhtxYrQ1VUBErpw1bA09DuhePVnMn0Kyg08Iu46OHIXJV6pawO3MZ9uP0dU6-LnDfvFMqhM0NyzaeRmUUNsgdbXW5sFIaGxYee7jdc519hofLtsE7Gq-o25cbDxV0ZuXyMpNlK5wPIoGFYrsKmo)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4T_XbxVPyEe7n-GMtovW7TpIm4I4gMeVckCCRTBR6kLsLvvssfp4y51vQImKZtyGS0Q7EDK3tPM0POz2uxgrXp6bTZjcJX_MVAZOXWIUOMFJwRGH_YVLaCo1ywOhr7Y-eJ9JkBhXGYfjZxbEoKgpVufpz9VheuzdsLTLEkRvasNqaztlOD)
 
 ### Gemini
 
@@ -6164,7 +6164,7 @@ Keep **Founders, Inc. (Frontier I)** in your **Exclusions / Low-Priority** bucke
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7ibRdrcXrkwD54JsXi_W-iX08L5gfSfKdy4Ocba7anKzfcSgaUEpYwLIIFKu6EafJj1EpR459MfYhScI8NWyWfs5laq76OHiQXJ-uU2A5Ldt4DCPdfXqJLi6IAr2Lo90KcRGPxxZAVQikFa-6LSDUuXqG4_sSxKL5k_dJwpVVqTcEispwy)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7K58HL2jV0I1shMy_DxjqBi0zPE6iNPc-g0YKIPqqq_bHQCQl9bxDgTTpez9jTaZgQCDqsjmxEzicCrWKSab9fiE-gwOlYooD0NcliWv4yJ3Uw7OY1mjw49pvfiYcNUwKXm0kF_2XIWr1eblNjK7QbHVGi4HgRm0Jm1YIPozxtdSD6VkQ)
 
 ### Gemini
 
@@ -6189,7 +6189,7 @@ Keep **Founders, Inc. (Frontier I)** in your **Exclusions / Low-Priority** bucke
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6GFdhRHRo9FOuOfGafYhvKLdEsBFgodPP0WWVlw7v2n5YedsedBmZqtuSHepNHELv4haFvvc-FdroUeLKnvzu90UNUi_PvWQGTPY6hlgPywtEtwetHS5Jf5-gtLyI-Thq5-2nh-G061nfEIvrJYvpUWUgzKIP3pKey8W6UnnYYTc6oxWAF)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T51wMghbyA-qfOLMj0hIstJi16yN3IriM8DZ4Cx6ISuZmtMkgaUbplPJXAsyTrRKgbAXIxdExawyS1gHtKVNYe4c4ZjzaBkr0RRu7N9OVrXUicgn2sFI_OzTi5OuSTNiqhTgZd7XbkZa9dRpNK4sJ12SHsLKl3wPrTwWDilE4qCBB72p3RB)
 
 ### Gemini
 
@@ -6230,7 +6230,7 @@ Drop a screenshot of the post (or paste the program name/text from `@benmathew`'
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5yvjqBeczcHn89u86cDWnVwcG0rNuOpuviGQrvYRcfI3mFHdK9cnpFM1Y3KK9MmOW-ukCAAOXUB2ttVd6kd9zEQB00qbl4QWsgXZ6P0J3xbM34tdVr_n9j2xxjYKUxaeUAsTM-na6Y4Cz8ZLWAgOWT2qQbDiNUhEwkpEpvmeNVfjf4scZw)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7Gb5Wve4gkMtrQxUtCTWeIHItNsuJUK2g1LILIdYWy4ZWPZHULt4xl9XehHzW764ePDZnC6jgKmSa-JIuXpWZoblBa276gqhXlJELDBFemCh4EvrogVbUAAYRuENJqqsvDREOZqyuUzd-XNY-DA3R9gqAoztIv2ehJzV0hiOS832PJthA)
 
 ### Gemini
 
@@ -6259,7 +6259,7 @@ Drop a screenshot of the post (or paste the program name/text from `@benmathew`'
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T64V8ZghezoI7db2I5LlpmdOTrOIa5kA-XQKWBnL_CvamzEuz9y-rLzIGT36XBi3fnypfGpAA766APgmKSbY7Y2OwRZJXCf4cfQ_JDt154Oa4LLZt5o0yeSH7plpt0oIjvJVrkQxfXJ28uM8NCFwSY3gLJyamyT1h7Kb-c-GevHFZZIemBS)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4zbs-X7OEsjatF7bm2ViDfsm0ehS2Mesk_gL6jDb8D6oPkq9delIyw58FX0SrNGuneI5dhYvq0hF0aRHza0RCCqqIdyxgjsV9ryDW384GKxLGZ9bptUC7XblbItaJ896GzLWZf96Sf6M6NUcd3Py7ZAG1XQBERHfq4vT_EE-RbsnP7vYJ3)
 
 ### Gemini
 
@@ -6668,7 +6668,7 @@ Would you like me to add these 12 Indian funds into your Master Directory PDF (`
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6SGyS_3tAiukSQs12IIquxqqOhfk3PVzMJbngxdf1leJHN_cnKvl3AKe-DdbP67occi92dGnyNkgS_wVxPMM9kc8KUdNNiKdG77c6IYKqHUGiANIGMSX63Y7wJN61S_BR7sN3reI9n71J9HwosTf1YiJdu18I0Wnt0HxPK9qWyMWTFgCnG)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6kZ1o802u6nXZkQqlgVxjgWOkgGFZpZCBVdaeQOVRpBLtuz_IcYJDNAC1nmuXo0OHjrLPwByfdUTzTfAYAqfLXWmgxYAyZIy4dXpyYHn_uudOQKO7uTmqYY7-ZGT5_PI3hpBIKrGRT9YaCRaoTHJxoImED342r_64m94-OB5QB9S26unGU)
 
 ### Gemini
 
@@ -6698,7 +6698,7 @@ Would you like me to add **Together AI Startup Accelerator** (along with the **1
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7beEEXVas_HQQ7GSI64bPxnr2EZ1kWxUioZKaO5KKOHNajrls2mGTVYe2swdlrzRfjKiROO5uAN7nnf5Mwm6FOWIpW87FwXSAHGK5qe366z3A3uSbEW8SNQ_27cDLZeyutvHBWrW6GiN3Bu47qp5p4MRJGbEyK_CoIj0gJUJxJtjsGCzw)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6_t4zwgiDgpIs_wGOIm7X2T-1zbm57aZI1Mwp1Ftyq90LU7k4pfX6mNAcZJNCTDsUIB36phUN6Uy9Cjd1IQNGLj1SM4HJBYBaNgM9WQpAmu5MI8NyDsEQr_Ec1aRsiLHG2e1UTedH-3F6r3uQOytvmfWCZ5ZsrpdrYBfYADXl3KY5rVgM)
 
 ### Gemini
 
@@ -6847,7 +6847,7 @@ Wait until your **arXiv LOTL preprint URL** is live, then submit to **DeepScale.
 
 Now regenerate the pdf and with add like what are added ti the pdd
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6vMVL11b3IOku2TdySons5jS967Wz_JpZ-fiSEtqJiurXc4uVJ257dMXElgmC-e5QPnec7vbt8CkQ7df2G8CXDNIsfIpz1IfyOETX1J8EyFC881rt7p8bn5SKcqk2RytJNgOn8y9vDEVqdJEiuScNdCq4pWB-KX_dChf1fYfReiPSQerCM)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4funmkIL3P3XibwTEgMk-_5HFzKH5IQa-oV78LTfOIyaPaUJAwv6wG9mPIRgPC5jXkef9SVu-23TkBUXC1q-_zSYikBgq7ofwSP74aKZ3Dn6lqRjJ2P0auf_FW5xL5WiW8LgMFb4HgBvDTXVI5DOnBoX6gj0RrPZYUzjOV2XrfoGIwzT21)
 
 ### Gemini
 
@@ -6903,7 +6903,7 @@ If you want to go ahead with a fresh Emergent Ventures proposal for a standalone
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6mc3l8bixpcVsW6PEa-9Ncg6xP5qFmrnF-4VYFH1CYMnpEfEZuaGGAxH0AxYS-lWBXGnVkCQ871mo0_SYsTnlCxUhqujrMeze6jmZ7iwlmZaf1FNRFR9I3JBhq1toRzD_7Shm3hCYX6fsUJB3uFm_LXPmXovqJ9uVtCx6eEfirlC_eZ-be)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T74JZfem-EAA80WFc2Ij4Xurkew2-DJhGpw1mUSHptD9VW9nAxCy8J77WqEU-irtScftbFgcrjlLjA4xfxVHNgnyaKgVoM8rAa3J5-wy7ESRmZc1mMWq2wHJ6uZ5455-Wd-8eADOTUhZTPCH8La_lmifmlN69HOZ_wqKYLTED1NltIOHQM)
 
 ### Gemini
 
@@ -7000,7 +7000,7 @@ Would you like me to draft a cold inception pitch email tailored specifically to
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5A1VUnc_DdiU8GmEB1Yuh7N3tyVV3gFgf-hrkGo1H4qrK9dBok1vyz0DWzgoMo6HSYboqNLrESx9WXu7M3tADD9GcTF75bK3njlC5rLqLjRRKKPch8RBWP6B7QFZDekrI-FIO3b-5ItwR12_R3fcEOuVsbPTdJlUHHsirVvD-EDJQsCt_o)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4cDqJdDDXL1AhVVfSEgKjCa8tDaXeQ2oBO7-ooOepx_33YAsfUZHYrEu5nk3N8zlokVulfez0zsLbryB_zKhTT1VIlDkNU_fTUx52OXYVP9n3nLqSdQX8Im81RcqJRRlx52OXDpSIQXDczbqiaOHRvkuA_LS9qGcX1GQM9rCNfSKLNNbk)
 
 ### Gemini
 
@@ -7023,7 +7023,7 @@ Log **Solo Founders Program (SFP — `solofounders.com`, Feb 2027 cohort)** in y
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7s5PokaNo-Ja0AGe2up-M8zjFmbxxDl1g5ffNfsHqzx_Cjl4JkoLACn0kLFpUB4bCUx4qKBQXHebMR-Ea1NnIEe1abok3uRtPOFrFU7HMAKzHrrVBwzWLkatK_u7hu3SMdXXpag_m65Tn1rkG-9aM7TZHNi7WtkUCfBHtpP5UdIKlXILEi)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7VkXcP_ynLpjHym4yKNoWv0zTBtlSxY0GHaqkdsZMYO0aLV0_DmtdgsS6ztJ5dultrWj-LMsYAI5FaB7Vwbd4BvvZ23c3Dv26_LEfvZDdzPJknRRGa7DqDkLsjsQo4N45aSZxGim_tNRhA5iftmdZ_GrsBGrbmkJiJpC_R74dq18GmJSc)
 
 ### Gemini
 
@@ -7084,7 +7084,7 @@ When Sentient Foundation advertises a **$42M Open-Source AGI Grant Program**, th
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6fH5zxU7q6ZdD04636P9Jn3jSrskAdZ4DPw3S4AFfe__LdQRHxDlfi_JQ3ZLCk8WWf2a3S_YUahj1y0eliDVCCk1hlO0ov98-wyDC5fu3Bal6XlqOYZodCASJfo0uiAdBlST95hGwhi3wXNsLC1kJDLlWVfgatittd62EoQKmgaOM292vS)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5tZNeofH_0QQWU9w002Q6yvKZo___KPXm9IwTy5JK9FSptaGKwbWPE4JDcR-IIqEUjAiJZwS-1uehR17dB0p4THol1oaYHaQ2zZt2AygPiS5bGdHY71Uq0Aw_P_-KxgDlq7Ak85qssqR1lFcXHw40fK7Jmgu55ji8Sw8sSVmPP0-gOGANa)
 
 ### Gemini
 
@@ -7120,7 +7120,7 @@ Would you like me to regenerate your Master Directory PDF (`interdict_funding_di
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T472gC-1TVvzLBEfTVn32o4ix8A8ShYojSOPQ9yz04ewqDGud1HSuXfAkv_fsbOfww2I7DNI7fPUNw4NFJDigdkQEJvlFhclHyXt1e_AdtBkwa-minUb4jTlEZVQ7hxAMFxSPTeukJRgy5696G5SxyMeaqYjdG6MYODqSmAm72oo0z1OnIo)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6Jy02cgqOtz9blKb4K-S7CtNGfQDnqeAQPbs1ESh-h6gu_ufD9LOERKH1nyrmt7ln8bB05VQnLfhkqiiBYoJD2HDAqvV6sBSWo_vztjqX8pKBqB7lhAmwLB6nFWvliEDzgB-PBNkxTgOiDcRJ3wVYJLnTbbfjZGHZ1IlimQxmnMw5e097m)
 
 ### Gemini
 
@@ -7148,7 +7148,7 @@ Across both screenshots of that X thread, the **only net-new high-priority targe
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4IGufFrLhYAXvOOzJUzM4RAc8erYsiE7P8aAgkzdASnEF9zn-R-wOL9EQJZLLiJo0MNVqtOn1pTJazx88KDENVa2q2wazKkbfIvlgFFrsMH-0SgfsCYRioAjQ-K9XpzIhDensWfQcpT1YRDniLRF8qmTD0H1vk4MqyT-_J-l7PRMPVaC2q)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4e5APq51HeeUG1tBSwkQtarslfRqLS8IPKWA_P3PGKAUj3J3sFi-YrvlXmTowpalNWT3NWfymQ_m4czrqt2jVHGUIiZhF-tRa81XQQuzQ-I2eEi3CMel-IciEQrizaqV9CcMb4btyy_4E2C1Yg_MqoZxY7MLOrYDBiD33aE707Zn-60591)
 
 ### Gemini
 
@@ -7188,7 +7188,7 @@ Out of the 11 items in Bhavyam Arora's post, **10 are already in your directory*
 
 And this words after bracket is for your previous responce <i am okay with any country except africa and india like singapore taiwan etc just goal is good ciso and mssp access>
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5NBcRt_wo2XhpJCKSg9mvXmuRHl5A-46lP5ZsZFEosuK6BYSM-4j8VpZzYIJvXicsr6J9IpsJHulc2BhVap6hOfl9LNF9DUzjzzto9j-uKWJjCbCDqXpxZMBcTeaG2tXN-5YCyX-4CZ2eLmYogaCs57TVnKyK7PcNHu0RXI7pgV9tNuV1a)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5uBpnlCZ-OXlHBBZvkz5iZG-mu6zIUuqgTyy9SxU03-g8gqHc19TAAi6KnkFBW8JXGf6J2Bxn48WMr3Xxbv3HCn0IGZ2Qxf2Yu3oI2MADjAnn1lVbeSFOtvXQ6lZV3Nmmi9dtNmcCYAa91v-4hBPneLyDkuTVe9w8V0QZOdElp91Q4GPQ)
 
 ### Gemini
 
@@ -7226,7 +7226,7 @@ With your geography open to **Singapore, Taiwan, APAC, Europe/UK, GCC, and the U
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4KNFRvBkU73fwKwJofUeiiI5RuGS7CQDdh2uPbBbCWlq_akFmitbNeZlmTSCCsndbxW5yyBFDZvgxSqRqDJC7h2m0_0AmRCoQFXRf66GOe7tzjYoZbqqjUmu5-Jsp_Liziu-bnINwy8aHAgppj84yquuDXJkkfbjq8FAw441HoNSnyoZ6L)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7_lW2_mHGS1cp8sif4R_2TwfT2zCszR-GCq3JTBABWRkoHFUcN8ED6mrmFLnlwuMuDSzUKpJGEhoxMs_GVE1mcQaaP_ylXKmHX97ScmdNNhhQ3pbpOnNvs7EVBbUx9kHtwveCLvkPta4BqKrk4fUTwckV6msrbdkydGJ4Yhru1Bf8rXni3)
 
 ### Gemini
 
@@ -7274,7 +7274,7 @@ If that specific post announces a new AI/cybersecurity fund or cohort, you can p
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6ZItm6NLrdb0aIpG2tTG0ZacYm2TgD1szH1t73Uf-jbjMbkLY2c3N1ApFF6Br9OkstIGn3UxjLqnZIL5YJH9nOYQBpxYcsNl0S3lJ0LoIGnDpAJe09jDtokMP6fjuvarW_mOzEGgTR6xkdSWTkq58gl55Zk6OKSi_jMhOOEU8GJzTd3jnV)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6-qw3t_SY2fH2oZWTYx9hKdqRB7W3pb-RzaOT-aqr4OrAnjZdtx-Ox53CgoynOCpQ9Lz01nR2n5KFAHoTUEK5T6O_NCOjSoIwCaDAdAvRf2fRCT_fbnAxkFNYHgJEpC-iZv_77TMyFJBjjmhQ3j7J3gwZRkJlgfZvjgug9F6D9xKdZKQUK)
 
 ### Gemini
 
@@ -7291,7 +7291,7 @@ That post is just `@venture_launch` quote-tweeting Ivan Maltsev's announcement f
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7Qygyh22WMOcgqd16dxo_dshfuI42FpIAPmLSWOdyIc6Nkip-zk7skFj7P5midoF53BUdjYheJJ0c00LvMwPu03Hq1YrFhEkSVId_iLB-btr1mPmHNCx3Zz-w_pREBFvxlJTQBNd_dGEQvJ8BwAKU9unmxE1KgtNkfZmFZkhi8lvuOUAs1)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6np_GR4Z57KxcBxxFyjaaXA2-P_mCkoilltY7gKvEUl5mEPN0Pq2mBPKA9IKd1Qy5CEM1aq59t3AJzmD-S110hUO7EvhmCqisqSUepgjfVrjMIhtQibRpW05ilZCGhCK9bHxNCn_khX3OkAe7OGugxxhrvXX91n9xcyV66bcGmP8A7M7Gh)
 
 ### Gemini
 
@@ -7312,7 +7312,7 @@ Log **Forethought Founders Fellowship (`forethought.org`)** in your **Vetted Exc
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7YVSv04kJGIVkuHxb5VnGlhIuR-Gvsaaka_UkFR4rDMh9QgBdcv3O7dgBrfAYWRwkjTtM5_Cf952CW7cSaXEWtwgaZiY47iZN8r5vZeVP24TcL0cYpaEPCnNX3A756Z_T7kfQN0udy9XO5D_ms_mwXBr9ZjN7BB1TM7BCLnDVpegbBpKxT)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7FlNSlAeJ1bvTr6UsyFlSZkTfUNwo7vO-mxsOnIyzFyc2rw_u51OKhvulMBuCovYYKQuGqMCP0NpzZXfFTuQQqMQLJ-39Ea2AXFW0BSxxS_aJt1aBp4THdOi-pvGD3GaK6-tKYe1tpwpVLcY1frlCw_xSckz4GteBqVf1P9-IeyaFBc3w)
 
 ### Gemini
 
@@ -7330,7 +7330,7 @@ Do you want to review another program, or are you ready to move straight into dr
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4fk3yKJSD-gtiDWCnOc0MbPkdVdPl1kOobAAOLBb5vCF-QjD6PozgKhN3wn42kmy10lbnStQbzgWlC9hizDP4lJFxp4BVhDk9Rj7sLzSYnUhwsLeDfhv36TFaGeeWsMg1grnvHMXPabXxNJpO88GuXRo5CLLpVYygkU9KxVgOlYfu2NpWr)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7SZDyFqDQb7zjiGVvZMyebGseJEZqj0vL08aURvKL1LJU2Q0PFTi73ti8iyr02-7Ce0mNhErlJu8kJrdr3MtavLRypIJoA3fMGPI_I-lpNsK3yRs-Mdc1kyitpXhQm-Q9JCJ0dDG48H8mSClw9-5GomFLJh1TDXRB3HsQg4Qgdi8P7KR0)
 
 ### Gemini
 
@@ -7364,7 +7364,7 @@ Would you like me to regenerate your Master Directory PDF (`interdict_funding_di
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6VaYbvK4Qro7TKR9YdhItr8VeRsmUS45s7oBwg6ydTWeAI7nOpGuL1zCGg-vCgoQwe2uIUOtm9FVbEofdXhHufsm9RMvU4o9rtg5eYbT3EKPXXrOiV_feBUungksWi0agQ1vkPqPxgIqAwBtR3cgHLq2Zh7Mew_PZkxDdgAxnHO36Z7BUc)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6CSsn5fzEx5M6dA4T-VzfqG3q5S8Kzjq9G1lD5_KpZ5Toxeobw7HPs_ypTik8H0RQofMtoMGtIVHq0xH0yx050nQmhB79rrsMq0LCVA9H1zDTMGXAyWx9C7apSj4I7IfHYJ-k2Iz1Xi2brV0KL0_t2sVR1pvVgi9ZalMTZPZSIZQgEcJXA)
 
 ### Gemini
 
@@ -7393,7 +7393,7 @@ Nothing new to add from this screenshot—keep your weekend locked on finalizing
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7EY9v_leTIgehnVIACcuAZI0-ZX3ovDxLq9p5Xugwl5PHSX5iK9zjGgNMTDvWp4qEJ2hiBNfW0nLSnuuTMjZ8XgSK8C5K4Y2IT2PgHjzkXB2t6x1vALmlwxR7L82GvSAheQq3hvWH286tvCeTpANHbDPwagUO3l8Oz00ne82GrbXJWIjQQ)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7mvOK1bZnOUzGqmdr7BKLy0WpmC6kxE1WEUeNCUeaHAJOQnVSYqDtiP2Uy5sHWnNeW02pJ0F6KjgZC-IO-PtbqJeugv0w2NmR79QDIS1XL8UjZGN4rE-k6-6_T25JGMexxpn-16sb8gEAy7HRgU0gOPq5TKdZQBOUPEEwH7PtPWorWkL0)
 
 ### Gemini
 
@@ -7418,7 +7418,7 @@ The **Baseten Startup Program (`baseten.co/talk-to-us/startup-program`)** is a s
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4--SL4bruVMJxVB2ZsRumD4TGXQnUcXa31FrTRr3gXZg5xkBasg85ccYxP4ZIQP1wKJ-XHYfo2DPENVndlXB99t1GyBJF2d-xSPo65X12VbT9GGy3vy2bmLYqPQOhK0p6pLHGPhRHlHRehsqNvIc-dwONuWbnC0U758mfPSgkG2rqnirk)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4t3_PrzFSgIImACuebWRTnCYLqbPbDWH_daZzPu2Qct2jQGxFoyq4T0QuOze1tQMzlOgo4oAtqi0hXUNKpEGM5BQB8apQGiQz6sJDPjeXRj1ExDmfzZUTtWs9WqSyNza2YAw9wD7gTZq3wTUksUykV3yHjxDVri_amkzp84SEqwCjQvF8)
 
 ### Gemini
 
@@ -7460,7 +7460,7 @@ Out of the 25 angels listed, **3 specialize directly in Cybersecurity** and **4 
 
 No
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7rx5uDzF3vDkZk_dBjGMErxQ53JN-e9MzH5tAHtPSlz3Mgt27cjnYI6Tcl3LV2XdikzA4hJjDC2e0bn6C2k3pwFKF6V4COZHn8B7liXBKsuhz0tel3rqCAjbN9clNSDJ29x8vejt9auPx4A-BapzrukgAa99o3MLyuAGspt6LjFs9q6to)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6XwYiiJ6AAedHM65pMKPYYJ6Szn8OpVyoGeMZxnygs_asTf2pL26HUN5WPneNlYeiM9M9DNAVkOYXXDLCgdXtn4Gf_wChNmTBsVj5MxHPlPjJJ-nCHMjG3-h6hZ6BU48G5sxnxsaSbt4BvznkpSx58o-rDod-UrJt_hgUvsd6iOCy5cX0G)
 
 ### Gemini
 
@@ -7534,7 +7534,7 @@ Right now, I don't have a file-export tool loaded in this session, so if you wan
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7WA8YrT-jIGldbZldwrlFNW3Yqw_klY8YYpTvQbMKZEUtP_VcGuWDSOU1yoUyvBTn3AzKkMUYxjcNfMBV95tyeMcMKlDbEwlHGXy5JIQCX4-YcDiJIYRl9QLMMiLUHzG2PJtcSlVpENpBa_YBxNw1SmGTTuTe-y9NJiKgS4vUyzGGbt-pi)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7NbA7NNF5MMocmDWof8IcELN5pmqvwSICLfH_l3O-Jki2UYXKSj4tT3PngMN52LtSyK5CR0818lOq_nrPKC-T9AxubbbBOUITeF4N1IwDYQj1G_yaYLvaEz7wx8uTWAm5X_u89NdtDLWDzD7XCOj9wJquCf48EmY51hoeW7Ahl8aIQxkFt)
 
 ### Gemini
 
@@ -7554,7 +7554,7 @@ Log all three in your **Vetted Exclusions Log** and keep your January calendar r
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6-ZS7MU1iLY_YWf085jYvqB5sfW3G-IBDFNYC6vX-mYKPm8vAgBcFtMwrooyrTxbnjJijYpklnvjtFv9wdA2D3Rm9oK8fYa0YrOYn5Bm7QCWmagDZ7DD-XSGKeGsb-EsY0dNbAcOrbL41EFbZAsbAofMCnGBqmuViJVWL6geW4e6y-rA4)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T73z8Stu32cFJDSN595hXLL4BvMUETpi2KqkmrmzdoYf07pzO-46uhO5Lk63Mv22m1aPHBjPh4VnpZkVctDlxSbr5OEq3v05UikLwqlxTffdsQ9pw8sc06FttkJAJrjDQPK7ZhE5K3byGTKzzA9-dfB1eu87CrCEBMU0jJQvSh-DuVT4MEK)
 
 ### Gemini
 
@@ -7581,7 +7581,7 @@ Log all three in your **Vetted Exclusions Log** and keep your January calendar r
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T67mI6i5eUhDQ8EhHDWEuoUpfXHtVsytXUji5qYhZQa4wbUtFNDX0Kg8n97fJOkbK8lrYV93VubBqxxDiE5F7_jcRyf9RSqc3AgJBCtL7eKWqF4wwz5Uen7mhoLc79ifroHccVDZQqsaaUA6F2zT2bZbVKXZde3FU8KbhDZ4QBV3Xt-9do)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4gGrZ-f8LE56hf9ZztNTjMwB_-Jyi85hBj8MOYwHmvV-poaZBX9_wsiieuBw3YnP4ZBS-0gt7YZ0pFmiTTG7TkDc_LDADgvK74hzsJnbYZ2qC6BGw_ZS4t1opaQSYMPDM0QJOYWzXezd8nZAseY3B41TuTjLiLAuCQ4lIVuNLR3CIry6I)
 
 ### Gemini
 
@@ -7607,7 +7607,7 @@ Log all three in your **Vetted Exclusions Log** and keep your January calendar r
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4AAN68r0srwPCOKVeoI4yZ8IZHv7dnN19g6ukVlYpjuE_RezptUxLqa3dzcvN1hoiYdmaX2AFZkVANFOJUvPr9S1AIrRSmSkyMlHzyip05exx3XeRwqQ6Ta98nxoU1ciFswKJu2Nsj-GTsJitEufY6om3rU06I-jEPNl-GmEaWmGYlvOsP)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5i1Up9uAWgsT3en0A160Xw3Lnxyp5nIkMd0wteZFOibsKOsfRCLrFyThDLCg3T93_Of8iEI0A2kO_qSWcMla13uVWkS2U4nrJM9n6-HwtvzmSsmQi_NuBPUyx0gF10VQQjicvlD7WgNwAFIIsa33qfPjcBpAu2tYL6ud0sVxkmcrEg3YHy)
 
 ### Gemini
 
@@ -7741,7 +7741,7 @@ Out of the 41 funds in Bhavyam Arora's November 2026 list, **5 are strong instit
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T64YcZZpQ3nMgwX-Y_KqN1lOY7-z8vVU3kmQJF_MYPHOx8uncNi9KdoHQwEYDJbj7v8DnxTGmQXyI4E1leWDv20RyYnwZUo-cVI37eUTRPZ-7TYIR7RwGghEmkn5dICX3hrlS5LkyFZmhcB7yjLy-FxTE5ceVsC1QIwPBt_WAkIwW5RM_ze)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7DZEIgTAkNbkBrF0yOig4Z5631MOM-ngWkK9KlZ-w0HAOzDC0WWYE06WOXd5QPFKyXMb6QBlkJF90_iGFEZqqiMLbBKcwRZV-Ob6WBtfDI4UaHLEqUoZuBAxKW2P8thAr-cyPxzHPTaZQQVHuJ5b53oeJU3keRqidoViqFVZgf-QtiYgp7)
 
 ### Gemini
 
@@ -7767,7 +7767,7 @@ Out of the 41 funds in Bhavyam Arora's November 2026 list, **5 are strong instit
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5zxJM6K_me7dHQV0vTcfH_-kis7o6atzOY2U6WW4nxez8izIbcfbkKFzPH_zxp2HmunqA3K5tXA7vzxINPwdy12e_FvDaW5KKDNC4bi7jxo1xAoIJ9tXgK8aDLFyX8P1FISDtmsRevHcdkWurglDmOZfjc8fgqZDeXwsIz7VFcS7ijTPTg)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7CvHuB1invkCLKfCK34FnOsSVD_8y_ZAz270iG8DygO-IyDbUGkweuuNK8xCC8qxfXGB-U4B7sarDWnnRm-4A3Ulx4VxbJADx7yRelkLOYBDe3XA7Yfz8l0KbdvlOfd5SvsFRETBEQbrx5S8518OC1723QGSwa3GbpnGTd0cjF0DEH47k)
 
 ### Gemini
 
@@ -7816,7 +7816,7 @@ Out of the 41 funds in Bhavyam Arora's November 2026 list, **5 are strong instit
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4sWrzufTCEshznm4URnamXKvWI-GQtcEBEw9_IOndGRscgHAJTq7eqFIJshZoCVEAIJiItg3q7PhWVEc6lQln3sdDyxX-h7s0y0rUTvr_Cv6CN1fbY7_Eq_7ptxQ23OBBY1Fx-DKw67sww0KG4lnJ4Ie0QxOYmWr0vLl7aMd50LQEzP1w)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T77yZt4-59JeitI69cNQz-mnAddQZADVEsvap0he5iozr4dJTc0mH6xCGgSouI1gYG77HbOmT-Wr59FuClxObj3J_bOMkLKwjMz_HlUnKOVJ5PXMSYKLS-VVSjaqUv789rEr50wPd-Tg86RI0Do-OE5jyO6JWoCnI10nAhu_-ML2t1TwOuB)
 
 ### Gemini
 
@@ -7839,7 +7839,7 @@ The **OpenAI Foundation Fellowship (`fellowship.sites.openaifoundation.org`)** i
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6Ticp1Cdc8pHIukvT87eOpTBpqPEeLLw_TpesQ1sjCn7zviu-d9mMOb4lAVY230DzOneh-yk-i3tCAZwYOAeMqEBQ8UtoKDOIhqYvTitPQbJknFxSiI92vcinWce_HXFI09J6fPcz-XzEIrkl7w2L6BKY7CLNc1qXoeCbhPz0HiYQhZYc6)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5x5dqNoLbKyqlvfQrVD0O4GyC4POmd7AAxyL9vNOnoDoVzYpzyY5f_6xaMpZdYIpuLwAB6FElzQy5UnKBK-p0DZb7fF6mJGba4eXP1NtxMLNFSL6o7DCs-j7Fz4obsvshyUGfbBx7u4JnkX5lPjLCrO2mmCOhA1C2eKEe8zg6QW3SjKOrc)
 
 ### Gemini
 
@@ -7867,7 +7867,7 @@ The **AWS Amplify Your Ideas Hackathon (`builder.aws.com`)** is a **moderate-fit
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T42jpJl9iFsnsiva7wzNDpZo5hzieecJzq8Rd0TTDKmQsB3bccq3Fr9CCVqs6Pm6s7qAY6vOQJhHgQZN45GsOLdmlCJiWsjcrrR8d18HR88sK1tvBlnIfG6Y-EhLCnEMT_lvcLN55Kj1kYfCraD_sOpAwRRHq4f8gHnAPPaWY7lDHBI08I6)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5GF84fb5QpPJOtcAg699mesjA_AkM6Fc-bFD7bkQxmJWiX890NLhPS7kIakYVyRK-1q-yC72s2kQuwOQhFSZRkhHzf9AlN3TwFXtUiShWrPfs8Ac8JS2txHeg4NkjXMip_qQe7xAU2KCf0Hba0fBzAtiCDOG9URSz-WoPXrl33pxQYUBkw)
 
 ### Gemini
 
@@ -7890,7 +7890,7 @@ The **AWS Amplify Your Ideas Hackathon (`builder.aws.com`)** is a **moderate-fit
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6DcmIambiZYfB0zIxBnKtLRddsv_rgRXYCW-2q_O_1_rUE8W7lBoWwSWB5MOW1BW_ZBoT3b5mDseu4CG-3T3h5Vog-qyczYf6kE5nWoqRlrPlVlPu_GnaB3KayTCMMeqShQwVaErgJhBaH6QHH3tf02l6gB6wu9NHCaNNnEaTKcuUPFET4)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4SJN3bLvuUEA7JMSV0a7RF98SbRYsu57yLdleKYPYTb8mKJA5aYmm0TDw6qElyb2jZ8qC-1ALvz7B3MoYZP0_OlsfA8S-Qny92D0VlZcS6b7_nucZh7vVZpa1wiO2sueoSTJzjMb9jgwzsnGD7jHrqhIJ19RcY8SR_gyahSDsgN6kauVy2)
 
 ### Gemini
 
@@ -7948,7 +7948,7 @@ Link below 👇
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6Ydz-ae1rBHnvZspxybMptZhd8totoWBcmHB_6jW29j1G90ySDKROexMINK47AHVgxcmT08kSBqZ0M8VaBI7aksiJDLvUrv6gyaZdKaodHMyqeo-aHiXGSMBBgaywwRh4Y9pam9JYnWAJ-xeqTRD9WuA5X4qZY1u_vLOwBLxXdQWMnTBY4)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5iEB3y7TR6B0e1EiORlfHB7m1niBlwewsqHyY7y6VwZXF7l0kF0UG54wpM1kfiV3bKFEQTAqG71sqG5bgED0xmVKB6BYd09vD0N66zrrOcOK6a3cwT8DuExJEy7Sc_t5DjxsBsRtwLJqVn5owcDi-Cf4OlseuNXmqjHUtrvULqf1yaOAl-)
 
 ### Gemini
 
@@ -7971,7 +7971,7 @@ The **Global Citizen Prize: 2027 Cisco Youth Leadership Award (`globalcitizen.or
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7sjTarrMCduksaHhHjTgF51AHfirpZDfi-kTWThfnbg_IAMjxhfpbZ0Eomf6yvgYi1PoXi1zBx-dFrkCICLsOfrqm4kWtEHhilY706Ay4H_SkGAZri7a6Zkgrv-gmLftNs17lY0oTdfuh4KtFb9hoG4FL28XdoLX6LaR689tiX5wX6j9o)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6zWqu_SL6tpbf_GBu_ijbGoseRG_CU7Ovb4DXptEdk4bPV4shyNUuniOMFtv6AVleuKlhmKH3wGZzWDrYEDDbmPrgT67biEv85rxSa9Nvj8YSG8hcNcjqDMre8aXzceSoKbTYOllRJsPqQnl_fGFK8owFrbSnQ8BRo3RZZxV3inZD1re-x)
 
 ### Gemini
 
@@ -7996,7 +7996,7 @@ The **Global Citizen Prize: 2027 Cisco Youth Leadership Award (`globalcitizen.or
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T73CriQ4lkeIIy0h2Ulkfoz9MlBDhfVqBV2DpfNKUiLfgY5aSbjhozYgKm-0HzQOxaqsvKk1GDlNOJH-TOWwwWna3Jj4FzxH2jWcwqqFdiYWtP8CoaLl-Sc3Yofbh5D5L8DjuBLTdtMYvic-72L1eOCcozZWkxSwyRPCqzbgaM8BU6zXPw)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6ytq_1RJPSJhOVL0ERTtaBntG2nMHezAXu1vxG38afcIztBA5pO8kXNwntuCUqOJENAzuaAQHU9CYA4-jbaFJhLbdxzJFM7dh6FR0NkxA3IYNg9KWZEM4Uj-SZAufY_h5kuqVc8R2OWSMbifmwNXdL7JhCAlRpF0nt92lGMcIVFJMfbxQ)
 
 ### Gemini
 
@@ -8021,7 +8021,7 @@ The **500 Fellowship (`500.co/founders/flagship`, San Francisco)**—formerly th
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4smwMtGX4v1xhV84caLOkOpcUK-tKztogo2-Rn_UtdzG3rfxofIZm9sWuHH9HHTX1UucrjULrnJ7hxJ6B28HseZWu7PuhefvBTKTbsj2ZRjwUDssO4Y6M7VFDYutuLYpkLwJCEfGbtAySMzre2warr62g7mC-tuDW5XaShYzGgEjaWAfY)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5dnpuQRF_8kVu-bSdk6fnetV-cLe8U9KxaV-NUI_VmTISXlf4u__OFucHrbPd3_ENW8C_fCWu-0cyqpVw2eOSEBNPSQayQHggc5K40lBuMKIT5K9Urv-3xoUgUSkfUW_Ay_7xWjFYoBBSwZWNY8WYpBF6fyLwid29mKSSXvcZ6FFNgUKdC)
 
 ### Gemini
 
@@ -8043,7 +8043,7 @@ The **500 Fellowship (`500.co/founders/flagship`, San Francisco)**—formerly th
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5D8AVdTBD2RzMC2M4c_wXhmvG4rHIGTcR9MU9VFT7yzPhdf1FM0CuiIoqR0AaG4f0nNYpi_N80Fd2sKhSq6ZPjWLwy1OvXNVnyEu7_30RshTW2FSxvSivUUCabWQYQ0w5v9ehdXjbRq51Df3FBg64oeJbS9yZLzpE_glZX7xpJlokN1Xw)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6aeiH4kRQATeou-khO4QjhyF8g-rUmMWGHS_ht2AMy_g6rtVXIeIDtk5GkvghgNsSe_6RX53rhZhyFoVmCFkd6Dth136v0BWFBuorF4qZ5_t5RDna5hSdfhS-LgB3PnN-bpMXFhjErxn478N9Y6C0cKk8x_ME5vwDY9EInZqw5_agKFb4s)
 
 ### Gemini
 
@@ -8066,7 +8066,7 @@ The **500 Fellowship (`500.co/founders/flagship`, San Francisco)**—formerly th
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4NwzfoaWnHt0s1F9kiOrSZ5Dv5TFD_FdMxTlULkUA0Qm9WGIjLW4Huyz_bVZl3uBc4VcrSBJ4oL3NXweMlSIEVIoWDXLFzSMz4_mBjcXez4sQ_N-nnWpZFNqoT6ltFP7GMGBCilGd_2vGCmhafWHPkHqgk_6k-JhJ12s5-ZhS6An2uI4kR)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6u8B3KRL5Ou0Lnn6OG8TWaaX5CD0vmL7VZ3bBwXSzB41hIkuqnaMruPkvv59cEByFiGIbWBrilOgcmTyR8jvuouMo-5dkWlXosIwipTzlON8P90_pH_SIMTEUx8epjXufRGnxaciWkiqE3eH4FCk9eHLokVxj4bkZKoNFKIV6JdYWi_Iw)
 
 ### Gemini
 
@@ -8090,7 +8090,7 @@ The **500 Fellowship (`500.co/founders/flagship`, San Francisco)**—formerly th
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6P5bRlaWEYfVfoUIvwkZgwLTRZ2cf3Sqi8eVN9dE_UVhuOp5Pn9hR_GsvnSexexfYH1ncXn-6vB7ZXSDrUAcRg2mx-1A-0g0TZ2kEfEyR32kxNrluPeaM6zSoDYxWblhrXHimImQrk7E_CXYC_BXQd-qiNuqQq51-31KKZ3oi_YA0iRTa6)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7e8yxB1Iz_ZRwK6Zr8612EUu5CTWZJc-zhDtwPaonD98nzQk_3tKhDpKumNMZLd7dcMzGpVe32AjZsJXP7czacT8qqCScKWUrydVZ72IghWaoOdY4tNOF0UMXq573R-X9lAeugu6fwVbcVCeUwW1D-QvKGBwrKryZd9e44I1GYs1PTILWn)
 
 ### Gemini
 
@@ -8189,7 +8189,7 @@ Do you want to draft the **outbound pitch email / portal blurb** anchored on `ar
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5BFPio9s4IPVyh6d3Giw6O6xcHmkQyEqHri_3iora7D9Tq0Wx7cDIfSBPyskmfSu0EOxYsXRjGrgOC5o_BOlfVqaRPZ7vTt5FFIXe9e3_HA6KhivPTUSKQI1dq75bGEg3_GLVvEJN6SS78Dm4RB0jxFWr6zXKQFG2ypKpsnF1BacQyRlk)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T48ETEKYLZPlzETx4EFNSa0IAc-8D9X1oLL_AlMGh0qNu8Hn3XYFC3ifoyygwlUJY7sPm0Q-zy-cqSB6QBEhqbxHJyOF9NyO0aDR3MNwS7kjGWy_dxYHak0wJ_yMB11UtGdb5R6IF0DrTxkERZIovh404ZOVkkjbxiWgC8AOrO7ERHQ2dY-)
 
 ### Gemini
 
@@ -8215,7 +8215,7 @@ Do you want to draft the **outbound pitch email / portal blurb** anchored on `ar
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T71j_jkDvu9QyF7-S8AsTd7d_XDSf3TTw6fFWFXwXz5D8p5kVkNjt8BGynNGht7jlJgRtAAFhdmDu5bqTFvKQ5rWBXUOBAh5bfuJNQOj5y5n2CZOWiQNZMdKVQbF0RsBwfZyf9Csc7LClL7bPY3cGKczVxMDW5f90dTqKHpcI5OR71MHjbM)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5wIcpD6iv0VHF0CKWfeGbIxmWLrppfwZbhjoU97-uONCLDuM-e-1JAKh3jfrXS9BryD85mSJCo52Qn_OzkVHXeyiUQRoxGM0dGPhvtu-leqbAMhAa5LbxNHR8EgsgimOvNYaoRnxZcFe39FMq7nZ8Gh6JKeHDFrXBJlhAh6-TtXjPFX3yk)
 
 ### Gemini
 
@@ -8243,7 +8243,7 @@ Do you want to draft the **outbound pitch email / portal blurb** anchored on `ar
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4iOhQASE5JLl40_4txDEckw4O8Rv4EyfPivwHsteF88bjj0MgABR6r8ukewIizSCpONSuVIQ5MIcQjdJZopX9A6gf8XJkJA17kDArx8K9qxZkUtr4dzVsJe1CK5RsovNfFLkbwtEI5tAtYHu33bZkmDo-P4AZ1cXdMDsDzgL8cErZOU-2W)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7U5sJ0MkLMICnaw1xeEHKsMeHPxUTJyc5vbhepvCFvR4AQJ0B52t8BDymz7MIZIhaC5w_bWYM1AL_WTwVIefW-Pkedv-6oWjVz2SC-UIbZMAaNJTr9vb9qeEAfZ0dwhZJ6Yq6-lJet8wX89WCvYM4RgTNAcImHBRgPU2RcAcQqHOiouIr4)
 
 ### Gemini
 
@@ -8267,7 +8267,7 @@ Both **Circle Developer Grants (`[circle.com/grant](https://circle.com/grant)`)*
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6K_9PwXHGd9XTI1WgSaKZCpLVajis5S2u3bZJOXvPPS2EEy9GuKBknwDLzRhxcuntCGUHB8s4Zj70OiVQnTUh6QvHI5WeROoFSz2dOGIpvsaZ9EhI-TV7pqT4Wg3daZBgtg01jSlEF87d0asjDbwFRg13aNrbyrH66-LqERp-r-0klHys)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7q-PaypinbAdyHqgJe4Kxuv8DFlUe-BB8XV3_AEGocVEcPNtGocx9kV-HIN5PbiitfX9rK2MQdi5V6nBWg1dt8pYLmekXuQEnyBqxu0lLeEjkwuJL3H4Kzz-L6RdB2ZM1W-0rb2cwAaRQCkPUyyFkJRlCbSpaxTkaVOLp5KWbITMAH6ZGX)
 
 ### Gemini
 
@@ -8293,7 +8293,7 @@ The **Harvard Berkman Klein Center (BKC) Fellowship (`cyber.harvard.edu`, 2027�
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7BG10nk1WR7DNO7KGi_eXB3H4G7ng0wvwJVlTZ-s9MAmRiy4F5nI9xhuvy8SqxBOE_MyhuCecI_PbrwXXKv29iVgBA32q6Yuxa-hk64AkXx_8o95DdAfoukVXIO0dAWEvQZqHCe1iYEAZJrXZEkcYzoALsyGdrpRP46IP54oDgAEe8VJ-c)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4-h0VyM1lRYn7ol6NqHyROsRsI2p_U8ZPPwOc3T1OG1xeOl-LfhMZLRRHvzQSUJP8WSPnaDgg4c8-yVvrGYr6fbi-zhQmyCg9rLl4nQ-NPxKl61g47j0k1R_pT3XFSD8JyrhoQ9eQNpOHHgz1MG9ZXURtrjHOjK_y2kl3BT2wd0cFgc4fQ)
 
 ### Gemini
 
@@ -8318,7 +8318,7 @@ The **Harvard Berkman Klein Center (BKC) Fellowship (`cyber.harvard.edu`, 2027�
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6CpEAX_Y8w4zJxKl4OCEjVNPH8wiUzX_FMPCf21dDwJV2pkGkf8QAvqeGXFZ8QxULMMaalahWlf9lR1rG6_zBCKdMvb95ejVnXaLR1HuWBq26rYCi6P5vv3Yqdr9ZSjqoa1l5ABSdY93WhuHfDmS_uNXRkgkJ4w7g4-rJ1zsS-QbNhJ3lC)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T51b5DjKIM_Xc4MmfOb_TvgNnLjTMekrQJH8_JukoQj79jLY7lpt7wHvUnq-6gzOof-4VmTBugeFWTB_0-aMWOfGNcBg7w6c_QVEjCd-7BqTVVn0024Fx_NgVGkYoctWzdANlaaxsEeZn_kD7DdXoYN6VHKIEzytkbaET4TWJucYgGNeI32)
 
 ### Gemini
 
@@ -8537,7 +8537,7 @@ Both UI methods above export only the **currently active branch path** (`< 1 / 2
 
 Only these options I have for whole chat
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5RfAI_85QZ8iD3CmmHK4FUcv0iF6_RpAXKy-EHCaghBzRXvBEjWZKcWf9HnTiiR82LjQRabPLV_qgePCzVmKYpEPtInYpeUjTNEqJkv034oTm75xHciBthO2WADrRwtCGt8px111p2Lrb2DuwqViVf1dfsfQ0PqT6Pxp_B2CUaC5ql375y)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5xtag4_ZQaJEvUVLZU7u08AlEIsOOijAtt2NUNIvGxLWJeVc-5_DXnF_WKzR2ulGjBM2dX-yonrPW0TQ6B-iRt8AzXrRGyDSjajHCylR4KR2-_bM8FQBxDhzgjFu0HZLcBas0v6axzMAmtVNE4eNLoF9XMWdPLVsODloJU5aV9mb_Ulm0)
 
 ### Gemini
 
@@ -8912,7 +8912,7 @@ Paste this directly into `agy` (close other heavy apps/tabs on your Mac first so
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5ogEcI3L_XnhL0haSUhIk1CSr9CpxfoocCKRRFk8xy9M7WP4bmIzX4-OGHxkDaTeZt0M1VpeWWgoTTxDG_9fKYUWt9kgg3xq7RR6u01xwBX35HG3hhXblrvMPv-4Pty-Zpeip749PV4m9D2k-ZBmH-Mf_TxpRjacCcGBjZVje72gidWhM)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7y_wK0kOFSKDQtJSmM7qp8uz2YrNPlxJbhPfIdJxLTBHB5iHyjS_ECtgBRWKsju0zLaS34oeQNPTIGjHrKalFBqCyvULEe-N94530Ot9qng9i5Dltjs4FbgSzIy6oKvbCLo-EK0mgsXMcXMeBQ3-gVWlLeWjiPrWrF3mt5_PMlWjUr9m8d)
 
 ### Gemini
 
@@ -8937,7 +8937,7 @@ Paste this directly into `agy` (close other heavy apps/tabs on your Mac first so
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5ztY4JhM65Yz30Fb3fMbha7x_boS0oEiu4cJvUXyO2n3sarlO7aO44mQKqsuEu7211VGRvr_XH-BgTtpwjrepVqxXLXddCF897FWUWOsSS8xZP2H49fk4ieE5tE9-cbLGoqzNOUbN_-c2hmBqB2FPbfZLKmd2XI_OHjM3bi1Dxo6Mst-MO)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5uv59qslhUhS121P5uAWb04YeRjtjmJm2ONK6yYTUYErOJuN8wo8bLWjVc5uHrbIxH6MNhhbU0ro667vZ7bwmD8RW7vby-87FbMLgmYKa6Xp_BP7YJ01ncMm8drBs0BQ6Zq0peFnd4FN3VAcyxQSTVBdpmjSG_G2faapImgP6f1lnsL-1C)
 
 ### Gemini
 
@@ -8963,7 +8963,7 @@ Paste this directly into `agy` (close other heavy apps/tabs on your Mac first so
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6L2ohSeRtkIXcu8V3t4fajvzosEy651p4QOysoba4WkjEA8G5pa7gwQzSvWoTGYvu_sCxE_xOEaYjPqGblBCT9o-jGZs-Xy13jJz83WXPeDozllEGjuuYD-8Nt9wPajP6rot3z07nHbWoC1f1K_Eba8dIAhtqg0UGEJj76bmA8nEeJogFb)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4jOKk9yEmo2smWu9djzjdANDIHkV1EbOiBeKDrT-uA7SwoBAs_lrgb_MPKkXHYIWjRNjY-rO6kyJv_See_Rd2378EKxi2XOvvhFycTL-etTkUABZ3HJNjNicjDsyRv0Fv0NI4TJtJEPb5Xgp-B3bS_-Cp8_BpNBgBpstrqFyZIZyJYHpwX)
 
 ### Gemini
 
@@ -8985,7 +8985,7 @@ Paste this directly into `agy` (close other heavy apps/tabs on your Mac first so
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T45fjJAf7nwm7IREUv81uyLw9TqqvNA_eGiULMdB9k8OX_fdVTJonvEVtAm96cGQ92ka3dHLeXq6OUHtAXtuotFECLf26s20I0gOc2T93gViBdeGo2cNFdgDKp8kG8uZDajndAaXQeNQqpyyg4dqzE17S7dyXsrniI8kFzoTVxM-RYPKpmj)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4R7gwY88E9irqmNwgMi0XJH4_SKC9qUj3NvcX26lGqNT7R0i0LCJBxpVbv_K5GYLeT6XqtejXNqsL7a6Bap5kPyPAnrzFi0NcLm-PSJ_nPvEPhFcrBRv5rj2JeDoKKvzoyyZ5ZY5jJQmePibr80Dw-7hwXYIf4blTzSpb7kOnWRGQtkw18)
 
 ### Gemini
 
@@ -9038,7 +9038,7 @@ Nothing on Jackie’s list beats your active Wave-1 queue (**Asim, Array Venture
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6FmT41AL0M5oGmb4KxvOPHp02ulnBE_pu7n3fUW3Y6Kx-6wPokP2mTb3JUZD-79Qvi56JyFTV-dECppTZwpxc8o00PhNbHNNAyngpqqIEt5YO-wdk1Th4fDPa7XfZcKiCpZnZfEbNEzf28wxfJCVOyJcj7-ES7Q_fgNuWmgi2pDpt_lYwj)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6HVAfXmIBojuzgzFVswczRPlmrhCio9opqrmRDJuIcasK1OsNVYSz4nzgQYTJy35PCoCccglJ5I4OmAhVkjUOwy5_-MOPmCvzU1lKzwB2v29sIkzNGgGgXAq0gyl6hy7hj3cKxBEfDtXrv-O1Cg0KRnG46YTBr-2UB_Dg74vNid82sXQF-)
 
 ### Gemini
 
@@ -9065,7 +9065,7 @@ The **Heron AI Security Research Fellowship — Cohort 3 (`heronsec.ai/researchf
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6xS936aWEnHBC4ZWas-bLPRy38IJ7Ttt0hubVLv5zZpeGBrTr17wdKbYD1LwYY0UJdtZ1Lj0pFHy2N3auT7tdvn5W39sp8b-UmoCMT81ca8pleMZmsmxNXkJ0ehBw4X3eqY5GApaK2JqkKfTGE7Q8XsIDUwuVS5HxNzt_VeEgrxGXP7R4)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6QJFGo4BxE_Pa6XuKTCbtcPcUMxytucIMty_EvrvjP7ygLyttIIOI_8Zb4xwS7Q7kNqBOyeaLP1KtwOheobBC-xvt0DTNJnIlNU8ntFoiZ8jt_a_hX3TwHVk7ycCFCKjp_3SVK4gGTyJFMZeifjGHh-FejMhMC82vYkn204E_H21Eko7_u)
 
 ### Gemini
 
@@ -9090,7 +9090,7 @@ The **Heron AI Security Research Fellowship — Cohort 3 (`heronsec.ai/researchf
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5Vpu9DoHN4lHOCtSWR9Al6swyk46fsWCusvusTmhjebdI1FElpyWNsSgHOvDqIQtT4aLMcp_hqdlWRxtF8RtDYtv2frPytUClnMrHCiDukK06xnoYbDm1iusjbECWDtXu0ZEOubsMwl7SbZzNk2wg2prJKIsiQG6n-WoqW-WWztlkPG5UE)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7zMEFENRA-xOJODAu-ogYBrsA4sYLrZK89fyULJqQkyq-GxFUD7YmjkdATEKziZVlJ_yJFUUNUlhgPdpUKgCdgG4Iu6SGjDXUEcJ7F2mg2l5glfdNkDhleEO3xFqxTvXlFaDF6-n12hwFcE3XXwOACh4mgxTAjTTJ9SdcQIFztfnHZeyuM)
 
 ### Gemini
 
@@ -9117,7 +9117,7 @@ The **Heron AI Security Research Fellowship — Cohort 3 (`heronsec.ai/researchf
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5E82OUxgOTK_dEgkCmGn6B_aVW-U7YD66Po6U25628Fb6bRoenC2ZY_huffasbeJmui1GpbVa8IBNjjN3Ph2IjZOgK9-lS9i02SnqvNLrOw5bxVfb5MQ4_LPRJz7hTtoAOo_49D3N4l2IEgn6g194sOwhC3IpY0LT0vT6-bqKE23C5Z9wB)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4XGiHxDEAsE_Agn1gOl96bvzaxPDD7djN_oBPmJ8LTbF0bbkte4iJFG2j2b7HY4VECu4v7gbd1rmhnkko7slJK-uyWkEvmYF5_-gqxrKYiViODUqvhYbfYmHnE52X_1GmEY0rRxCFAjnoxd7uibgLQkQ7AX2ijp_anSzd-R1CRF6tAWMq9)
 
 ### Gemini
 
@@ -9144,7 +9144,7 @@ The **Heron AI Security Research Fellowship — Cohort 3 (`heronsec.ai/researchf
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6xY9mYu29HVG_vRyAg1Zu7XhmtdQRF9aMbwsKJwrr24gg69j97J5jNMOI2wIXlIPWd_HA6gmJeRqZC-HTlp3wx76Jcj82rER3mQhJoOqGOe-5q0KUyqzt_y-euVNQT829_iuZHNv4pFYa0NFTydnfZqThx1rb_hv1VD0Kfql0lhDqiatlR)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4XgDhVKs7OXM1kYEIWIjbPLXfG6PP52TPGQY8SR1hmorK5_JNdN23ZXrO5xH5QLvlNfOwHpuiG6xOH8rlcgmaIfzSKWJ9q3L9l8o13KYEJtBR-f1bzQ3XvlaZ-v4O3U3S0n5O7qxeTheEBFQ3_1qk3FrmtF1XJPHSaSFM1AS8E7kEVxIrl)
 
 ### Gemini
 
@@ -9169,7 +9169,7 @@ The **Heron AI Security Research Fellowship — Cohort 3 (`heronsec.ai/researchf
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5hpHov5h3gRRHo1T3lsPqhaT_kfo87Ih-_L25Q4wyJ2731v-I04yQhbLFnFVnpTnBMuKDcYMI4Qot-ii2pdHZakMEukDMpHTBWntYh_bG457Pyhp4UqbSloWs6vRhr87UDcKrbJUQ7MB08qtZh2delV7GA7gqgDYM8KPatlsSeDL1akXLk)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4hCEYhhl_q60laRZauoPnjSe2LK8kHJE8tGm7FC5PhzI8zAiwORgMOe18-J7E2BljCH2_fz0SLNHay_kTVWWte8G1ff0jOWOvE9AB-JJgcr1iEZdxDAPd4x9Hue3ldnvowZ_k-THv5GpOvqHqjCch-U_VqhRynsDpUmZGc8BOjsCGNeOog)
 
 ### Gemini
 
@@ -9192,7 +9192,7 @@ The **Heron AI Security Research Fellowship — Cohort 3 (`heronsec.ai/researchf
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7QExKzEl_Vg-1G4fjTHQJidolFt7mijFJUM7dICSk7Kt6rEFHf_NLPbKb1GGE19Z6npkDdlgY92hp6H1_lJZ9hEicK0T5lHFnlMaAn4bmCOqVKFKGbcxK4ZffmmcT37KaLlO8OTpwbTH_fA9uFCswA6j5EzVQwsbzyiJ-j9IWVRpSrfX9l)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7_01C9rdCMB9zSGxe26TSuZ5rPWLtD83L1aIx_sY0LN4K7O9VxOfM42S8WupiydQyX-RuCnPCq72m3Nc00vT_heU4UlAODXAmyrl89EmdJsctzbHOxnKwLygZ1uucUwp-n3-4QezRDofLh-PnvDFjjaW7w2p0RnmGnzffRw2M_Zfz7-9Tz)
 
 ### Gemini
 
@@ -9217,7 +9217,7 @@ The **Heron AI Security Research Fellowship — Cohort 3 (`heronsec.ai/researchf
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4jsx_u5NFJHv2eESoiRiNTR-cPyZcMO-VHiOVQfPtmOPo1QpninoLN5dmESAyccizDsgacZ2bFDdz1Y0jGzN1pvpkh4Wt_Uf9X_fRK9sMgG-gUyXbx8vIKn6rXpSfmdXiGVzYhuKk1sE1yg0Q1dZQF_BQX22RjnPX7BJqYf6OgiUfodk4)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6m29mlqIIn-dt7rUxkJ9o96wKpIPoh72-J3bTfmEhPLtoXNCidfSDDJjXtguRqTieo4mZbf36b9hQDnyqB8WpmK56YdqHvs5yM8bx37Tp3pzMPyQnAS3TdLLQS3l3NhMT2tNSpUaRInHivZKuH2sjG8f1xf0bP6YrIwsu4DDeJBnabn5CM)
 
 ### Gemini
 
@@ -9244,7 +9244,7 @@ The **Heron AI Security Research Fellowship — Cohort 3 (`heronsec.ai/researchf
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4BpyhcVPy4E8h-6-FDRITI6ZlcNNonhJfDaXGkRgeKTpFqMNi_SJs9eyJ_rCPTiGi8dSHvahJpygDgBTN3a88AqBPRhb67o_Y9uC7Z2ZcU0olMkL4KZMdAySHJjZVcQBeL7yXLgQ4hhYEkocFzzNOmU2MauMeXWLdII3VMl7Kr35z7FZvo)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6LB5w2rUyOlvt5HjWTTLG9fbOhUauqeVnB_d0Fx88Cf5zVBLW1l-NGn_DaI9jVvt2UuAlV5XgyEVkUkMaJimdBrrvObG3btiAPtbE6fBTHA8eIfBvfRwMy4pe7YDnUOyfU1rwokITPPt-yPBaR4uxYPaqVZVU-VKMKpvngxbDoAfCgXIU)
 
 ### Gemini
 
@@ -9385,7 +9385,7 @@ Would you like to **save/work from this exact file as your live tracker**, or sh
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4Z1buI28opHZOZzFJAo8B7QgUQnX-CtfWnDdtGRD2VV_IC0VyYJ5ptdsMwKRSuBMCK-Mp7mB-ta-6nVeAW_bydVQiwEddq8e9kQdFO6FJA1k7ofHYY2ae3hkWBdb8yxsThQR5JhNxdx8TsAfFArmSoPWQUq3D3ZdmLvO_g4UaiJ4XA4L8)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7-sTRvTMdfJToAynGujc_xyYF3zo_cuHZM1UF5I5sVs12-EBpV_1B-bSU-P15KgOqgudu8ubt4Wa2p3pGTeGnQn4OFdNDReEIyhhEsBSU8Cu-m7HbCDIW6HhHlB2kmnGIM8Xp-CgnSTzSAHkssNlQKSS2ueTiXbNY9jB8BExH_kFe0h_10)
 
 ### Gemini
 
@@ -9411,7 +9411,7 @@ Would you like to **save/work from this exact file as your live tracker**, or sh
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7bQprzXI41Ul1FsxjYjfCJKC7eDRPNBwSAy8bMMPiN_7bo-hrtnzh54dg8hJmGLTn5_9d023gIkhg6aJHvGa-De39xg_ONSIIg-dT1kOrqvm9YXKbwQPKHjoxLhfUuJVfThSXzsYDn2a9MX2mPwApebgmEktjiN7af_C1u9_3qTmeSr6U9)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4ZOfXEqEb8z2KBt5CxM29qc63GQTmBoZzs__wAeGyxAnYgwhBDG6wtUDDM14TZHfIRHVkfOxJA25Bpqhg0F3W8NYooofwn1KAHKjAvwe4rqkY2VGKCys47lfJKr8ecFbqPZinXo304GmgtrS6jIvJKdoBaW6zks_xnnZ818QN6VfoFKzrc)
 
 ### Gemini
 
@@ -9434,7 +9434,7 @@ Would you like to **save/work from this exact file as your live tracker**, or sh
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5B4Ix5MQr_fOiPeKiq6mRBWF-_8IOcGVpiRfkSJTA3saX94cZbQhKjaGc98VX3IoGdgsSkIl4i9vPQLmadjJirqwGx7fkubVBxQfNcmD6DlbbetT65Jt9GNL-F8f-9iKWULEKHSh2GtkkVPgwYwmEXVPLVoYt8XaeliRe_o1G0wIDaug-1)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5BWVxVlP4-iRwnPVA7qNFAfSKktjDb7Ky2OgeG76srO3096CyQJhioLf5GELcMZrrRcEJZkMDi4SsAbcldRUGiuXRa7Q0TGDkampnCbsNGxHc6EE7OlVPTn_kAWm0OOolf4utkXru4cdrKPbkPIJ_FKt3sAJUAJHp0K3Eqy497iKEqTXA8)
 
 ### Gemini
 
@@ -9458,7 +9458,7 @@ Would you like to **save/work from this exact file as your live tracker**, or sh
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T57fyhrIxrNSSfifowhh3aCBL8Cv72P6LyoxU0fAwKQskqIThND-_nRfRsKZqNLjHFjNlMGvhUmWta0gMIBVszIt7yXzpJavR6pHXjfNMeR5AqWriVR5ZhvCOF5ru8bCYgZQbaSt2OppZDZGdhl_p9iSkNZWhTy-d9FGdzrCBST2-fWE3p2)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6fmzGZK6KPle_9MpRlCzfMe-1mSIZdNE8x5TxRZ4mVejEC2Us_D--uwGL5Jd2v1o59yDPa4asYIlvxmgdWNfoC4enSq5leTkr8hzRYjQQbsKW8yfojSxMrvhuYbkJIJUbqOfbJQayGlbF8LW9N8mTlb_UVFUGttHi0xILlGsgCnOSh880)
 
 ### Gemini
 
@@ -9494,7 +9494,7 @@ Every remaining item on the graphic requires building on a specific crypto netwo
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7WXYhOyrsSxIGWGHjKUTFHyarcH2xWVUllEUuAi3FhFDcJmjGgdJzzS6bb3MGkJ4rKkRqVgloKMrvZSF8NIf41wAxc7P0WkYQw1EUGJ60n1hjPY4NMXAWN9-9aS7ZREpJtUdBNrk94XYUb0qBlhsp6MVZHWWtbMfwDkPSv32Z_AsTcXQno)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5KZ7UMzXiWYEeam91lF86T9Ds8-DRl2xePFbYlFPxRmjKW7kyhisONHScWJpPjTXJb1r2j_pdHa3ByQaojOT2Po_1xo4mm0hwFFVp0S6suMxeK2Ic3hi0peyYsVpfqPoF-mdeK_VDv3BRB3YoAfJfTEg90DfQcQ5Wy1c0XIMWGhR0GRY_0)
 
 ### Gemini
 
@@ -9517,7 +9517,7 @@ Every remaining item on the graphic requires building on a specific crypto netwo
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5Dfhyj7OiMEjCvPn4eAxXE51UV929H4DEP4cJ4xMBRqqj2FsDG77IIaHRtFonW3VGyWMBICs7V8R0xuexusk3IMu1ermsBATWqKiUNUemdBgTHnhGcY2TD28dkTaZ7bN1nV1IoA705wwj_Ne_441PSsmRS5Nvr-euqXWmFkeyL28Hkg5Q)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6JW8xr8N5bHKh3E56lrTVL3W7yNI0eyuFh9Bd6K2iVISZiwnao1tRCHlRgDyEz33dN47caKQwe7tLXZHfYQrUsN1-PQoua6LnoheyvXEZQLaTfkUymbwyo2AyijhFUHaD5xaWx4M3E26Ne3oqQ_JwVH-mKS4KKy2e_Qp1tl3XY-B0yYA)
 
 ### Gemini
 
@@ -9540,7 +9540,7 @@ Your immediate bandwidth is much better spent on the **Mozilla Foundation Fellow
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7pvlv-K_jfiVA6LE0sBP0Zux5CRvIEh-80niHkt2Ed_XXiZuXdkadqlIaPJC20vii_TmFSQV3481Z9uxgSQyQlHwl73HWPPs6S9JtCbKgFGODp-29NzThLfdAJhLzB7UpRKuNx9VIHLq9QSa795N3Myvvz8k5cWQ0964ATrT_rwpWhM9_4)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6obLA5mtvexR0MweeVLjJpKw665UdQVlPjn2zydzVkcJlgXIQs4UbP9dYUgMkLInCyXhJYIxpmqS7YLzDY3V1keab-Z__WzkiF5UczGKOoES7Jl1v9Y9AcQ4O6_-BOBwLy8OTPY9hZrpjYuWZXAwUyf7GjVFfiCxZv1NZsSjUiMTqOjPF9)
 
 ### Gemini
 
@@ -9561,7 +9561,7 @@ This is the same **Collide Catalyst — Winter 2027** program by **Collide Capit
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6ikqsttgMXCboDIZqJl24b8BsFXOhNzd0-fA08nLi1NrSh_hlAvNrPRhaiz-BgoNRe5oOgVCSugsm-HeDBpTazrezSwaEVs3Ygxro7J8phofFBDLUn-qJBObP5jZjZFZHFu__03GkO1zQmRfbc2XoyZdfZvRW-lz9PgtG7UUp8buCvc7kj)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4x8zrmTKRRJq7Edx0qjPgYJjTcpZtvGYOwYk-UswvY2gNCGAswOK8wiJPsyELoy5zZQBtDHiICyKyAlAc7hVZLV0kx8EQ8lkk4Mrw_gOljgaVR-VMxzSGxNpJpSYJqs-Ti3eOyyGe7jCe7K0QSLJqV0SnZSr3YvPxP8bKrjUL3Ln7ysXz8)
 
 ### Gemini
 
@@ -9660,7 +9660,7 @@ So your gut check of **$5M–$10M** is spot on as the market floor-to-ceiling:
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5Hy4LgfKwtsrf6z7yKwUIARskLjYmbPxhRklWdseLx4M9Wf0Ny_tn6rwDfgBfxcqwO9qXeMeW5ZBAoo-aAaZnVTg2DSAqklqTHVdEO07BwJOcpHNwYojzlUSrcqpslsidgMrtno3yqNHN7FHpaC5zn0WACGPbMPKnPVT54Bu-GRR7DSdle)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5kvWEYMTMezgzn04Q2bR0W1hHJW-CpOdyOQwRBtXMMCTCm8xJFCnMqYmxOhzEC7O2KhONmKNqR3YbA1QQqjFNvxhFh1DyMIXTPFQEdU66H_YAtOGixYQDAMqbdJuh2C7J8Mm7tjqPIZeGIJlxTNLDqzpX7etAB1XoKibUMa1olQjnsUhE)
 
 ### Gemini
 
@@ -9683,7 +9683,7 @@ So your gut check of **$5M–$10M** is spot on as the market floor-to-ceiling:
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6AhjG5-VRCxyk5LVK4VaQ_o-Z0pK6fhEf3ZrrV--na8lVZigK8jUG9PVe-5nKTBRZuUt66Rzbr9TGHMTF5Os4BDmTcMv_uvMJy6J6pnnIaBO6-ILjfFUYFhtgzPfPOVbiuqnDMpsesdQftFT8LUhe83aIjGgvwb7VHn5rreIFMSjLIMk_P)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T65KVzaKkuwAbxSgqiIgXPkFN2i4yJMTw13pjlqWmAo3gAkhdaPpQ1XY7TwNp-Nlrfj5FGArH4qvVOHursyb_x7V9XJORH_B0LUK9wmdeSPR0HMxlnSa0yMRiOliwEQoi2kML4Se_Y1gtuh9nC4rLm_kUwg5TEVj6jbWUs_SEk-rBiuIKlL)
 
 ### Gemini
 
@@ -9702,11 +9702,11 @@ Keep skipping `[rightsidecapital.com/submit](https://rightsidecapital.com/submit
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5aVtf7RUUTDBwCiYyx4MZABli4TeMtGcEmHMLa9iYrxuZucr4DCwzHgSj_GPZHn9kpm9Db4ycp5jTLvJow33m2vH70FKGAOnqa5CzT6otUWV3thw1tbJwDIwDNXpuOCdWYBpp55W6YwySLrAw2lk-GAuaolYZWQuCHHJ8LQI6E0PykQNYO)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T61qN1yD2D0Jo4XJLM_WYobFioRS6_hvhWSEef4JprzfCviw5FgsFWklLUnIofoVX2m7Ug3MI2tNUd2zrvlSJG4EFINC6XsDu_yHcvxkcCJLnZZYYcz2x_lQWDABMxNgHWKKXVbId4sa5UIJnl5mJ4Q7cpz9zqv-89Vnsygu5vazYDlF2Xg)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6-vyNt0fAZE5w2SWbCzFUDmhQpjkOVDx_E_E3nuWxo4qK__y_L-qmYsI_f-5tl9rT_aI2sNhDviROQ1gtW8Ewn5Df9lvauJQImQkwqtSIBLs4Wjoj8XK8aIGQMDg79VLt5cQOo7OOTOBGX-sokryU5iBd5-uic8wn_4vajyCIm8Je6D4AI)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6lBHCFmIdQXijTqDzRUbAbEODh3j9mmMOs-WBLyctRsEMXzPU9RIpWt7uYFv9Ycksec9oNLxwuGgwFprSn_2_5KWbfZAl4OqBempVhKseArxkg3iHYl95_PONCySCgG1TH6jTknt0V6IEbdtgzBYSnh-4TS_b4uYA6Y3ikOQ0vYtUNOK7_)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4gCLpytqYzjgATGe2iijJdFdVuxtc5egrQzwRervbGj4uyIALbef6JrtiqUAAKzYeTOYGPMronegZ0kInIvD239apvp77BVroZcFs1jUhBZxtKjIv0F-jt4DM7ts9BvfBDZjdsf1izrpnGGSQjWjriw-K4mR8VaBQGikcz-P0wW06zd6a4)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4DNFKfvzY7ZlMe-jceEN72WAzPovMmMD7QSLpqDK-xi2KTxUar6ko_SzEnoChedTe7kOmuku1Rv1LzrGI-4eJdsRAICsVCpxasXTsRRvBmzF-_PUJ5jTq1WtWCKy6NU8l0Qur14l3jAr9-cdL_5BTBY_Y3EQ-yp0xvqMC8h1v1Ckmv3MWx)
 
 ### Gemini
 
@@ -9731,7 +9731,7 @@ Here is the clean breakdown for Interdict:
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4hYB_aRTPS-L-QQvU40R8h_pX5WAtPLP-CtwSQ97ZgDLksIeTOxKNez4n_qc3QionFezh9IPhmL0EHKiijJ2fSLXuIOLU04_b4rLuSGP88oBElubY9nXXKzseiStbSiQPER6OC5p98LiN-zLkYaKn_S1Y7VwzJkyXqeQxxbloLDoCy_VDv)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5vX9su_clnNjZsjwhZbZwEb0jnvJANJQ17L_VyLgBWe4cbu47uFQvtFZsWlSmyCdtho7RxjTtVSp9sWJWTMDDTef7MHcUtFkdSNX-Gr8cgE9Xe-DYNw6xNzF3KhJWzv-m1NDAzBt1i_O5tNl5TemboebHgCn4MaqAIDnLZr82ulaRZxtc)
 
 ### Gemini
 
@@ -9760,7 +9760,7 @@ Here is the clean breakdown for Interdict:
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6eGGjpS3zAOu4sIW7v7GPq3MsT7RHwb-HvHbb0DOTYOj-hLwitzvU4cY3K_VW4vZQm1wJVbNTbtReF4pzyVTrH6-vkjSX9N0P5jPCA_Uk2TzOtCDjAgXsk4o7A1NB1GSQxQX3mwjZjiypXcVWshWmuFLTCnL6LfXWCr7CbJ2YaoV2aweE)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5PUjXM8sBkY14uwHXpL9y7_qPG--nwbQvvo74-l9RLs269aWzcAUT4me03sGZZGAi5ARMiPGHPGOlW2hmzfwEly56W7HCJ5e3nVrGDdMB1ywSOhJxAvQCcW-vswDhmaVsaAi9xk6LtObfK-Pisam_U9lEs9gSvhy2rIn_49Htxu2QNuKY)
 
 ### Gemini
 
@@ -9784,9 +9784,9 @@ Here is the clean breakdown for Interdict:
 
 ?
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5WeTfJLaKijYG1scjl3ZJQsGhq7swfdeMiN1R9SNAzraNO3Tdj5bh_EROHyEMEBK7KJI2UpnJzLjbvUeE8iWaj8QgTCHYUq-7s1Hi90ELI1v676579ko0L_8tz0qde5HrDfnzHfJ9zhiTL0kDGb8hA6uJ4xY-_-ux_LMZinbovZkqoSC-6)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T53YrmxHEsG-r7UqOZWeybmDemd9e0ECrMgPqqtDYflTLr8lMthZwAez1Gt0oPNMtm_jh9PhvGz4wU_vl51DPp9tUDT3pTK4858a1vj3HQJKg3SoPsqOTcU-3qXMP9BGR0PjomCjdVCPCSm52h0G7kdQGCQD1Ihnm3uCsRg9zHqtuCv_iSm)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6KW0ExqH1fcSujijZlqPqCipGxgTGso0gFH8GJBR9WrGLqXuiKojLmJoPir6ue5uZr8yOZuswxzqrLEhYBh-4wOVc8tTclDRcnzQPIqxqcmxtUVHtNlDde7A5JjhtlyW45rMmiENSqzF40unsXf4Zgtxx98Kf4lKnPSCwEhyfF3IECwS2Y)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6M1HE8z2OVUlcPWxYRO-ZpAK-N3b8GP6OVmu9y9KhlmkRByuIFvf-YfW27hni_BLhNkHsAxhp1px3hx7OCXJvBqSzI5c_3zmtg2B9SNV2p8OouwhpRceqlRny8Y591eGDmJGFSOr7N_VacTeg5ePT3KyOheBvzh49RjIzxul6RqiQHfc40)
 
 ### Gemini
 
@@ -9824,7 +9824,7 @@ Save yourself the rabbit hole: the **only** new link worth clicking out of all 5
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4EBwR79lE-J7_a3rXHt9HP9HksfMCUJkhrs-hFYZmKlJsz3X4uotI_va1waNHN82kBu21g9RaDqRvb_ViZZTwQBy8qeJO-bbxAIAVXUriPHZlPo6bH8lNXPRMEunU3BvBBTwUtKFkhKnA7wy0CS8hKJqjGWnmZqRjvksJCFgcRTlOhOGX4)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4ge-SyloBQcjuWAB7jmsBbyRKv9uGOs3cLlEMPlpu5CYjC4vqO3AiYs4SCLwZm1PHG0uOwFwBgZ6eXMzeShpEJnlsVnorpmhcYaiTP-Ke-ANZPk_ja0AzxEYf3o1WwohLiYtFNJ13yYeUg7DRCEc4y9iJEzBqUcNYEoyelxOMy-I2LcQA)
 
 ### Gemini
 
@@ -9845,7 +9845,7 @@ Save yourself the rabbit hole: the **only** new link worth clicking out of all 5
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7Dv7bTnqR7VqZ1Y2-3zR1q5qBpC4gsLQ_6aSvnINhiEM0_ORauJMu1cLdl-NP0jnnXvU2QFTbrclqcASBowQzCXUB3TfW42UKtlxES1Pd7oezRnDl6EqIU50XNI-nxe0adfiU1Muj3F_Qh5k598lbdZ4kopkkkGRMnzuECCQAjDhfzVaWf)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6Qpjcek7NgZDG1au6Htg6JRn0rUlRfQmE0ztXXaei_hP9M9th_IzL0sEqIABdiTG5zjkmkPpY-kLOb-yBpUgPA_Xhm4VF8turry9yBegMKGkwaxYels6YByQP1c13xfP4ZOZqpsRQx_5u7Zt6kuaHknnUiGVFcfwkr838zhKBQmX6rXsY)
 
 ### Gemini
 
@@ -9870,7 +9870,7 @@ Out of the five firms in this post, **Rally Ventures** is the standout **Wave 1*
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T4yRa06KGEJiDh5O7fs2lZgTCtZpcV5Gd12_W4aEvOi0aEsnVLtp2BWxHhHJU9ApEqELc8-MR88h8qOUGShAHOxnJ6FDpKZ4uXrwbdCMMptJ5WJoK769uQGRkY6ZMdXi7GRyQlEBGQR1epUzc-FnHZ90xeZRQHX51icAqWBApOViasuotE)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7n3q_G6oh1ZV9La5IblvxyTfyfWdrVvgKLOxrrV7nvwxKw_f6h5nCg51BojjhbR0QCBIvN343fxkmTFTRZRRMingA9E3jtbu2oPuED5r37L4aTbunV8ow43BeYAyZSeGn7G4MTHrcw_l31tst-FXevbJDZ-Nhi-lCEWPSTJWvBR4V85Kvu)
 
 ### Gemini
 
@@ -9897,7 +9897,7 @@ Out of the five firms in this post, **Rally Ventures** is the standout **Wave 1*
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5Gk1VC9x3IatOWzj4zoKUjOw3TcfyQEqD0M0YNm2Y03DCx5dFi5m7Aif2Z144RY51_czMY7c90dA9MTP7eAOnT6u5pWik28ITFvTDvtec2D8jJdQWMYLq9BwyKLozcdFh72vGkEtvg5xOHAlCo8qJY0fHko39vDSt3rSb6keslB99D0Xk)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6ez2Y8CvF4P9_GGz_1yzKhqWPFCAA67Ur9dzY4sCjM_E-pL8gFnmkUki8wI0-LR2zSzMo7AVaGwOkmb49AcHQukRGm0jFtAGQjyG7P6Lg3mRMzHeY3FQIaIaUeBghul-_eUOmzOouhO-yTxJZ4dhTd0OHn3WyzswsWkSQMZFrLth6YggWY)
 
 ### Gemini
 
@@ -9918,7 +9918,7 @@ Out of the three programs listed in this screenshot, **only one (`Create AI Agen
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6GrECQpDbJs-MRdYtwMiaiiibCsnE2iQerrOTzgdDXQiuHS-UbX2ckF9hA1WEvyJ_9cjW8iIs-ZVjMYxl6OflZpEGXaeeOYa6su97vgrUgk39FouE4loi4Qg3mRdesafGu_A1pbEW2u6_tgOMHQdxF3LGNEu99dRIua48oSp-1FZY75nJo)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7cgS67cdRTg6o7VeQ3tEvmt0RH45bgRXXQt0ncM_G-7IQwcaNA-VpDNTx8UAsLgi61E3zTHsowNmwHRrWJYJhjitR46jidQQ7vU4x-bAnKRrhugNmvouXY_U0d5A-_3AUijtBd6Pza3CPmWpB4WrSRfvNaapXMXxJkF8hcUhCK9ajPp-hr)
 
 ### Gemini
 
@@ -9937,7 +9937,7 @@ Keep **Circle Developer Grants** in **Vetted Exclusions (`1★`)**—forcing USD
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T40ekZSIJKBWxB4GT9JWCJS1HS4j20uHk8JccapGaXlg1Aw1PwwWxQ501bZGsFHGYBxWdY2Z1n_luNQ9Y4CBIPtWInKF9Ww-rdI3xr8os87Uiu4ci45XsRYK3WTNdcOQBtXrumkmxkL1OC3j7fXmyrQNUm5LRtWcgKhe3knKg601BRvGdBx)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7a2YifwCc_gVt51tTSubUfwDIErnI5PKT37o7J0Hq_qtYv1JTOdz7FhnDbcKj_aHEjTngNzPnwynbEW39Rx-qkJ2cYyPpw47VhMQSnxdEvXo80Pkba2iK-YIuZA9Cp39ll0S8m_cKvoXULQ9M07EVs8Js0_HuzfXGpuQmYCiUg4Z1LuTo)
 
 ### Gemini
 
@@ -9960,7 +9960,7 @@ Keep **Circle Developer Grants** in **Vetted Exclusions (`1★`)**—forcing USD
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5-k0VYr-CTrXQrYQ8vzu1rRPVXXhjReD_ZqyCudv86Kf0DmbqoUxe2uT5U7mVlnNkyPlsp6R6vraTpMowIVWTB8J2sq-lzFas8lSdCma4KtD65tGzoDGKIRwz8PleKVQK_rughHqHgkCNxo89rkPd-XaNjQeQ117MeJ1AQ6cZ_Yjs11w4M)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6txEfqmwgMocZjlNvzgXBTyjNzsh1Qodg3AbV6bIgkPtA1cydJaUEQzhYDLR1E-LBA-RuT4_ZL7iiI7XDM1PawSWHn3LbLPOgZxd-C9xzHEFUaCPZ8eX7xxIvwdIyeKU6xxnIq2i54xfncRgPkGdkYklErMf7Kf5HNJePgYZGGmF8s2Ck)
 
 ### Gemini
 
@@ -9984,7 +9984,7 @@ Keep **Circle Developer Grants** in **Vetted Exclusions (`1★`)**—forcing USD
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6UPBhbiBVhEPAFoa47MvMbFD9WzADaPVHvf5qSKJse-NcSi3zZ8A0g-EQ6tRVaA92jTANPLiZxmTBU_Z8w62090jIkbUHFkrOj3diP-eJ37V6DETwiMJ2fA_3tYcyBUf3HdoOpd4zqDHPvXzfQVXB8KKkzQ190qbVnbIRNbsoqTI81s4w)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T6sqMV3qqMDfysaYLUhdJ4-6X7wFCFdDbW1EVAZ_SXKAEP7hW-4LcLft5esllodrlBrCyEceai7TBn2kq2ouSaHMjWj7kYPv2iYMJdUkF74ZdoyIWuvTYF-ln2Fjy2C1ThKi22gk7DH6EdhfaFovAcVNB8rOQJnhWg9q-j-sjRmUKkEf9A)
 
 ### Gemini
 
@@ -10008,7 +10008,7 @@ Keep **Circle Developer Grants** in **Vetted Exclusions (`1★`)**—forcing USD
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T73FI2f-neNV38qiUEiJOpwFW9Ke947dEyXrmnWfa8ypG407l57hk_kg_dabc5Dzr0-VrJfVgYI_m5y57hnhl070bGeoarKN3z7eT5hlG5atArskmMqXfzKR2fN2yFGOCZMmq4Qpyu_oGKGZWfCQNXiiAlKkVn35fFZdWDMSG9iKodlIm4s)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7Q8YxmV-WfLLd_DKNL11-5ks46TbnT7OB4470vpuB4Tuw2lItQXseycrZo_8LDv-063dmAuzLqJH4Ek0JUmRucS11jABbKeQSwBN6DpZcApb1LcS785oqpTjEFp5cLRKZAosJaiEAji-Z3Oueqio2KhSjOZ2bzhGKr8T387xFfIbUmwCMh)
 
 ### Gemini
 
@@ -10032,23 +10032,23 @@ Keep **Circle Developer Grants** in **Vetted Exclusions (`1★`)**—forcing USD
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4xCdJGKxebFORvma6U7bLKIktRnrGkd_t9S8LEknHfrW9035G3mpmHMWtrl3Y9E-p8cpCcZ4wsM72HJA95qFAC3Uu0vpD8raVSnm8Mtw7XmwMipkqrVoY3mGkxnQbBXuvhAdseS1iTnHXCQ_ebyClbZ9fobHCwawtLx8a8C_YIQgkKrE8)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4znpcYTSWblC3sgJt-16M-wihycXZt75dMZzJGbflE_Rson2_RQnLESgB3lCYTH0OAJ-R_nGLjyT2Xye5VhL3-ushkDwopu7cDEwzgQlCLD_UfiVxAZaxqUpbdtGPMRb1utNMxly9camnQVPOq55UCIaVF7BBrrTkqx1v9Iu7ZCSLSqwvB)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7K423BRHP0AofL2aMbL3mDIM1FsXfrlZQNwdHkcXj6KrV0zHe_L7yZ7ouQbkNgdw4C7bd_Ohmqd11y-0vfheRwZqmuojHN3A1YoyyDxyn8KIyoKxLcWCdkwE3CGXmZQeMJ4Nnp20M_WyFH7t9BiIPg3y47xyV6Jmbidats4ScR6rdPQzKv)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7g5CK2USt5XzyUFB4RQGv4aW6R7C8t38_WJloJYj7-7MlXQgMsjZL403Ge1fWE2OGKiVrZjPgibWvsKBIgvaLJUGOgyT0EIWXp4ndMfVso0j_AlUP-PJMkvc6-7EcjCP4JbU-U6BM-8Ghkft3R9-uikhjc1XYlydY5eNVElhDFUWxS6S1J)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5Geb-TvO8Eq7OeIgQOMJ9xnQxBmwya4LuxI3boL1mmPz0mhxuk3f4pKCiBVpEm98yiqj-8yFoxt9BKFPBYSRTtkrFa4TgovRIGEWk0Hahe0mW_V5h4cCS_Qus7ZVt7dLrYnstGy68Rm3DNmvk8nl32DWGPa6xloNLh5xen0pNpOG5yT6WH)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4r0buy7p3C7Jcp6nSEc1VjDJg8-OOUZEpb8IGBJwQLXUk5bSVcfAS-bcXKc6afxdvdyYzpX6z2YuznvSsypKG-C2thZCbcCE-qTMp_xuRDT1aFHKpTmb9GUcDL5eds3j4qgnxTVoopcku-Pe0j-dHy_Na-iWH_85ggRP28c27dyCNKKC1g)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5gGDD9cKOxZc4cN2q4BQjaBijGDb567RtyCiOVCCIF9hVIuXnJ3T755tPLXkyfyZYgj5z1t-UZgUYbzDKwB9cIXgeT7hlPtBn8fepdZKvWmbjau27eeiDkFzhDHrXkWq7Z9wo08GXG6xcmZGiaYvKHoF5DdDCOAv359ClDeRVXSzXN2Oh3)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5DgOM-MylcDw23hg5JCIrkAmZIuyRQVlBTbKAjUf1szQtfWHCJxqI_fR7OrBF6lCKiPWz4UTTfZqveIdBXZ6BGAtKwDkLbACMTedfVADPhrSDwEBsRMVhus1z_eALbVN7DUX6VIygbPOqlUEPBdWwCLdxOb5osheLXn-7fNu0UN_S6NX4S)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6SKXIBffednaU6rYLWL_xqrjGs665TOX4UqFqMGHedcdWUmHyXOufofva6NHhwc4uExPaHzd1zacklTBDLfp7Kz7XemF7F-kowqCuZu4Wo5JXQj26zIPnxZbmFTK3g3PjYAkc3wDYuDLyw3YWyhihmaSa1m_CYgKo_lf1ElAHFY7Mhz8qN)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6-yufYWH_6CWKfrfcVe8ukkNDGoi1CcYUizat8nqAssqhpnihUEIgMnu-dsSkf2eMEXrusrgq46NB6OQeQvCeClD1pV607kRD9vRvo0V9C-LSN5CyfGo4KCTrTgKSAPfLeKdh6g1Z9JfyzTp8E1_2P9_T1uxBNdNFmSOE1NW-rwL_WhXJT)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T50GZqlHL9LjuhoB9-yf7PUeENApH3qzDPJYaJNYriYGWTWUG8T3hnxdh05VrlwAt_e4Jh7Zt39hMhHXOmcZwXZPJ2USxhQJXs7EalMbFsB1KKzFZkP7AGzap3_OSbFREIZITpJ4G57SzkrjHsqQeiRhcQn1iJ9b76Kg9J6DKxRPMCgrtWh)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7u4b8Je1b9L9GR8LnpohBDL2DOXLjLwbg0L3hVWcWBGVKms_BZPD_Ws2QmkchBcSPaUkYinX2Guht_yDA-wePJMCejYRNLhdT-jwwHBQiaoOLcQnVFfiWH7hhla6LHr5YURRMGpAHs-qIXZ9nPObw0yr1CnxCrPkFOoPERwBu5OhyMNEs)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6YPzE1O7PD6esYwTcPc_CsS4yjKVJJawwwAKqZfZFxDjIDLqSXc3kG5-9idgBmsPMz-AfF4A3LmDhTcwcZH6vNnFR9hM_lf-_oqx3Rkb8Voo60gk1Mb2kByYwLlMHkYecNIAApN7VHfK4d1idwvMolDLCxydk74JJ3zWW3i8vHrlDOQ1nF)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4lH1UFP0Mbei9aOvs_nGQ0SzoO-7ULfj9DM6VAE8GnDYFt3DeYPvdDRqu7Nv1M9RUn7Ta4S9mfLymuC4Z_3YV_ZgG8LvWGeiHxEs4GRJgNGVGwiU30NL3y0DC699wyhEWgcwI-ncSSkGQREgBfrPRr7r_lFDXgcZHzUtyFJNHX7ziolNnK)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4J2hgxHHT4CUcoUzJvsHp_mBylk2_-D_y0MsbDle5JKcXfwOEWpGkEqCqvMZ-P07GlW54C3lHmG0voCS9cha5-2tpq3SuG85eh6IDuOyolqNqDIJWUUyQgDaR3DbJ8-BKK1KsqOGyVhsU2jfbecQ5AVY8j7XWHgxti5IgTSoKhPanSU3Y)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7qX0azC1VcOrcK0-Da51INdMKSeo49vrVFpwpkEM9skLRXifdO0srxMc_NuFThkU5WG41PGRRcgRXKq4k6LmbdcbIKF2z7klAJLH4mGpyKDFFRtXK_mPMbYK3B9YcIaOd5JoQh6urKWq6J7z4spyxMe1eM5IzOmcOvAZUKqZEtcEcmTzwv)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5T6LSD8AsgXXUVyDFq-2MdqNXhdBzdEQ2GUSe1KGRUWY_n_jDtsMFpzdBaViY1HeziLEvoPFgzooMjoz8OFhq9SnTP_PrXr1PmwNECGYRzMHTNnXzhxTbDkCmYvyfWRLBwzqH0wdGrbD4EQOTN9B5aKbsSghx2hdXhTJk2k3IQr6_KwEw)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7qddQ5OPI42A4U6cPz_PWXqjcm909eUZ_4f9X9_3FsyqulG-OtZYkkvEGk6tBul7Fg4262XeXDj5UvQfwD1s1VWjOCyFGckKi0Dz4OxLn2v0FARYCgszbfTpUXYg7YPekAw5LIx2W3SjfZzk4g0GvdDQsPgwcSlhOtpUsD4oGvvFMQnd8)
 
 ### Gemini
 
@@ -10077,25 +10077,25 @@ Here is the clean breakdown for **Interdict** (`arXiv:2612.22030`, 18K+ line BYO
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7l9COa4OSZI3KPgWJ927uSWdGuLDz6Yw1W5Ym7hl4N5vkg3iJWGoZAJvhaE0MPt0q0EgdSOXwPDgoWPYa5Vlzc-2i9fQBa56SlS93nss2sSlu187w27OlFH_H620NO1d634ybU1EEb8TA7lVCUYd0o5G6QHsAGAE0vCGXKHSpFPnHbt7Wr)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7oJ4bbQ4C0GfoF-qvyaiHqeEyj3Vs8Nke6kTjcG-AhOZK48Ma1Mn_74ZY-Iy5IGj0t7hn_63XyTNp6vDQGxOQ0tNIWx99zt29HfPjKRwNdM4BiDKp7WjCCOA1_thPEnprWrvbM2dt1MDd_vBeH7CPLSMlWoEy2cVy3DMJD-422i7A37Xgn)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T695H6ymcmLouteRsEe4Esi0k5jwh434llARFJ4HFOfIKE7wRalN91nJiNxNNfglNBAnbOHlfVgD_wIPsOBXp5vQ3qix1uV8GoNLrq_fmfUAwbmlzcFN-nhFIwiL5FHeiqeV1mJsXXYGZtlKLEzeirK681nwjGZLPuwAY_WUyObi71hE3-E)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5b1XE3iTzWYm8oNxp86TkKBYXuLiTyv3FnpWgecxJ-Jpnm-OZY9cebAX6cS0b5r5411XchIXAuptN9Vc0U7JkfodSWxWxV7xVbGSU8f9t041IX5Wm91-sR567RHInwf9i4exnk7BLHlLxtnQVWECDa5x1BJ3B9geRr4Nlv3iMRen1sFHMs)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7Qt-zL2VrZlGuqhXuHx2iaRtHaalrJMF0EJhC1Q3j1ZY-ETF1UxArcvEwMjk-U-rtQQrGnCALxmpbpAa31ny52frYZwLXflmnGddCI8hhdPNtXWJ2u-m1bw9BniDWPeeT1n1uNoC3hhXRSMJT76Z19f-tdX2OT50LnVWRJjpKWpdb2402T)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5rUHNDnMM2rB6DAu1WeszV4oRd4ASosM5K35nOPBMMX1OiduFwBywHulvd09pZiKKAlMU8-lSbpscJPY2JykU1OAoUGpCzcA1vDTnxiKWo4LZdEBPOBHdficwYRxoqy6hGJXqM__S3Iae3jBXkvB8i5Gs0VMqEfUZKzwQSfirDi58EcV9R)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6YnWnVLbce1TGvjuVj2g_EyWJVP-GWosopJzr1QyW8-EmDAY25FMhd1FBPqSxWxKkPAmprJRYgqj8396Mf1FxG8KXS7hlto3p_anR0cpt_0HRdDpsuz2Svnsa2mMpGKBtyYQt1uCz0sXy9ljpEFShj2vjUemfzkMrVHDSha5iDfgEkBhgm)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5QUslGPhd63o2rw633YeJZJt5WgR6lTJ3s1gZj4177QoppatH9Rx7LP-pgE5rl7hWyUVAoyarTe6Yiz92eowFOBurKpQrLbLWju2_7kB8tShts2T4ZMkpiFA0rHUCWCVAHZTe-q0ZYkQUPCBVaQgyE6JTA3SQvTeRc2ZgCnOA4gucWycmS)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4VGCqVVACnenZy9WSWaYE2N7jJR9vqregdvHlsFnzMb26I1lKgIvx1OWoLGHOrLrdgzDWaG5K0-TK1OXu74YMJ9mHl00ehOL7_u__-H8lpszvEJ03x4eQud0bo5cM9DZnYfXcoSLzlZ-elasNgJiE-MyT8AGA6zMsF6B-1CC26tmAmy-o)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7b9C8QKofJQjm7OEsd9yqkKD4obyBbEUJ8Si1okMvrPHNLzle08TNBag497h1w5o7SrY3z3Z2iLJK6cDu9Lry1jR8xyyNpImpJXUqP9z8jKBn31lhQFRTi5SvxClhONh4gW7G41ow6Cp4EAbukgws74BL_lehV2IrfG3jqB45_WnIksprA)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T67WoTBSVflLiJIh-4FusBkMAxlrZ1EIqqRVNGyzM4jLirNQQZ1p2y1XLCIuTqZn6wWq_Zzjn5BFYeqhRUDwSF0SAQgp2Odli3IHGBL1yMsMO4qEEFTX4q2R1bnV0S6kYDLAiXKgUIEvW2O_gsveVp1kNcSBSvB0Eoe_P0_pZ4cZ4yAnx5t)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6l4D40hVYETbWG_JI6aLADo1Nn2j5969Nlxt5Ekd1JD9w-3IpAM9Ro6edfMeDXnS0ql9EZ1jqmb8uv3o8IGVpR0JnRw_5G4fn4r8MSDZv9T-GvyAjDlLIpYZ93OMebe2zJEKrkpXibvHvyZdg9mMkXno3BIFVH43awdG2i1ZsGBTFdQ5Kw)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6VirDvJEYJWs-8NokjveQmSQ1gtNh3-eVMqwQpVqgVQdn7hcCk-iIWNVxZcUkpPM9kJGC7Zes2zCR1Wnql3U_dlT5Lh5tTLq3LMAd6qk2xDKfbrHkkHw5KufDxeLmeibjYQmk7di03SP6xUKGKXM_-iW2hAKqnvMxclD7xx6nKZ2lp2k86)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6OWgLq5MlRWurLSmxrUcM7-KqPvYfR7xERpVxMMgdwEpKRMObcISrxnse1qBg68lhkr_B3P9ef9I44b8Zj-SF6fdUOKnk4-lLA9SwxvqKH_yL-XGagiqJEj6in3pcDffJ2ELD2mGEJrkzORh4L7a8REGMZlJHg7MDVZQL_YIy7B95o0M8)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T71rUfdx7KvK5W1YfqYJumyjnhg-g9AmgfJeMHmT5Ax1R0tEaRdltx7sLVe1Z1G_0jljAywd7cS6ZlAP4CCBAOdks4GFEbZQ_Xxzf_ob2e3LCWWnVdM2NFXhWE7cERKXrHoqWoA1tz0fj-5wvr-XpImVSH_x0uvawzfvlX_huIwWp1wohU)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5mxaYt9kZvvPyLnZs4MtaMJUKCgF_kCkRRLD7XtoFcB8T5vJWmb8pUdz30hD2w8z0nEbpO4oCgrU37h69xXJ6c41ZPfUF0ibZFx-aPY6302kvkvcevf3jeT5Nm2kwBO6v6RfvIEfv6bzVZbmMM5Ijunj3he1MfGoRzxAV92keEhwzM03mp)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7k6ScDMrD6CSwsfXYMA8rWnMeMB-6Nqt6mR1IddwAQo2EJqiDzMh9iihHGFwzGhiCAEJmHKGNLEgUTkZ1WqtW4IdriTRCwG8y18PKUa2I7CoCVCvPrPmsx-rtGBMwLnMT42fOkJSJCVUfTBNiteiike_qe-nLwNrA3Pnu7nBBK1ycOYNA)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T52n2dccduwbZ0QeBGqBxveRDlPiGkmnLelpUwVOmURjlHWlYPmje1KR6XqwEWhQ7Fdn7IrH9YxhynWvYL8folpK2AVgCdgI9atVd1kb1rPiRikeWVexrEa22iYKm5KpcrJaaP2Fg-O7lgFXbF42s9JVQ-mBvw1jLUjPy0OIRZ05POiK8sH)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6l-jS0hHQU9H1WqN6mH2RCCarpcY6A25W_N6-hYhLYiyFA3LGrRfo0nF_ZkgMitUxXkRvk729fqutQX4bjl2ayk2zEJwVaOPKJaNbx9TEl91ztwiVK_yxgyFf9f4u20tk6DpP3kXmRjc47QkzJBy88iYoeOaZTgJ5J2CAntu5jSwIn80Xu)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T56NTun4li2QopD7pmwIKwg12mvYixPmjw8zIb6NCgmrSch0J7XHFJIYDwFwoHhslHf23gFDSu6lS0nfVUfQ4SrzQTmxU1bCYHNBme6WZ_miJ5zOFIr7liE3pl1_6dn1w1RQ4Xnk2g2hEFF56-lycXAeZgLXErQVQN9AbJTKEJHwjfayHM)
 
 ### Gemini
 
@@ -10127,25 +10127,25 @@ With **5 days left until AppWorks AW#34 (`Dec 27`)** and **6–9 days until YZi 
 
 So did we start repeat ?
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4iUq3XAVY45FLh7iOWBynUfhM0KSSugrQapPJmxLItXPTH2q9B_eUA-DiiiWOjH6sd6LH5Qj0YOlmJT7IVwlQLTLwfri0Gm9DShWTX0I0UibpmO65tbnKwNUOJFgNNbvh8d0lriCoeIjGWGTq9YBZ1pIbF65jL-xNjnkjVNT6MfMoCT_7i)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T72CZrnp1aMX5M5NF-bp15oJJN92EQb3GBds4Kua7dbVTIdoXrYUcEG8G0i105BbR4M8Z5DBCV0v2LIlq6p0IuIBDyBcDRZvd7Yba6GNIhdaVZ3SYTHgZZL2PUGW2L1gUkIQWdy-vEo1PZ-EtA0Vv388XdvPrcVn8ZCYkGQkvJw1qW6L9k)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T68dYJBfCx0If46X_dP19HInGFtWwqVHkDtVDOjPvpOKeXVx3vbyr4W0R_YFVErW-GZXhdCIaIeP547CyvT3-9M7BohPfi-CNaAeLPnAD0jNd8RGPAs8_Xw3xLbI6dBfBm1CyEFcBdnIy1qMdOl0DTZ-Rl6yKHIFkcfpFrQKtTql3WWr_uK)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4PsKeIoHzsl5KUe0-PT4_syyW5EiPzRz-YXGgw_15g6bzQVIfO3jXBkHGg_P3AH5-gO7O920uL6LBtp09XX8WUePwD-FiCXhr4EZfMat3FefDVIlcFtSfZ62i5Q9mjl83moNoGXUu9MHznFW3QebRLTQtzotHXE4K6LTEOqq8Q4VGzUcQt)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6G7_xiav1UO3G2_Eq_zAp3IKeZt4EZ1-jiknBGkBjZLSet5TtRyXWrkX-O7Nk-s-8TvPNf1VkQ1w-tEwI-hN7NwOJSQyUPPvKkM2YPvnJu1nQaQRwLRTtJTVwkMo41hZ8iyhMLzAtaVfkALxGE4BiwzDQfTQha5jlLs-Bxu1Mt2oi_aiTB)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7FExEmFhSLjfJkIEgbIKysSlFJ-kweC1Cmkk2LcisOkYsom4ZLJxE0pu9QfMSfyXj-Dvqe3PRTb6sP9ZZZb1UBer4FcoqfFOp4a-TKVgK6C5K3lrFxT99nyKnPvme4IWtu4h7sN1-PcDqvwzvN4YCk5m5LH1i4Dft_o3Un7FxjtqqkLqKL)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5aWedXr8s0PAbIOOHPkkfkmULY4k8f30P5sKzz-1s1Jwsudx0eol6S8zUMqCga2E__gg_RBpjcybSxrijqpk_PYlDENjrzGtgZQCYeR_IbJox7GTh3FF8X4cAkvplJLnv4Nl-Ravq2Sr5AOb55qkELOxn36O8Bghcv4fckIQnVO40rrhBg)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4xcVaS0GL2_NZxFH7lo1mLnxJDceXpobfnPW7eiydD_5rrYLsQ7LcZcN1BFHTDl-ePZJgPq3UczkCYQsZlubKBUJNdbaWPGMxYUL2YKCZMqoUubqXyy4mSaPbRRKb_LBPMy3sewcS1uWBaGrKS3vc7ht8EN3J2YIM4htcBWWDJKdyvAYKd)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T46KtyKCl67DYwNb9xZ1mF_edC9CKORj2ZO69VaQL5K6ua_hcHvSNU0I5XQVhbewMoNYz1mn5oyvRPyBJjtYPNyazQDFxjMKWed3YR5t1Mkvi2Sb9Q6Ek7sXolJdvaTuT8G_6ZxOmntBqz9L7gZqekFCLjfXJD-Sl4M35wLWr3ebowp2suH)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5c3A_YUn1UM3xPNpwBEnDau568BG3bdDpy69XjqQDtntCv8zk7izCTpfq30zWlwx38pccrepHRPUd5E4cYu3pgl3WyEPqHHhlKgSAJHUyiwd9KadIB4ZNEQm4nec6sHev9b_2YPtv2sJsc3onI9jOnfjvMenqpB_oGo8-5v-hqIHgIP3sV)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7QLwWRNsmaRoDVNr2ijdO86Flul3bOv66KNQfq02DY__p8f_GsJhkMBRi_NQsh36vdF7NaRmtI49oDKG3eX8Jq1h6WQ1sQd83VsrlgMnWIdOivl_AtUc3AYgh9jXxbT7_UL5dRwaRPA7tQNDYcRH44PI-OiBSM4KcmhrCpMHrgqvzbTh8)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7zpcjpRsCezFdEOzcTSzgAvJJBtlvKaUgXRMI_gi3I2cp05rRLJ5sKCBHikpFQYHC2hQKJqzp7316xg2oi13Og8YbCSuq-yc4lIV9fGY6pfBWePuF9wkDgS-OEf4M5lSNqLIORXLLpP96EkdozDOw3En67S4Ev5y5XW-Rmy_-uGHNihM8)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7xv6djvDO4F8qa6nVB4owqGwR2_oc0unwcyhoYAwKVv-sj1oQ415WB_oOL_LO496A_nXXVI770lPv72XhTC3FC_xan7s0ndnL2OzJgW7c64K0BIDNREstSJboU5qSCeIFzh_wiuuegCiRjQcz7RoQVJhbewAtjGdx9kE4JyZa15q3XgcT5)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T77-bcmCf-wWC0LAtTtu7rBd9h4sDcQ8ihcsNY4ehxGTqbtwjGmOx_9PwjZy6vvC5OEya4K-YLQxvADj47OXr1mIYXcEvHmBac-Qo7zoq2pi7Tzy9zEEkXlw8PSoyIk2bEv1wwEbaHu7eiiCWQGaj-pt-vKpuT-2XQ5EpihViu8LPHFe5s)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7Znc55kyNIr_ZFEn4WkIn3xo-PjR8OJ2dUR_T6-tmsG8CqaZN7WGimWRQ8Cv_CMMzNtDsL8nn9P9eJon6ZGG0KPvBV0EH9PJqr1eY0Y9zUEr8ToTZKGQ_3GLwdwQp9ONCGZAgKXzxVX3raW3zt-zj666jPNeqVDMD-UjY-cqCphSzdEKiM)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7M23PKuAsuUgZi3axTu9M1FIkuDHXAnQq7hApkSZasNelpLA_qf5jlG0q-oE2OnvYXxYlM8KYGBmryTWgkSHlUB_33Mi3PLAmDYbjFExv21AY2q3w087RU6dbCXvIIYU4CAF0P9_Qy7LxAMVZtvjvL8NiKq_Zz0e9_4XyaYVTpneViph2P)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6G_i7wqCoB44xKH3CRWfKk0t14Hu90i_hLZ_u7KrcryjqjhZNiGLU5_RyfOg0mHUY10Bld2S_L4aIN9EXUXPRZLUgc8jwO61EAP5aYLg-ghJEg4GihaqJkB3CnZovD707eBXLeZnmsdh4VDKE5V9wvkidaDPTItAxhQ9Rzt2Hci7eJ2aMc)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7GkbALws_Mjh-sR_w9NtbMoqqlKlY7nCXMO0OqZLpvg7SjGnvHkwuVqvLvnrX_PMbLuVNKD9auB1-m41XGQzp6NInKBldQwX39okj4ewHsUjV0JORGo-lGGi6MZLR9KfQ8yeHuptjwl2lcIf5cF6YN9HZJgKqmGWQdDfdA-7m67cD5NB9N)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4Raricb7PYToHpMaP0Kl262Ni2kBm1V7cn_z98AfIWcnSKj4icq3u2AUrsRRt26736G3xXIsIw9kRNza2dQbRHX7DcVSvTUJCqB2mGTqkhL9UePZfkJu95riPR5ES9RknjybGWtKYe7t17cToG1MB4E3FY7y9iyyWRLQAVv-iXOpYAMvg)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T58LvNdvpEeZqF12f8dJwPcjD60ip4HNX30OiTV5Jjnd--tdksMzlaIlvuLJg9Nqz97TBLsJRl3HW2AsSqt3gm8_CA3cc03u6MPn34MZvHlEWw441DNjWZ9bmtoJ6aJlPDaer59wPU3PYPH3-k6L5AZIGv2ZSil_HDd3T3iDX7HbSPyce4)
 
 ### Gemini
 
@@ -10209,7 +10209,7 @@ We briefly touched on **Boost VC** in the 9-screenshot batch earlier (`Wave 2`),
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7GPo8x76Yxi5ORHeHH4lJpV8rSF1a2HFF6svm9QOxNTZYBHKtciq86kEhzZVQOYiaYyfBPyHihTCzB2TZyp6BE3Xr43YRgP7GcB5T6HWI7UyE9Pq0pxBMn72KJNz5aNFumI7fZ7vSQP0Yscu9AwL6vGV9X22lo7r5RWC9oXEZ7P2aAe_4y)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5LY8zyX6XHk8JaJE7pCMMokeEp1Big8TBjqqWIwjW07OjuRTv-jlyY5w9ALExW41HvMwDLih5-0fECmB-LuhaqnMp5EJKIwZF2fH7hrQQisTKk1WQW1JfH_98E2mv8zsAZPCeCYCyR6SEjJfVmLYUGVpILHFgkB8FaPvICjFbrB_L92fD_)
 
 ### Gemini
 
@@ -10228,25 +10228,25 @@ No changes needed—keep skipping this one and stay focused on your immediate ye
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7l-pPhaFVkxlclBQO1x4Xq_ZQgdDNHejJ7MaNeSAkIecVADttN-giEmRDT-rlNIJ-dWgd1YF91jToYaYP96NuDcLNxUy1k-wm_o0pA65UicGgHxerYdNbJfG04lzyngcm_KUMOvEaATpzwKu6S4Ncsho6y48J1aw5Jg1qUuLO5SxQRIWza)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T56aTXkIgqu9Z2z_VFyjxI2VmSUSO1ViS7m_0QMs2xlT_3rgIboePFYHAIClj9ih6Uv_A1Z4JEF4IjHgU3Pq3K4Fe4nUNVMitQXhOdz5skWKCVxf910_TX1D2rpn8jVzinw6buDvfFmN4LOFysbd8zDdaVx0-pDSiUlNh_J771eaJlVNcQW)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4bZk21tw0qYDaNxjVjbzITfeRbQv1BtN-AqgbQGVQZXY2vgFzCsJimaMdfT0o18uhhUo2rKRiQQN8UdX7rKKbMlUKRYn0cVYxsfb-2WzWoGdX5qJMU4WbfWjUgy6YElWHtE12QN054OpY_35RIcOSCJKKu-uy3lJYVXvpd5XOIuClIZ8jc)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6AroaxwLKJDxZJkt7vmcX2vs2wnBkQITYX9Y2iuaf3K2yWOc26-usVPegwlh6EJYS0qBUp39MsLURsEkQYYjbG_pkb020LWbX9chf5zMPLXRSAvlDQRzUTgNWEjXnPVf8xMn4Va7_eCaneVG2OXs3PAAs7dyu3murZl11XXAswwSdOf3FL)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7UYcaJbNZOuY_9F5sT7an7JkL07RwaC30i5p7R460oAg1B_LCrtPrOurjE8hI7BJ6UQosq8QyIiUifUj2hG_z5Au4E9YCNHX0A8UG__ljJpUOMkzwKGWMzYHg0NITNGN6ntdS-sO8kllhv_ELeA9_IlXx0VEpyCXd5GqIjcoO3MBnTRRy5)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5yoUmSRHN9Pe52uX-gXJyz7Klv1JgwupgU8_m0tRwcpAhOIOVI3PmkaM4Z4Zo3Bhdz5gil-TneRzAhmV2ux4mRI4cJKsAnJ5fQESXIaYXjWwUERF7qJHrLdbKJ9iWXP5_JBAxqj2CUkO55M2Rlsua-fliA6J6A8PUshQp3UCuv_oAiTZX4)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7sgp1px7Ud1Vi9GV2ITkUxWE6xRV6kc8Vzz0LriXNqk37v2zN1TyarSQb64F_X6Nf_Pjvc40nPVoUrMl7YoFGvU_9gDgWagUirfBAKCq8NjOV6X8KFh3k0kQoR0FInCtkXpQJNh8uJmbr9qg7pBb7YpY3rNOPNBnelEUWTMEXBHnz6r0b2)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6G3l18k6Uu3kXYaH8MQ--lXWM8uowOEl6n86n7OLsWejVQgXTMbVtIjWOIN5rQurLQhlkTgSwHLOE6nydIofff_Y0br0rHBlwmbNCUxFW-4TCaJgqhdo9oHV_P0iJIHo-n22dQ88SD1sFbyAzO2w5k_MpY3Ki00x3Yp16ovYcU3dT3alcP)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T42csoiInRXwQcqyQ3xPyOdodcBrTe7yHNtPiZSTbKICKtBHxSJcesULtj1rVWNn_bbYtVAcgt5GSub3FSrxqgxWj67f-4FgAhlenvc_rdymGar90IQGgp0ezm9xzhp6xp4YUVkCol_txBYfG53M9jcpXrAeH39CqaMto8xE0FUK7F4JOCY)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7N6WaMp9xFcpXWl7iH92xx4N9HSAFVB7ITTGtnlukdwbkLUYeKQmY3zmfNAnMAgrRLlEcg9GwspPd7R3HwbfDQ-5-i_cBDOp2DMGoYtk0wTE4OwLwYSXoEN6Le_bCpOwc7U3ucbmwcDEHpbdmQdqyI2uGqInIJY73qQxwFU7It3wKBifOW)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7cLgZYM6a0eDcr_Ke2_asaxCN8Tsw9jYBtk_ylA1u_VL6D-EX5C-X2hSljydjBINIVBulPJQqSghwjJWKN-7L4rsiU_R_vBp5Jwy_J-kkSPflw-2w2s1jU4eLXAZhNCRCTDou6o0WtHj_OL8vhpErcfLY8jdiEX3glsfMBphHnX5lN3a1v)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7w_IANxMQPNTPqJ7D_kpiEcJWA0NS9wzPtz7Pt6EHYkiDkckJSERupFOHhcsh3aYflhnPviepMSR_JcUv4RcMBEv-UihczhgCYl5RQxAQJBtdqjadrH2tTAKzdNWQel5fl3r1fyq8BiUoeD9OjEf41RE3vH84tlALJeK3SVfy1I1kiGmE7)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7YCve9nJbxu_Xus8LGqZA-J5QqLBH_UJlOH-LB2Hgk-1wR3OWyjZ49Uql0MPe8AkI5Wlz8_QGzXM_5ZE9-vi6s7hO-KOnMYinVGLoH5YFnT9NHeaGxZN4Z1tmeSG-29U-Z0cIB6OVyOPge-r6rZ2OY6mSSXjWCMkPGhdhRdr83XExOkeI)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6rVztv_j7OMM_QvtA6WsVWUzlFIHHQ0uE7rOvr6LWUs6hC-hehJD4y1u89PMz1UhlY1LH6oVolV6B4Z9OsOg_ka3nk6ce9zNgIKrSOoWU6TOHG_F6fTYjz5vifcio1SL0GDV9cpiR42TmS2v23bHp7cNduKeEGunJ_MohLKXuE6YW2g0I)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4MUxJIS5aitGIviEtWPbGFshjNsjGZkHkI252Lpe_NKr0gZbZz1dmxm8G4yx-xcGrQAWP0F98B5hSaJDKAS8BLDukHyyr-1zPvwMj7fozxVV8Er3k8qsZNoUQ2hpKSH4AlRc-VDiLoXUW4bs8EZGK6YM0Jh8CTPbCNpW2CEEfJfwqXGOH_)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5yq5Zno_EiYIYowL4DxM2JsinSyg_689_ikq1zP17OxJWMbOZ8n0oWiR3Ech8Usp7RIEC4YAIAy4f7oh0jVM9t9g-gksyFtAgIoooF-ySOkAuHpw2nYu1Jn8znlMgcdrMgZRXdE6KdBlgQDbsLm1Y-Xdc1TLxpjsSs86dhHlJnrc_6gqk)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7yZYdIjPJWZKAso0HyrN2pe0vc5htYNhdRyBFSt_-XeQyOO3a63_K3xRlWd3gPqcy-avM50SuKs6MmUBzKL8X_xTvW13jy-RsU1gfOTThu3L8rmrQ2A2gRRidZ7Wt2bpz8nrjXmNUaUTLt_7ZU-1sFO_WxQLHYZ2YL5LGMFEjf3P_-TCPz)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T43UCjBaspTJvTAZnWvhPPnFGe4c9merbYycQ6HuL6wPeIVWag_38qHoaiRDfN5Wa_URsZk2P89V4ra5cuYV5VMXLdkGwu5YV4Av8ICOwAUSDniOVbyA_s0dUB7f7pKrAASvidjV0HQcjuzdXGOEWtBoV5xjWHxMNS2bYBVDlJng0xTFAEk)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7X2ibvCcRnQ3hR2HC1SkRPW_oD_Yq96LhYkhiKfaVp-7RqQZUHOztj-xEGZCj9__uPJbUfCCWn412Sywv0OtiSXk186CDqssst1wEIDA1tnPYwKedg1fxZyOAuB66pkXmvvIuXg6S9hTuyf_l99zurnKggEQhUy0b1zKNIPL8cAjz6QwMY)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6MkCHPwbkl5YXUT6U-nOveRspcTFoDA5qqxZNw9VQuPcdrrBM5BmXN1TtXCaYKyTQXaCvuMgKvPls-TfEZnqKrADVyXQaZd6j7r640WYEljeeOSj4j82fpEOJXHn0bHPgjNDB2EkPNUuMujYJfst3Yrfm31npBP0-Z8g9UNEN1FvZdMVXa)
 
 ### Gemini
 
@@ -10284,25 +10284,25 @@ This batch has **three strong new Wave-1/Wave-2 matches** (`Incisive Ventures`, 
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4qsSY263HLn9HaC74pCZ_wS4eVg4GTalPSHyVDoIizu7I4Uh7YVHW6R897u1mxwScrR5RhI3I2qtwQ_yCtnmJmAQ5anfVZy0y_Am-1F-hxul8tY7xxdymFvRVHTc85ouTdnAUzL4amlpx7YM11YRf6BbdMIlRRRNRrbRKEFi7rtrtcIRdG)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7EX0eq4nyawcuRlEyC_v13A5pptq8cBVBAngtOgvRB6-u4807wbEdFk7BmBdFR5lQlA-pQGKYzmv4EXi7ZouqaX7kHiU7owlXJ1xTOSUQTy9FeukZrHxORGn_UNF7wwzdOCNMwh2JXjDaqyHNhKrFEcg5U77RKzivhOakw2NG-IfrKVXHZ)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4ynUHByDD1OEhqEtNp6c7KqgpVwzdkBvbwuun4d0id1pwjgrgSdIoWEtFhlZgq8AE-bKIr6ZVwgfW7brmR-JEB57_a7TNZ-SX1jaZb3_eTT52h-Xs1_58X-XrfvdKMI0t_i_iAbZ-0b6xcnHlPKKA8NaZoWq53-hCQpIbI3MIGu-nOclQ)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5vZTqs6c98UCBNEybsCmSCR6tsEBGV1sfoxI6yG3PsbmHtuPU4HQL17KMSYTLm6kLRloZlcrAk3ONaW-YxU3tIeQasy9qziDCIpzLdkpY5_pfPOainSVgWTvHC5Vor-_o2iNlstWSytFPHt7h0awI1GcYj_Vr1Kp9oUKeNldU3hnJGEzIw)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T40BjOSjJypoeTKhPfUS0WOik3HIWHRq0B1XOS0RXGG5Phfo94_o3zCveuUULLK7v8VlAvd8rTVUzlMb8aR6A74L7cUIc3Th2w0AE7BX8OA1ZiwetTAU8UCAjyf9G4TwzESPZbvb8Y_AQQYzefakPyIf5r-Y7GCgQaHzaApuBaXvc_-05Nd)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5B7WF8vJTem4__7ED6PEY2ub37bSgn0jAm7ChneNP5HC62_wjhsmzyKr-Ol7Vijr7HUPXEEaw2H6d5Z2FYQAX3ivpbtCWn6HhFL1KeoxX2ZZa1pGn_vwR0h3ORKRlbWiNvGKgz-SgBL6m6BLO0lJLSXgSeL1J5VJVojGQ6YpdKFQZVRUg)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4cScZWDVzbgaKdey8lUhEtrDj_GGVD1j8PHnPneRtBBe2MLRUbnqR_XXirCt1vrn9BJ_MykMEG04e4dXUPxmH3fG0-fMJE29ZBCBQMirOKx4Rb7yJXqHj_SjvBu_yHyFwVjQDB7e2dulHOm9Pk5vJPjA81P4nxmWbVTshurv9E6fuR1HF7)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4zgL7KN-r9g1HJd71bGXL-UDyJ4a0kmJCvwmCNI6hyxFRaVwwTKTWGNrNu90-iGegkexmUUOmthKoW926ya0AnikoO67Tv2uVVtYg6-S2umeei0ElIMeb_YbJFJ3EQYoFzIVcUV_7Uox9KBfluxOmadD5jwNzEMW1BdzooVZRLM-ec3DIf)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6OpC3p9n0LUAzGO7jGX2CvYxoBUMPMdH7eMgOuT3DYl8RKPhG93f-bcfEIQpJXfGHMNxUe3iRaWjX2jdz_XegcgCGO8hlyBOr-4SfCV33F1msQVpM8gDn0hEkg7o9iylFTW7v6zIFkK6ypx5cer8PQzINe175Wf3iC-SjJDtQluffPVUSh)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6-q7HH3KimvCqIchPOBMHHGDSj46CjuvNnLYMqsZraT-g0TXeY_wMEkz0nnqSa9ZBJ67ud-2yiBKbHanXT8bAg3XU9j1Gc8b1taPZ7wvGzB6DPZs6Jcm6TC7LsJmreCeJH5IMdceRU4Gpb3Zha6NCLvq9KFp7zu9X5xmCqxfNX0C_azhWE)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6RYANw4okF-hTN4mMXaa-OqTXd4RJV_QK1D3fmI4Jp4u2i8GhN2VgAUq2x2VB1WzV5Yirh70M-9mIc4joOdmHvuWHlVXFo3OchWfUCoccbLTTkAnZWiVjBNOFCgfJ715V4VZE7fK3ogsr1jY4ykARHWntO5yW0sLBr1W2tC40PWBsuHtpk)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6jVKhOLdFMXX4ZU1fgdiAS7eLR0ShZgU4tYpMLj-5Ath_5v9LSI1MlOIOQGohIZlnnXr_gBZzPj5T_g4DaOa0Ji66vFowUXgGhNqjYZJ5Ss6_46UiCPse-tW1B_4VU-KyeSPY_ONuxaZwtM1Qk2TtPx1gAO2N8Y4mW6jNqW_YaVewsSczY)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T52nc8rERf9JC-3ItKDorrHDoXI5r-qn3r8eRP5PU6yUjx2UrldTuOOAL3TPOThq1595rLxZOHS85ux68fVZDMsLXBvtySjdt6XRj1RfC7QYM7HaPezT8bEGN0vCyfcYPeERbK-lxrnGJPcfoGfG36BtdAMFJC2iH3LilhxMz_7xOnPHQWZ)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6Vp4kzT0apjoJBFkeeitjBiFwHdyt_E3eeJdTGQe9w0Xl0YtBSPkiYbZM3umnRbtIKFY0HdK4iZzH6PkL315RP203pIVV_F7W2tChzTqLZbOVyrbMsvJUwHiGzqW2FnRDd_DEjLj8psJcG90XcI37cl6m6caq580_SzcXgnrzPifZYFJ2G)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4F5w48VRhnL2D_qWII99SYiOZfNNzFZbv48F9nGOAihJYHSJHSVsNu2KX8spb96eVJFC2Gj0PArYAlKqwf-uJ92zobTuXFRPWlIHOUMpVF3T8ZyvS_YxMFQBXAs2g9MBnjrz3zReUkdzYZycVuOImb-QgRrKAoOCH6ggJIaIy3py8BAQup)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4Bvi16Huv5dBpqvNx3cmWpMZLS-r_LINFzKTdCzswzhODMj9q8UJAzZGq0UDjcwPRRcLBYhZbdF50nc_gBNUIm8yN-jFSxw97SKlntN5-nRJKbMaqjAW8kY7aOtmCGvpGwIJ9HiyeID458n2t7OO1gB1GzbUzaRFBcE9TUNN5Uyn3hzFtu)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T57aYIL7K_xgnAIyclL0AzQlSNo7he_ZoBBksNqksKJJePJoivsxR18Yi4KYFyKlLHhxkIqSzsidef029si5LB7fIU-_OR0JS_9L-0MTQF2KnDPx_tML-XRFGq9lM0kSfT9fi0K5DuOBkCzW9OUTS7IZOV_VqmT-GIeZxZx5HvQuX-1M40-)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6n9tGpk-IV5xhxrTwlDzLPp4hRUXs6k_R2vezZwt1cIYAwyRaPj2TMVjETeODMqIzw4WgXUa5fHe6joF1z3W_lMjFJA3ZCQ9Wd2QJ60giFDaeBss8hXvuu23p48M5RO6Ma9nUucI4oo9gmrwqp5s-E_DP3w77v9262VzM6iyMLR0GJf7qG)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6UJl60ZbPpdXGs5h-1cj5-lcDFWb53hM-03kVyafaJvM71zNaQxdUqu1GpryJkghKMIAsO2OSFhKpeRPGz1SAvBJZu0aRR7LBjhHciTQqBjy4EckTtj0YqaK56WS6m4VbB1jIWxTugyA-_PoZB3SVqqH319oPbg1zOLkJE8RYt_WENgomN)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7koIrclmj7KR2NhNwNHTQEiMDxmMCXK_nIraxE2NyFMrq0aI7J2CUCUZHwVX_77B8qirKifPtExpXLW_YNRAbybK6u__7SMZkN8XiPQ3uClWFQF9B7PShzDKi54Bgvs45MXOOEthiuhe8GAdpqD4AZgRq0bsdyeejqXGIx1MBcKkxFE8pv)
 
 ### Gemini
 
@@ -10349,15 +10349,15 @@ Don't let the micro-VC directory distract you this week—those are **January/Fe
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4m6wYg4x41ISTV1B_OWZBzTBJ_HtTIOYfoVXbDtgXn2TiCpuvWYGGvl45aN8y19ej0a-NH81YrK84-owp0wnZMFjVS3kOZcl9G1XboaDhgHUWJpG_C0gPzax8lhOqu8UzAiNwc7O-n7JPZVbfWKBslefmuLd4_ZS_kK8tmZ0rngrUfWYL2)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4nZB1EmHGyyjDWKTCEHq_pnSYYsiCP7nKUuU5cCxC11rq6ilMD7XajOVHvbkgR_p9NsPbz6cGtt0x03yT35N3PXMQrbqfRX7tgU_yDNRpdb_Tqyjk20xrJAPPLxxp4uU30MXFOIeoWf5V2V68Bcv4vkQvdb_TxFEOR-Y1_CBIB0ms82D7d)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T62YXuYU9Cb2iH-XMhNQjkPoBGrpnqT04fl2Ecr7GsqFHi64K2soYfhlNvaPTaZymkRQ2ObsHODtsmqy-0xN2MpffRJslqD2v72b9Wf8OuVKLo_WcED3ogkh8PP09Y6XCncoWDHBRK8_AYqgmnIHj-gztueD_1nJd-n00kCSvPJzOLXLLWV)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5zPmRO89FEa6G0IQPZ-831cR5KjU2qnXQbz9kTJ0ZUChzlykMklWCyq3e_3D3YcXxgI83CU-v80wDjGSJXgF9ztiUGH2amjoiMBfU8uhuDNwv_7q_3LtJswtoQLsZsBgpLt_Gf_V99mOHr_laqwFLLo8Qs9zH0-hGyJM6CZdi44jECs4XC)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6y2bgT7HmQU5kk7drBAr2WyUzL_2FtNniZwZob0IhtS95_XTUjruJ6PXkaA1Y_3m2HzAadSY7ehYXI5ODpRj_Ctl44mZYYxM5QYj8s1IjcvhF4JInV0YTpiHDuWCBg5EhPLDeZhV3M_Ub4OKc47lDpHLyuXxMQ8NysbkFw8pc1E0Cxnma-)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6M_69HZJ6U2B4gNbC70LXgMlaoSCvGsQwyEJp0QXd666guyHmeTf_uRsnt53ln6N8pDKWGuQIu0NHxA1zSv5vOF4-6z1hsKCWsYYLmkT_NXBOwhEfPWnP1wgMA3LKrue5790piFcbwhzvWaYYvXn6EcoXhtxUqBmGjGGl08QXKD6MkrAwB)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T417lDFhC45bSKDx3fiJBgEfcsWYGpyua3kOl7Quxo2UODrizmvjDmETrlDBo_yB9c5cHa5B9U_PzYlx1bb3PmJDdUK809T8-mq7vIcoL_d82tKUVPpgDufRBqLrjJtcn7t-yXk92QvhbHOoB0lR0QPm6GOnr-TzU-34xwOa5DQyBtYxQ9Y)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5YDS7GHsz9CVyTLCwIboIb7FGyCEFz5BrESNZHHD5_mEEDNgmkU1D0rK1X76cXLPnz2Oc4x7lwApsKgnacAQ1yOwyBKp91sFq9CXX0ZSoaAEfrBQKcQdYb5JMCul7OVtCLiotNUqg4uXhs1kRTQN5V9bFWw6g1XrZSHUAKtxTdh69anZF-)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6Hz7NAUqBfgaN_V9jNR3JtB2ORa91esmScd3xY1YCCJTsAlTkTRNaGGMfSMrUCbixJ9zpL_bloK5ZqA9tbrS9TyqTo0WTGRnhh-UNWd6nrbfxfAG-RD6tuLKBibuQL2Az1h9tsV81va2kNS6Z_IW-zLWUbGKsDVaazQPEPdqN4cIpVGcI)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7F-8VXyECI9P1l5lKjQWnrpvyCnGy3c8bciklao8cfMESUWoyBD2ueRQB-1QdZRzoDMrZi-ZtZGk7WjuEIYF5RY072BQAgB5p-wQh6QrLHYqn2k0c9LjWBykBppR8ApzuSCA_8zbirhJZpzb9yTh9LLDorswGXcX0BOpZ4W1dl0NUrkMxT)
 
 ### Gemini
 
@@ -10437,25 +10437,25 @@ Skip **QSTP Accelerate** (0 cash + 1.5% equity + Doha relocation). Focus the nex
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T60by9wqIQKk6xLXTDmcpHEWuH6VSyLcTj2HlxU3l_5dtNMXaqGlQn4IjKMlgTiO_ysTugpIObT1D6FOwKBdtRSWIpWO_JZbS_tqjz6Sns2LHurRI9QT4QL01GYHjAzYKeKoZpGx1Pl8bSiWKhDREehUgEFubFdZ_AvRqv8GuEvUsZcL8YH)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7GNSFSX__j58iWt-8sszuKEp1akFVqZw_6WKiOVdabO7etIdAW3t1bta3v-GH3J_z2y0P1zwUCFNo5tUfMU2SVR5PH_nNj6VxJpYsfGzmjPMaLm-Uhka9Dih65mZt7mLWtrDyxWrwgiP3RU6eZwF7f99iMvR217U1fWUuGMutrJF0P-fo)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T67QkKdxuJ6VRl0iJVUtSqKWfpUuO3qASJtgz6d-WXo9yj5rkzPFcTwEncPJe4fIQogGoFAKk9mrvSMbuVKgysD5NenWZO0DIpyIcA-bTO3wE6AdLOIR8_nkFCDsUvhy9pQqrQcAatmS8P21nP-UhC2L4wb3XHJT13YLHsnj8qQdmYw3TPx)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T44osT_pgfnjFQX-uDE6PxjYZ7Qx6iPk9IMLG2MetEWZCDbHflYI8K1oDgR6KjXGLjYZUn8c_xP_SE73DEdSjECeBORjaMzQ7g0bNH-7qNRh2MrmvY2PARUkBd8OkHyCKXYBbeDuHBHrsbu1bd9urYL3DTuzxbott5pQ1K6Zwju1n2SlAfR)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6P64Mt0Y3R3Il7kM0mQq-GBl8QLCfkcYWGWeJov1e7om3bB8HZOSE0h0YjDZ_pkpSBPTydtHVC4LtIY7YOV-y3TDu7lBACdA_GLWspdlYhBYroui0swz1bz8xjrNqD9lo4rJFu5_SLYcOSvyo_a6LtXJshhzPoWhqAlLdP2KN7W9l3cuR7)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T75faPH2ZLJQ_fPzI7jo0uZqS9zdAEbBpzuQhO_kzulWr10Uq0IKW6z6jcGx-SfVrW0NhVAoukYrSvAWdyowsUUrgOt8kjSdv6KSrpX1sTgJXM_73RxHHN7BzAl75VlJOtsoRf8qqfDb88eFwRhT_g5lLAsIsIbgLWqm2478hZO89QnVlJm)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4DciSqX-c9_y6vJUiRaagaQ607nZ4YKeAicM8tJOzdAV_VWBpid4lCDCprChlnAi_AScyPgarIVc3XVSZDV6LAS63mZEuZA-zmu3nev9NCzsgZqZJPXH6SkjNJzF17Eg6uA4GjqFngheh1R0wIlOLhDCl8N_3_UsSX2-b-TjDYZbKb6ToH)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7y1GjwzD3AaklQlAOwHYyc8KywlNc_Uf_f9WJ77GkRlVyhc_8Wx-v2mRmeTuineg-a8ZkhlfEm3Bx74x6muubxT-93O5LaNdCTwCxgdKdFueCxKSTi5sCyHy3jD4W_fmsXf_kH4Zh9suWsaxcdMIVjoRLWoDfjOlHpmerGHumxmaFPEb5b)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T75llE2BZ1V_9J6hWrPbQVZ0i8AmKFpdltXS3ewScThO6S5kLE4BfY6mDspsvAKRuiN2fE9YbqnDf7F9XOukkGNn8qX4bztoL2d9nY3DTuv2UP93awwRlZJ8ZiyMHgYLmk-Taoneqcu6vg9qQD-Xm7iVf0pkVna4-NAiJWzcRBU5NGO6kLB)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6jCEQRHl9q44FA5xE-dt6uMJ02sF_Z4kZbixNndk3IkokwFQ2d7M4hmsj1-fSABf1h1itgf69ngYxFaAFg0LcPCLapnYSRvH0H3KLVK1p52aiY2Xa3cQpB4vmQR7qxqucJHjKo5GuI4w3zi9Jklzb16CIj6OxF3bvsvu6ynUvdNSYYbSir)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6ymt1Fc-Tbtpt2CU083W6zVriyQpSw35yqeGOPOrbf1HjJxs0pPhwJoW-dpKX6_v33jOXljA3LZOlZGAY4jfQgh9YnItjCdmC9McHYU4vIH1DeCc4rINBbLHDKU9hpXcCqVG5oaTyEJW2W6APgVoDImsoyMBrVTigL8y0PRwoaFIWbpjR1)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5oa7t6Nv8IV0kNeXufx91GVMFugfnZIVvF2bNFqPFTSScdR_VawWxF9tii6eg_nuZWmeEDMu8-70m7kP79HUN8L5mWfrx-1fzjGfAef8X0ZYCY-z_BSB96wo_OzTFqh1g2TLx10wnet9jojAHfZ9YlSjcngNDKYkO7CWGgJEXY6VsBQoE)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5H2w7Td_y70qpk6awHRi2aKqFGpx_whp4RWaf3Ad6sxLtMF1clLCiLStEw4ryztEFKEcn9_4o1GT04EQQnPNO8N4UrkKRwJWR6zASRdHOzmgEEt7i2ROIB39hzhWzVudGTBf_2VooP9aN0KYXeB1HLE5iTR7S_L3ZJSY-F5jWBFxBQkXa1)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7z_JMiFxBJFGwbjvbJq9hObwqe76Vig54hlhqkEBrSVkxJEHWKMh_PmCYEHb2GeaWM-vrpIJ-ok2tKAYom6b0VEgbjzaawwcRwB_EAAO3KqZ60ywvXrpP4Ny3mljXdJ3s1Lo9bFj6jIOml32LCxGi8CVa_BKp9WH_6isxO8gjAhHAzqLeM)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6A0EkQJW3jd32W2QkmutUa2IRdvq1_66E-JYuBlD5zZTJOLkSVSt1G5l01euf3dU1uTyD3jUffh1eIH1zNCiJJ-qgtNN4YIg0USlDAXvy6B4rY4CZdg4rOXFqSoCPAZHJ1T_XWTenkx-rlXvvLUZt74qe8XBj_f5we8YA0FN8T54ZeAeGG)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4neEjPHmAAcb4gZYf-ihHtfaSDdFOcyOze1N0Lt4ZlOZtz55DWxADJfu7yYvnuCqHwswUNRHj8ZoxrWH4MXsp1hsICNXpoins9yCJtKTKlwrdFXkZexk-Kdg7UkpqpPNfi3aNzb9g94UiH8n7i8NEeOvMwQAa2npdtHgmhIk-fOB2J3SFT)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6_Qy170K61eresQnhzYZCTbxqmw8tuWO1NpW9NY_fQ217XOt90JYHhNvmdLn9LIlN2jTKhwaonkeHz_zPdVKyWvsFFv_v8tAO4QGhDqcVROgJwe5ggaLC8Hr-KwGJ7aXUR6NEHtz1Lo3L9XzzhsLJXgYoraPNxJVQo0M3sIEy8HVQUNRD5)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7TQLpEx04NFHxYPKmp2jU6UAcf0Xa50Yg2j3A88p8tYhpp2KsvyO3j8Idtun_NlQjharUnFazTViAz93tzIG0fI5bYQnyltDfHwhn5DprWlx_mIMqAB2F3rRSkHyrc4F49ddlyOnz1MgMRazpAs81rj8Cdm3FWNAmUauCF00Xn0zFLxhw-)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T66x_QTEwrKgod3PnH9jE-Tr_6KJMx-IgzdZeffaHK6Kb21T80ujZiVSxqXA_iHtZDueUNPZAwD26gP7I4YpqXMxRceQVvGov_f2r0-TQjJIBVvMUMQxdel77V2ax-l5Bh3xFWguJ7UmGGKbajz635GKXnnwHDH5zZjF-Iw97xk6khHMx_H)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4ZMFW248j1kS34IylqTyl5UuYwfrsk7X09FUjYrUvdmvA21GCXMEYrBtDdb-Ly63XMKVzJo2_XlK3xsj8AMfrAo-67s_bpTWwfKtGJDbYMuMIwoiCrzxwhNphYVmUx4fnsHBWC-wB1wJdDznjtRuYP-vt7fJYqV8Tnx6nNH9bdR6XvEXcc)
 
 ### Gemini
 
@@ -10482,9 +10482,9 @@ This batch has **three strong new Wave-1/Wave-2 matches** (`Village Global Veloc
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T62eojENkn5hAxs5CKFNwqR-e4jyl6z8ao0s5nAs0nVYGDHMKb30ykuriJe8mGOdTcfv2jKKDFt4XwqKrUibKCLxuOTbam3B44DWSj_DyGpKvyXNgbOu3lVww4fo2SXeXhm1AuQZD90JCnST88XHbimX1MtHCCXD851S4lgI5HIe5xwMm2G)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T68EYMBJB7jC0XS1qs2C54BuWBkJBFK5Oy5DbSNZpWmB-satKB-joDg7V_fKWgaSGG31tUgcHjVp7nFmig6cOuaT2tnNIN4Wh2QsQSHEA_AffHKf-HpjCHBB6XsX2k99vmmOq_Hv0tsdvyf5Ve-1tvOsRQftZjFS1Yvlw6UvcJE4NMmdLXZ)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6poLOs5ZKmQ5BXn3oj0T1N-hMq2F6g0q_T40mVI-_9YERpvvg9fRv1MQyr1mRthCgvefxdVfkd0FMbrBCT8_T8ub6kgOMWJapKRya8q9pND83kCMW4hLbNm78ePRmKHlYTLu0GUSM5Iy9lPslLQWpygh16nv3pOLtM4LGJno3CBUfGwINL)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7ca5YbufcXef50J6eLqojna924Zifv-y_hWNOk9hE11xwPlQnF4d3Y1llfjhWeNfFb4X-s9zgTTWQAenA5uE_RQ0UjOwEPDv8oBLvC0apwJL6jfwXajeeMRMRNV8Gn1mrOYYNv92XrfYJfB5b0teKwIfgkxA4FxSm1Z9oiIGlO5mKAzgnH)
 
 ### Gemini
 
@@ -10521,21 +10521,21 @@ Out of all ~30 firms on this list, **only one (`8bit Capital`) is a direct Wave-
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4fgdjPIAJmPloV2EXt5nqKIHXtyaxgYQG7sZ2hqO5LmDWZ7V3vzAIWN9CP5TGzq7P-EulGvUrr8MDiob058-8zSTdc-Gz_Sio9JsnwuCeUScAlrQ5TEciNztCTymLRns4rQZ59XpPBGhz4l5rIB9lOh2NGYomow1cWbLYfZQJyt14YT2Xf)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7nCcDmSiCDndN5V5Mzsp6Ng1M3okHj9pKHsM-5RFC5CLPq65eFsFquJo9KF9CIjmoxR1g-6TfSwsh-le_jMQz-Y4Kc12GnAmpe9O2X7qWO7X59T7dGjUnL_fOysaNA8uMVX8LPEC6NNXEdqOw00FHGn3oPwV5hHhyGSzG9dR9jah8pcASW)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4RxaAT4FcI2m4ORYeMiXMCIhyukX6hnrv9fdDNiMiTgMjmT12hsqXEc0pEomXD7YXurdL_q0lDUQ3VCJyhcHj3JWdIEp5Re4gAWrxag9Qn0ARV6Scl8Gw8HY0ImdBR3_wYQeq1xS4Y2sSqc6jzY8VEdRy6HXxQRib9USB3SSerwRhj4thS)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4bnhWmrGJUPGIRsG7KpNZ6KCCjWWCJAyGhxH7x3f7JSs3YcoJgILdpAnSQ3W-frEGjL9qnGzFj-iCAokFbIKqbLC3o8cosVmHCDLMtLjQzY3vEV6s1RhLzgaJ5UTJqb8jckkXsl56xbGjLU_Ufsof7p-9IixdgGU6Bnughe2Zbczn4Y07G)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4lAYoOWI6vObgipWWjsBCNNv-7zYoPA_7WUP5T1B9K7-GbxEg6zLQSK5SnhND9GlnprPANYDKXKyPGtK8HZu-sFf2yZvVl7x9IALdoBEUkM-oPWUModxnpILSZY3_ewlWmkxSAcTPT2E9PWeAlDy98VskaZz5sNf2XemKKqCIaWlgKIf4)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T505euHfr4d-Tth3Gl7Ucpg4E7oQj7xtbXcUI_75sIu870cjgpHq64zAz0MS7NdKPCJzPANmWC5sAKkGuexsjiEaw9l2kbZ3FpE5FUnHUcp6ppvXC7D9KN4GS85_CzrqcXrxIeUfq_WOpoGntqeqpo0axf1zfxRtmrQZXdr-26dgt6gTMn6)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6GMzy8kR4g3syJL3rbt-1nOM_YW8-QAbTD3cAjvbtiwRssMWyjuzJOt1iqJffjnE1NROoCziCpaF82eWS5vdA6e-S3rpKLLwTe6G_suUnpMJGsj266PNJp5gCKfvmocDy1I88Ph0tF-2CFmXTl3YFDrrru_wpdAdtytn6NnYuyzcuIPZin)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5Yx8yMVxnkPTtcigNcWhElu1IXYj_VgsOixB1JGjA7_zyoUfIJpHaAYrL8mrrU1dgcGkmXvOp0bMClfzJDfeXOmYb4qqQCOfGEcKC1MaoeChiBkqK5D1gvlaWxdMK-VB8JnUx2tlsN1foKacNc4s8x4z7mtk9HCM1HrNvewCpZ2Lei5SLX)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4S2nXAGSVEJjL0pK3WFG9mqSR1ZxXE9ibfGtuw_cKup1pigS4-VQo-_ZNFKoj_20Sectyl1oDulv4shcTjNhntypkagnrwgP28vrhKMASBZ2MLq2cpV1LAoKNT2rI90eoNYjzP30OUSbxHT01CslAlrHemT_urQdLF8gxUzGmyK7G2HHC6)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4Y44GhX6xnj7qGzzscN4IP4gmwqmYAp8ffjBujgfO4dSpGOWo02Iusvj9lGUlxPZLbj6EJ2-A-_dY8oGOrAFfPN21bQud6L43J43NghOOzPICdqnDXzbV0c8cKEJeqOyTDPf0oExXTQXKL3769A-cgyRpOJmeml9RSwV0ejXcWq7UNMLQ)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6lJ7cRFiGkbI6Qt_H-yCiqIOR3XWeCIlkgFJtO6xQJmRXoWeBuvu_x009h_k93fzW_V_8JmLwNx8ywiF5sKLt2i4TQrrxhNIK1Y2MVHzeuvnnUPtoXSFKTAYwJ8j-LFbkNpE0D9laJjQbVHUpghhmswePmUOhr_XXzTI2gVPHNyZEPZc0)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6NEaw9D0b4EaEZG5WpT3SuLHuK4W9iAS-ti4OWRCPlfT31Ygnqefvm6rwpcwM8HUAtMAHF42XF90R8LPRabygDlrGAAIVBQAFU4vHCnMHL2SbrZAIKwsDZBp5hXTYH5QOiodi1rBbIAkk4zV2LtTRRajg75B64y8FTKZgSCZ2m7PkYFB8o)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7dGfAwqz-2msLP0KxtFHwqAF-G28sxWkDDzu40kplCROm9OTftn6DCwJSLguqSoPG7zYApVgmlGVOxSg8flmF-e_5NF6tMB5VEvwYd8VJMvTng5OvTjEOQe6QtxLwcEBCTBMnIipzxcZHv5ywk-JzttZLr-684XxBvJZQq-w4hUHJq41OW)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4EqH2xIUHmzvwkHR8YLEnHvQCfxuMnM0EKkHKAAnottHXvwaCoP3KxWsCLxxi4zJgSL_w_VtcCIGPIyFZTIcV_qci2eDfidNImkqIYgOjQ0t3IMg-WQOpd1OvwvAy5NWXi8-73NmHbeutpGNvKR2awnW0cepOsxHhlKulu5mEeg-Skmz8H)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4yFnd-DJLltY1nvD2qhx63URkDmzef3xbhYp5WhtDbrXbCMfRgVE-JOI1VLjLWHrRNQjiJJjen31qYEUZG4iQ3e2v0P6-U2Q9wWEbbDH6jZn02FMmDFLr489oyyWpflhLN18nUIsGsYzwJHizpbHQeOxWZaUvs_LadGoCJxqmJA8FM69Iq)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7kJPuEgSPs8ypcxRFK5sT9zBeMOGPQGHf1GbxCcCCeRblLDPW4ddwJTl0GoNT9CbL4ePHUp1fKgORNpNv8xYHwBKllxgl09CsNa5rR7u9YhUjDoFEJnExBWYKTfo8zb74JlwEMJj6uJvehURlZJcSPBsFpmN6CNc3P6jUTXP5XD1zLe1na)
 
 ### Gemini
 
@@ -10561,25 +10561,25 @@ Out of this batch of 8 screenshots, **two are strong new Wave-1/Wave-2 VC additi
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7OHNyuflLApdWSkGvMlDjI31-y-M8Fke1x4mD-UTRqf-pQ6sY5OQ3yX4n0mcDRwuK2fy_SnTNb7zTW7ysdX7KYj460KJ3t9_V4Q2UjORGDDaDKVIXf5VZYWuwDKZaasAlMy9wLc108B4z3W-j1RqZYSaZzqgGELRMxB0K8sG_fwBcGBu0)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T67xCIIlgFAp-vp2ezR2nxQHw_8_XsuA2O-iZRxIlysh94Lb9kI2T7E4zZED2IYsqGX9-nIquhkNYBZ9o9OMWXrvG1t23iwGzcvL30w22odFrHt7rAwuir9hZEADLqH3CRq9m7n2BgVUqwgTqOqNyD2tAG7ghEqk_JJp65JhihZgdRWRXkq)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T40ayTmpm1BHxg59wcYmKlAV8o0-IJSWHi0fuzUevU5a_ukJQHFTQdyxlww-JvDeH1uyfsjo-nyZsplyKA54uIrbXRoeku4PRCdzffZatkuRIR8DEWTG3Q7vbDOXGJHP8XIuOXQFwYpo0_smt6swf9fJyGt3iOFT_X3jUFzz_IzCVsS3CI)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4gOsPXA3-WXcFgzjMF8gjtr0e5xbwXf7mkxuRRoLsiZ0d_k5IADo3m-hxI21OZSRRsLdCC0Hou80p5jB8EY__sA9FUqZVD-DNbDRHecTAgNJA8qJXG-MloxPkHvg7tUbLSeDVugOCp7DhgVDnFT74bvLJkP1cl2TB5yF2eWZe9SywWh7Yd)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7mgvogaADRmDpPABNPOO4TDdeNGyn72J0rPeMj0hofSAxhX_L3ATl9m7zUnA-F02xZhNTQz_ehRwwoitBQ6cH7ZlQyRMif2k0YHKHkCQ8PQJIep-rUhSLau250y7rrdOwmauNRecnIognY0wmdfNPPhGATFHqSNt9r8kQwhMjN9u7Rz8Y)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6-_CGoRE_S5ad9CFjfQ1B-2TNw2ZK3-0OLmHWWhsAXdO3hOwj77IBMFglXTGJmQ_Wyl0uRhowuyC-wNkq8tEJZU24vWy_8IIJio4QrD33Cddo7nw88lgWOBgyUmHh-Y15D5FORNStA1S7wYNTOtHMFRSs9M3z6rKwrLMxXhmaktmPQXeM)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T65W68OxASkfYheH0jmSl4GaCbYYDs04IGh35zIfcpT5EI-Zw2NeO5Wmbd9tOz1FC1ZK5fyw6R6E72T1qyAQcAkOMkwAN_OciAdmD078efri428IIEHczYpW7qhiAzbnNyArJg7PQfhR-hWP4yr6aOs0AFQAH9XoD9-ME-9RPnqXmChEko)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4GnJ-fAypUnJL6pg2rgX8rQPYU-3DR4SwZ4MeCVcWa469o_2DSt2p5S4sL3c2v4mqbzaXSkoxzwCHe5KzgoPG_F57qEe5XINAFZcaEOf0HFDT9ue5y_yccHIgPvqO5kaBEpKEcv31oVG8sl9Cv93Qds3MZr8IKspRZq72BzAMyRb7gJ-c)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6qtHw4JVSNfopqYiEI222HLZH-ezCKUJyDFb-GdCF_6ZBHrKim7AyP4Xb07or2CF2OvXPQG_JDaIYydNAclGritPbSqDGX1_ROLXsY8RAUQgkTMJIBk57m_q7GT3QrRNveJrAOUoQS3UrwmNUoCtWFcxBiOssOJviOkQHP5JCvlUZnWFe9)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7hYSxASVjuBNS5u4mumlmqAnvtw2qaY54A65rMoHBkGZgpIrQ8RDVAq2pKzDKM3jDo7QU6qJp-yoFWhDmy-O3hqMDwdV1PT9SGZW5qFsWtm8qw464dOU8yM8a-gE-rRiqp5N7yn8DvWDOUWGwIJhAIQ7mJeJGZtULvgEAgDUrRpBFPDHxA)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4XM2Vxc7D3rNl_k97QMUIU8DrNdOjXcWcKgRI9cAe-dTfmJ8tp6ZGJAshsNVY88xRimQobLpTA6LlCq28q0s6vR4nuQ5pdh8N85bJByJW4pSMiP23Lk3D2qQrD22gGMwL39kT5nFj3NeC0GDHQP6mANWvPxpEb_ma7T4JJ0RMmMtLZSEfM)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6-iGLspIePCnnaNxD0KuaxGO7uOjYb4vVaEzSjIRlq209lCB2OU0eQsUro1MLkAOTMFG_GfdTc3UtDHws_f7VYlxS-hCR_YSyab-3gKcocfBQwaouGeQod7rmDl_ik4mXY_G6wPLyfwCFyVKQTHaCVNRMGCQyEiFyYJ8BWVQ0A__rUh6hc)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7LtjN8EV49dIbCN4umW6DzZd9gjpZpXRf1pj_ypwaLcJPI17lwxnq27Pcy8OQe9BfX2Z8nKH_SsJ924nGUYwARH0mSVWn-FZ_XtLCTM8w0Fhd58TJhDcUZEj1JYzjWwC85Y9CPmNuw74W9qXWRGJSaSJyaQ2kYuk6neSj_dqUdWk9uiDY)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6lLwOkvMFsGR6iWu-tc7YvmdGdHcaQqotZS35dC7HfyZnGWMo8m2LBvM6G5XajTMip-2oDyUmeAIiNPCHH79tHvLp83pW799bBuNMXJhBQ_GjnKwqbGwwP2XaEoAfUNwJt50oJuDcG_XUNTZVTMCzoOvDtS5Nb16EoRuWC9H3zF433CMeb)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T77OS23xaEkk1L8ctonO3ZmhQ9fGCYNgiVC83VRAE0HwEvnlt1XdWdfU4yQIcNySO4ZViFoa6xypSZg76LJ4-0xlN45lzc1gArtTGEVPiFFZfoqOoxzqlW7q7aW_AoWSKfqsOgwJYb__FLhiarMK12BI4wgSKIofGSXtFWAQkvM5yGJYIfH)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4meb1M80nwGAk8u19sMSZsXNXyr2J0pnaLK4-LQeTJu_odN1a7rqxswyVKWRx5dN-3NJuEAARSq6IdqKIiQwVDUBa7EyPJgjadrLB3P8zIAsgLz5by0be4gUYYXsm7WwD42FGawGXr_cNfl8RbTS5b5B4NQ-Y7o_c6q7DpRQbH6BGa8bye)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7z6ugTQbhOvsCrYoXlIn-Lycm5e1mdjfbnwe4smNZLPB6qEoBp2cEbIGo6MAdV6zjYa3zIoJr7srIOd5VknL3gYFYOeJOhNWDNXlcRee0zOR8KmYkJUp5IwtoQHgynK3o-Kg8l2h-GgpFqye992hmTlyg-1UHBR_pICldpvLWGsOoEaCJN)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7t5p5HkfGIKXDQVbyLxN5XRho4Sl4R6fFxpZmPQuSK68ZUOGeCGJqNW04NDjgGZpb44pPE8zB9Epl6jnQwEF_fwb6HBguatdrbLjQyfVUKEhL3ulQqGrnzBEVDt3SVPwjig93-risnBFfvAU9lX59qn0mGyaW23utr-x1_FAKqNCm3ZTtK)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4Z0-nlWf85N7xmBPJ8tF2M6i-lr1sTJv_MIz4vXFn1TWyrWjRXjZaOz1WLE1zplFUizq3S45OLtjpAHeEC7XFAzBIJNeCFlLYRzCyD2f19LbdUlWpLiDtpcm5RGus590RACV4XGQgmdw78djtYmBXweGK0i4OrcEFNAqxUkModoDDwyCJR)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T5uKNODZGr-Ql2-XtpO3DWX-BSI0PwavJcylrRhPeFKy7cU0KQ2R8tUoxp_wGyt6YiP-x24-wHIpwu3Pe73cVueveX0HkI-13hqxRh8zqNJfYRhnq0mTV5tWSD7dyie_8vpWET5aRRdP8_TcdFwwPjGR4_y_Q5t_wO8FgXKLBAK1e8sq-ZA)
 
 ### Gemini
 
@@ -10612,9 +10612,9 @@ With **AppWorks AW#34 closing Dec 27 (3 days)**, **YZi Labs Dec 28–29**, and *
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T51-EDP2PFzpRGU6riK1mqkJPIsNPH0iTq4UsOjlswnAEG9wya2HgIc6FXSJLMWIErGbVNC__DVLElja-A54jZvAzsUlQW3rt9zutA0Q5bPsPUNka63J9I0e_xw0__zBr53r-LL9cW7_7hcIgga_z3UVMD4WAmQi4BlHu54iUWu9OZEWW0q)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T64vbc8d7AP6ovJYAkTA6i-62zFOrLSPEwKgvmICiMV880UiHBAb-TucM3hlKOeaUskTJW7NSnETWr6lftPNk-QBQSBzEMATnJljL5lFP4jbQasjC2-owwfA1GFS_Pu9CZdZVYn8PhtPFm2utzkC1V9ve6_wIGxMv8cR1zLVb3jfoWX164y)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7X50Fi-kOI7AQmsIUPfeBy83IzDYGJaZpHORuLnLpJC_1t5X9SS-zRewE2o9PJ0p1d2VkIsklVAGe-IkkVN59icN9sAM659PhGWnB2ZuWgkoemmztv_gpK9EFkAN1QVfVX2T4QJ2yRUFmWQ3GR1H36oqCscJanKdyur6O6sogTVxJyHQ8O)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7zjDBQ8qDxaVMw1OO7ZaUAdowChCKXE9e_ThO85ZokXHhsvR9WpcZm2KG8iXbIIO1S6y6VeadCwK7p_JXZ_yknmjUBYY82RoeJU8HXH2OTmLcuuP-V9Xe5xjsZwo4A_tuN3fudTv88-cqVgUehipFPm777GJOK2WStSUgpRMksifv4yiAd)
 
 ### Gemini
 
@@ -10633,7 +10633,7 @@ Since today is **Dec 24**, keep your focus on your **3-day deadline for AppWorks
 
 ### User
 
-[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T7zFoPl-Gl63WL7Zr9VXcmT4jLq8LWW4RJ4DnAXB5LRv8NrzBd-eb4Ev-EncN--1kNb3iIr2x66hUFdQN8OWLl_WronVijTUNsgOahhJDy-Qphr7nwpbO9wmllzvRGX8pHiRBdjJvj2iKEqbHp3GjC-W_758U5h6JpaS1P-XSsLuVeyZcji)
+[Attachment: •••••••••.jpeg](https://lh3.googleusercontent.com/gg/AATV_T5THtGVbkwe7ae_qqvJl5RXiGasPA4rwS0fRnpB2V4ch75t81NGBIXdv0oyHhT9BO7KM7J_-yH83nXspRK9R1s5mmxJhTHQ5dhPgz1QGz3s8pGKKc-THeWDZGiTkupnJr-IaEctjfzVMIIUHbMFK-3Ylh1C3o-osjQwkhgWGoMlPxfqRerH)
 
 ### Gemini
 
@@ -10654,15 +10654,15 @@ Since today is **Dec 24**, keep your focus on your **3-day deadline for AppWorks
 
 ### User
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4DL_0Ytt1XZsdyT3PUX7Ph5SiJNheusPYxkUi1-jH7zfTMOrQVqPYh58Pxmto60L7-sDz4dhDQ-jTknTgq_SdFHpu5v_PH7oc5YySXtL3a-F7gjq_38ONitg4g0Iot7LgTTtOzguuufLvlNCbu_7nhJR4VUBFqwAqvHQxHigVSA4Te5V77)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6O5wSlBX1NdCpHbNds-Lmg8aOILsDwPqzduhET2NhXkifFWovuOiS4uUirWrlef3BcfRXvznRAolYvSIh4yPRGKvtmjobanGELzRrT6BGsxDq7GLczUqyxiiE-fnafdDlEEBRIQN-tf4zVlG_kNTazDUMYZXZJkdoyMbNvisGdNCVQv8o1)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4kmkKaOct5bmw4JXYGz6hMllo5_u_MOx-LGUFqwttpaeuK4qe0nLyHjLzPbChIXMuTdYs_cYbzo0Ad03UDioLiPyCPbQyfEdLIrAO7NAdC7US-5CoaYcBUhcKEYzVDPyjZeJRj8d6rI98EbEu-837dnDgvQL-Ai9annPsK_yi1iP82WJqd)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T6DovdBWY3DwnNDMm1GVVCPsptBFkU_DPabEqVMsaAQbJ0acNZlqL_1pr5jV4DkTKRLQwyW_QS_4mVLp8WSOHw9g5XyuZAOTR76ZjQlul9XYgEXGboqh_NX4UWrSv0bmCuRfeDUb2jzpauwADvSSD3IAHKxVzegctmVMB93A9WpxS9NRyKR)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4ktHOzYa6uylBRqGo-b791LTGoACFP2HhHxXHczlGXK_m3gnBIe4ReasWjPeSekb243pGwg74xzaT7xLq0JsnPcJFDtRTU5AdL79MGJn9DXjBsSOSqddgopH3BRTPxljft8J6G99QYBPuUIuDLPhXACn3BdcLIiIdQ4IeuU1nCcP8L_jVt)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T56gg_q00U2YcbObsaqyeDQPdnSpTPwvd0_Br6sPHm_TxUv2TczQUDMCmFnMf_xgR516OwTHx9Cb5cjYuXRo8z0QaSGsEl1f4CCULH0Tz3nlJvJE2TZss2YMxw8NqxcBW5GXUqFf5NN72DYSN3IDOarUVHhX-nrSDZIVfsZZAKkDP-WKDGR)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T4RkHwFyrfZIvrS1UPw9oVBfA_pyfmKYZUEXfPef1xXwetOK1JTK4_jcM0noQzFg1YWK6CNTMKxAS-CvogZU5nsKYATOUehAfIM7bt1v1SDXZbNYQD0ZCownvpnc5jHuKEUJ-7LdY50wxFsmpAAw2NuEMImaMB-WZTsNq_aQnP56tB-VUOd)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T49O8wyTQ_ET6tdvi3RMowu17sXdvHwupKqiddoaHG-BJYHcy-Hub-AOcYUmXbCWLuc2nbeOFuAmJ-x7iEntRFFTEJvTKAf9oye1zmkfriIQFWnTrqxgChXxcVFjXiOPw1SflUcTwkqREYPqxkbtW7SZpHYNlf8Hb5nAjD7Ou4uwKWGzzIY)
 
-[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T56yoLVaGOooIE8rODILM82IdBn33iZPi20_u2rN6LCBiCwQmzTLd2-oMJ8aOPDKSSZPqqtvf4MeqfgA2TU58yBeZk4z5Sb3EzfyhD12IqGDB4kCRlJfNPzHNT8cojQ7_S9Y1R-9DuiHprkhkLWtmr1WcAvUMZIDmYoJ5TispIJ3WHvAbaK)
+[Attachment: •••••••••.jpg](https://lh3.googleusercontent.com/gg/AATV_T7F0fejBy-Eaa9Nd7DaQZod6-JIbLw7kL37ns--TBRNaiFhlQawNY77kFqoocR8ZL5qNdZI8U7GuPXOrcollb6MYmF1L1CcbucsjWifDSxcHxkT1y0RfFE-rqzKFLxCWQQDlb55uf42BGFTgOHCqebn4x5wfKXGxizfwPjARTOWjzG4NeI0)
 
 ### Gemini
 
@@ -10686,5 +10686,51 @@ This batch has **three actionable programs** (`The Bridge by Entrepreneurs First
 3. **Dec 31:** **Dubai Create AI Agents Championship**
 4. **Jan 3–4:** **NLnet (`Jan 3`)** + **16VC Founder Grants (`Jan 4`)**
 5. **Jan 8–11:** **Iterative SF Fellowship** (`Jan 8–11`) + **The Bridge by EF** (`Jan 10`) + **Conviction Embed / Afore FIR** (`Jan 11`)
+
+---
+
+## Turn 318 (2026-12-26 14:26:05 UTC)
+
+### User
+
+Here’s the full list of the **12 funds / firms** featured in the @PaulKlayVC carousel:
+
+1. **General Catalyst**  
+2. **Y Combinator**  
+3. **First Round**  
+4. **a16z** (Andreessen Horowitz)  
+5. **Pear**  
+6. **Hustle Fund**  
+7. **Lightspeed**  
+8. **Sequoia**  
+9. **NextView**  
+10. **NFX**  
+11. **Founders Fund**  
+12. **CRV**
+
+### Gemini
+
+This **@PaulKlayVC** list is a mix of **mega-funds / tier-1 accelerators already in your tracker** and **4 new names worth slotting** (`NextView`, `NFX`, `Hustle Fund`, and `CRV`). Below is the exact triage for **Interdict** (`arXiv:2612.22030`, 18K+ line BYOC Sentinel/Defender XDR engine, $5M–$10M target valuation band, US Delaware C-Corp in progress).
+
+### 1. New Names from This List (Not Yet Detailed in Recent Turns)
+
+| Firm | Category & Wave | Verified Terms & Scope (Dec 2026) | Fit / Odds (★/5) | Action for Interdict |
+| :--- | :--- | :--- | :--- | :--- |
+| **CRV** (`crv.com`) | **3. VC / Seed — Wave 2** | Typically leads larger seed rounds (**~$3M–$4.5M+** medians in 2026) and follows on through Series A/B; strong enterprise/AI data infra track record (*Protege* $10M seed) | Fit: ★★★★☆ (4/5) / Odds: ★★☆☆☆ (2/5) | **Seed-Stage Watchlist:** Better fit for a priced seed round *after* you convert Orange Cyberdefense or land initial paying enterprise/MSSP logos, rather than day-zero pre-seed. |
+| **NFX** (`nfx.com`) | **3. VC / Pre-Seed & Seed — Wave 2** | **~$250K** pre-seed and **$500K–$5M** seed checks; **FAST** track delivers quick decisions on standardized SAFEs; **hard requirement:** defensible **network effects** | Fit: ★★★☆☆ (3/5) / Odds: ★★☆☆☆ (2/5) | **Conditional:** Only pitch if you frame Interdict around a **cross-tenant threat-intel / Dual-RAG network effect** (e.g., anonymized heuristic/embedding signals improving across MSSPs)—otherwise outside their core thesis. |
+| **Hustle Fund** (`hustlefund.vc`) | **3. VC / Pre-Seed — Wave 2** | **"Hilariously early" checks of ~$25K–$150K**; open web form, explicitly invests across **North America and APAC** | Fit: ★★★☆☆ (3/5) / Odds: ★★★☆☆ (3/5) | **Optional Fast Co-Investor:** Easy 5-minute online form and APAC-friendly—fine as a small follower check alongside a cyber lead, though minimal enterprise CISO GTM lift. |
+| **NextView Ventures** (`nextview.vc`) | **Vetted Exclusions (Skip)** | Boston/NYC pre-seed & seed (**$100K–$2M**, leads pre-seed); focused strictly on **US & Canada** startups redesigning daily/everyday life & B2B/SaaS | Fit: ★★☆☆☆ (2/5) / Odds: ★☆☆☆☆ (1/5) | **Skip:** US/Canada geographic screen and no dedicated cybersecurity or MSSP buyer network. |
+
+### 2. Already Tracked in Your Pipeline (8 of 12)
+* **Wave 1 / Top-Tier Direct Targets (Post-Delaware C-Corp or Active Cycle):**
+  * **Pear (PearX)** — Already tracked (`$500K–$2M`, targets ~7%).
+  * **Y Combinator** — Already tracked (`$500K` standard deal: `$125K` for 7% + `$375K` uncapped MFN SAFE).
+  * **a16z (Speedrun / Enterprise)** — Already tracked (note: you previously had a Speedrun rejection, so treat standard a16z Enterprise/Cyber as a separate later-stage seed/A relationship).
+  * **Sequoia (Arc)** — Already tracked.
+* **Wave 2 / Generalist Mega-Funds (Require Warm Intros + Live US Entity + Traction):**
+  * **General Catalyst**, **First Round**, **Lightspeed**, and **Founders Fund** — All are top-tier institutional firms, *but* typically require **warm founder/operator intros**, a live **US Delaware C-Corp**, and clearer pilot/revenue traction (or a strong cyber lead already on the cap table) before engaging seriously.
+
+### Immediate Focus
+Keep your **Dec 27 – Jan 11** bandwidth locked on concrete deadlines—**AppWorks AW#34 (`Dec 27`)**, **YZi Labs (`Dec 28–29`)**, **Dubai Create AI Agents Championship (`Dec 31`)**, **NLnet (`Jan 3`)**, **16VC Founder Grants (`Jan 4`)**, and your rolling operator/cyber forms (**Village Global Velocity**, **Substance Fund**, **Incisive Ventures**, **Active Capital**, **Basis Fellowship**).
 
 ---
